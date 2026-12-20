@@ -1,0 +1,14 @@
+.playwright-mcp/
+.DS_Store
+.claude/worktrees/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+test-report.xml
+stress-report.xml
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+dist/

@@ -1,0 +1,2298 @@
+# The CLI's Port list.
+# One entry per site row port id. Coordinates: OpenStreetMap Nominatim, (c) OpenStreetMap contributors, ODbL;
+# a dock-name query first ("Seward, AK" for "Anchorage (Seward), AK"), settlements only, then the raw name.
+# source = "hand" marks a coordinate corrected by hand because Nominatim picked the wrong place.
+# country = the full English country name, seeded from the end of each name (US states -> "United States",
+# Canadian provinces -> "Canada", England/Scotland/Northern Ireland -> "United Kingdom", Canary Islands -> "Spain").
+# A territory that is its own destination is its own country: Puerto Rico, US Virgin Islands, Guam, Hawaii,
+# Greenland, Saint Pierre and Miquelon, French Polynesia, Guadeloupe, Martinique, Hong Kong, Aruba, Sint Maarten.
+# An alias has no country: it takes its dock id's. Edit freely; `country:NAME` ends match it case-insensitively.
+# checked = false everywhere: nobody has reviewed these yet. alias_of merges a Port Alias into its dock id.
+
+[ports.7]
+name = "Amsterdam, Netherlands"
+country = "Netherlands"
+lat = 52.3731
+lon = 4.8925
+source = "nominatim: Amsterdam, Netherlands"
+checked = false
+
+[ports.8]
+name = "Anchorage (Seward), AK"
+country = "United States"
+lat = 60.1014
+lon = -149.4404
+source = "nominatim: Seward, AK"
+checked = false
+
+[ports.9]
+name = "Antigua"
+country = "Antigua and Barbuda"
+lat = 17.1200
+lon = -61.8500
+source = "hand: St. John's, Antigua"
+checked = false
+
+[ports.11]
+name = "Aruba"
+country = "Aruba"
+lat = 12.5200
+lon = -70.0300
+source = "hand: Oranjestad"
+checked = false
+
+[ports.12]
+name = "Athens (Piraeus), Greece"
+country = "Greece"
+lat = 37.9432
+lon = 23.6471
+source = "nominatim: Piraeus, Greece"
+checked = false
+
+[ports.13]
+name = "Auckland, New Zealand"
+country = "New Zealand"
+lat = -36.8521
+lon = 174.7632
+source = "nominatim: Auckland, New Zealand"
+checked = false
+
+[ports.18]
+name = "Balboa, Panama"
+country = "Panama"
+lat = 8.3481
+lon = -78.8962
+source = "nominatim: Balboa, Panama"
+checked = false
+
+[ports.19]
+name = "Bali, Indonesia"
+lat = -8.2271
+lon = 115.1919
+source = "nominatim: Bali, Indonesia"
+checked = false
+alias_of = 1891
+
+[ports.22]
+name = "Barbados"
+country = "Barbados"
+lat = 13.1000
+lon = -59.6200
+source = "hand: Bridgetown"
+checked = false
+
+[ports.23]
+name = "Barcelona, Spain"
+country = "Spain"
+lat = 41.3826
+lon = 2.1771
+source = "nominatim: Barcelona, Spain"
+checked = false
+
+[ports.28]
+name = "Bergen, Norway"
+country = "Norway"
+lat = 60.3943
+lon = 5.3259
+source = "nominatim: Bergen, Norway"
+checked = false
+
+[ports.30]
+name = "Warnemunde, Germany"
+country = "Germany"
+lat = 54.1779
+lon = 12.0813
+source = "nominatim: Warnemunde, Germany"
+checked = false
+
+[ports.31]
+name = "Mumbai, India"
+country = "India"
+lat = 19.0550
+lon = 72.8692
+source = "nominatim: Mumbai, India"
+checked = false
+
+[ports.34]
+name = "Bordeaux, France"
+country = "France"
+lat = 44.8412
+lon = -0.5800
+source = "nominatim: Bordeaux, France"
+checked = false
+
+[ports.35]
+name = "Boston, MA"
+country = "United States"
+lat = 42.3588
+lon = -71.0578
+source = "nominatim: Boston, MA"
+checked = false
+
+[ports.37]
+name = "Brisbane, Australia"
+country = "Australia"
+lat = -27.4690
+lon = 153.0235
+source = "nominatim: Brisbane, Australia"
+checked = false
+
+[ports.38]
+name = "Buenos Aires, Argentina"
+country = "Argentina"
+lat = -34.6096
+lon = -58.3888
+source = "nominatim: Buenos Aires, Argentina"
+checked = false
+
+[ports.39]
+name = "Cabo San Lucas, Mexico"
+country = "Mexico"
+lat = 22.8939
+lon = -109.9201
+source = "nominatim: Cabo San Lucas, Mexico"
+checked = false
+
+[ports.40]
+name = "Cadiz, Spain"
+country = "Spain"
+lat = 36.5297
+lon = -6.2929
+source = "nominatim: Cadiz, Spain"
+checked = false
+
+[ports.42]
+name = "Cairo / Giza (Alexandria), Egypt"
+country = "Egypt"
+lat = 31.1992
+lon = 29.8952
+source = "nominatim: Alexandria, Egypt"
+checked = false
+
+[ports.46]
+name = "Cape Town, South Africa"
+country = "South Africa"
+lat = -33.9288
+lon = 18.4172
+source = "nominatim: Cape Town, South Africa"
+checked = false
+
+[ports.49]
+name = "Cartagena, Colombia"
+country = "Colombia"
+lat = 10.4266
+lon = -75.5442
+source = "nominatim: Cartagena, Colombia"
+checked = false
+
+[ports.50]
+name = "Casablanca, Morocco"
+country = "Morocco"
+lat = 33.5945
+lon = -7.6200
+source = "nominatim: Casablanca, Morocco"
+checked = false
+
+[ports.59]
+name = "Copenhagen, Denmark"
+country = "Denmark"
+lat = 55.6867
+lon = 12.5701
+source = "nominatim: Copenhagen, Denmark"
+checked = false
+
+[ports.60]
+name = "Corfu, Greece"
+country = "Greece"
+lat = 39.6217
+lon = 19.9181
+source = "nominatim: Corfu, Greece"
+checked = false
+
+[ports.66]
+name = "Dakar, Senegal"
+country = "Senegal"
+lat = 14.6934
+lon = -17.4479
+source = "nominatim: Dakar, Senegal"
+checked = false
+
+[ports.74]
+name = "Dublin, Ireland"
+country = "Ireland"
+lat = 53.3494
+lon = -6.2606
+source = "nominatim: Dublin, Ireland"
+checked = false
+
+[ports.75]
+name = "Dubrovnik, Croatia"
+country = "Croatia"
+lat = 42.6491
+lon = 18.0940
+source = "nominatim: Dubrovnik, Croatia"
+checked = false
+
+[ports.77]
+name = "Durban, South Africa"
+country = "South Africa"
+lat = -29.8618
+lon = 31.0099
+source = "nominatim: Durban, South Africa"
+checked = false
+
+[ports.79]
+name = "Edinburgh (Leith), Scotland"
+country = "United Kingdom"
+lat = 55.9725
+lon = -3.1709
+source = "nominatim: Leith, Scotland"
+checked = false
+
+[ports.83]
+name = "Florence / Pisa (Livorno), Italy"
+country = "Italy"
+lat = 42.7902
+lon = 10.3402
+source = "nominatim: Livorno, Italy"
+checked = false
+
+[ports.86]
+name = "Genoa, Italy"
+country = "Italy"
+lat = 44.4073
+lon = 8.9339
+source = "nominatim: Genoa, Italy"
+checked = false
+
+[ports.90]
+name = "Grenada"
+country = "Grenada"
+lat = 12.0500
+lon = -61.7500
+source = "hand: St. George's"
+checked = false
+
+[ports.92]
+name = "Guadeloupe"
+lat = 16.2305
+lon = -61.6871
+source = "nominatim: Guadeloupe"
+checked = false
+alias_of = 3498
+
+[ports.93]
+name = "Guam, U.S. Territory"
+country = "Guam"
+lat = 13.4748
+lon = 144.7516
+source = "nominatim: Hagatna, Guam"
+checked = false
+
+[ports.95]
+name = "Guayaquil, Ecuador"
+country = "Ecuador"
+lat = -2.1901
+lon = -79.8869
+source = "nominatim: Guayaquil, Ecuador"
+checked = false
+
+[ports.98]
+name = "Halifax, NS, Canada"
+country = "Canada"
+lat = 44.6486
+lon = -63.5859
+source = "nominatim: Halifax, NS, Canada"
+checked = false
+
+[ports.104]
+name = "Helsinki, Finland"
+country = "Finland"
+lat = 60.1666
+lon = 24.9435
+source = "nominatim: Helsinki, Finland"
+checked = false
+
+[ports.105]
+name = "Ho Chi Minh City (Phu My), Vietnam"
+country = "Vietnam"
+lat = 10.5700
+lon = 107.0300
+source = "hand: Phu My port, Ba Ria-Vung Tau"
+checked = false
+
+[ports.107]
+name = "Hong Kong"
+country = "Hong Kong"
+lat = 22.2818
+lon = 114.1583
+source = "nominatim: Hong Kong"
+checked = false
+
+[ports.114]
+name = "Istanbul, Turkey"
+country = "Turkey"
+lat = 41.0064
+lon = 28.9759
+source = "nominatim: Istanbul, Turkey"
+checked = false
+
+[ports.118]
+name = "Juneau, AK"
+country = "United States"
+lat = 58.3020
+lon = -134.4197
+source = "nominatim: Juneau, AK"
+checked = false
+
+[ports.120]
+name = "Ketchikan, AK"
+country = "United States"
+lat = 55.3431
+lon = -131.6467
+source = "nominatim: Ketchikan, AK"
+checked = false
+
+[ports.125]
+name = "Kyoto, Japan"
+country = "Japan"
+lat = 35.0116
+lon = 135.7681
+source = "nominatim: Kyoto, Japan"
+checked = false
+
+[ports.127]
+name = "Lima (Callao), Peru"
+country = "Peru"
+lat = -12.0865
+lon = -77.2234
+source = "nominatim: Callao, Peru"
+checked = false
+
+[ports.129]
+name = "Lisbon, Portugal"
+country = "Portugal"
+lat = 38.7078
+lon = -9.1366
+source = "nominatim: Lisbon, Portugal"
+checked = false
+
+[ports.130]
+name = "Dover, England"
+country = "United Kingdom"
+lat = 51.1251
+lon = 1.3134
+source = "nominatim: Dover, England"
+checked = false
+
+[ports.131]
+name = "Southampton, England"
+country = "United Kingdom"
+lat = 50.9025
+lon = -1.4042
+source = "nominatim: Southampton, England"
+checked = false
+
+[ports.136]
+name = "Malaga, Spain"
+country = "Spain"
+lat = 36.7648
+lon = -4.4422
+source = "nominatim: Malaga, Spain"
+checked = false
+
+[ports.143]
+name = "Melbourne, Australia"
+country = "Australia"
+lat = -37.8142
+lon = 144.9632
+source = "nominatim: Melbourne, Australia"
+checked = false
+
+[ports.146]
+name = "Mombasa, Kenya"
+country = "Kenya"
+lat = -4.0505
+lon = 39.6672
+source = "nominatim: Mombasa, Kenya"
+checked = false
+
+[ports.149]
+name = "Montevideo, Uruguay"
+country = "Uruguay"
+lat = -34.9059
+lon = -56.1913
+source = "nominatim: Montevideo, Uruguay"
+checked = false
+
+[ports.150]
+name = "Montreal, QC, Canada"
+country = "Canada"
+lat = 45.5032
+lon = -73.5698
+source = "nominatim: Montreal, QC, Canada"
+checked = false
+
+[ports.154]
+name = "Naples / Capri (Sorrento), Italy"
+country = "Italy"
+lat = 40.6249
+lon = 14.3748
+source = "nominatim: Sorrento, Italy"
+checked = false
+
+[ports.160]
+name = "New Orleans, LA"
+country = "United States"
+lat = 29.9575
+lon = -90.0629
+source = "nominatim: New Orleans, LA"
+checked = false
+
+[ports.161]
+name = "New York (Manhattan), NY"
+country = "United States"
+lat = 40.7580
+lon = -73.9855
+source = "nominatim: Manhattan, NY"
+checked = false
+
+[ports.171]
+name = "Oslo, Norway"
+country = "Norway"
+lat = 59.9133
+lon = 10.7390
+source = "nominatim: Oslo, Norway"
+checked = false
+
+[ports.173]
+name = "Palermo, Sicily, Italy"
+country = "Italy"
+lat = 38.1112
+lon = 13.3524
+source = "nominatim: Palermo, Sicily, Italy"
+checked = false
+
+[ports.174]
+name = "Palma de Mallorca, Spain"
+country = "Spain"
+lat = 39.5696
+lon = 2.6501
+source = "nominatim: Palma de Mallorca, Spain"
+checked = false
+
+[ports.176]
+name = "Papeete, Tahiti"
+country = "French Polynesia"
+lat = -17.5367
+lon = -149.5562
+source = "nominatim: Papeete, Tahiti"
+checked = false
+
+[ports.178]
+name = "Paris (Le Havre), France"
+country = "France"
+lat = 49.4939
+lon = 0.1080
+source = "nominatim: Le Havre, France"
+checked = false
+
+[ports.188]
+name = "Portland, ME"
+country = "United States"
+lat = 43.6574
+lon = -70.2587
+source = "nominatim: Portland, ME"
+checked = false
+
+[ports.194]
+name = "Busan, South Korea"
+country = "South Korea"
+lat = 35.1800
+lon = 129.0752
+source = "nominatim: Busan, South Korea"
+checked = false
+
+[ports.195]
+name = "Quebec City, QC, Canada"
+country = "Canada"
+lat = 46.8137
+lon = -71.2084
+source = "nominatim: Quebec City, QC, Canada"
+checked = false
+
+[ports.199]
+name = "Reykjavik, Iceland"
+country = "Iceland"
+lat = 64.1460
+lon = -21.9422
+source = "nominatim: Reykjavik, Iceland"
+checked = false
+
+[ports.202]
+name = "Rio de Janeiro, Brazil"
+country = "Brazil"
+lat = -22.9382
+lon = -43.4638
+source = "nominatim: Rio de Janeiro, Brazil"
+checked = false
+
+[ports.203]
+name = "Rome (Civitavecchia), Italy"
+country = "Italy"
+lat = 42.0938
+lon = 11.7922
+source = "nominatim: Civitavecchia, Italy"
+checked = false
+
+[ports.204]
+name = "Rouen, France"
+country = "France"
+lat = 49.4405
+lon = 1.0940
+source = "nominatim: Rouen, France"
+checked = false
+
+[ports.207]
+name = "San Diego, CA"
+country = "United States"
+lat = 32.7157
+lon = -117.1638
+source = "nominatim: San Diego, CA"
+checked = false
+
+[ports.210]
+name = "San Juan, Puerto Rico"
+country = "Puerto Rico"
+lat = 18.3842
+lon = -66.0534
+source = "nominatim: San Juan, Puerto Rico"
+checked = false
+
+[ports.212]
+name = "Valparaiso, Chile"
+country = "Chile"
+lat = -32.5976
+lon = -70.8530
+source = "nominatim: Valparaiso, Chile"
+checked = false
+
+[ports.216]
+name = "Seoul, South Korea"
+country = "South Korea"
+lat = 37.5667
+lon = 126.9783
+source = "nominatim: Seoul, South Korea"
+checked = false
+
+[ports.217]
+name = "Shanghai, China"
+country = "China"
+lat = 31.2313
+lon = 121.4700
+source = "nominatim: Shanghai, China"
+checked = false
+
+[ports.218]
+name = "Sitka, AK"
+country = "United States"
+lat = 57.4086
+lon = -135.4596
+source = "nominatim: Sitka, AK"
+checked = false
+
+[ports.226]
+name = "St. John, U.S. Virgin Islands"
+country = "US Virgin Islands"
+lat = 18.3300
+lon = -64.7900
+source = "hand: Cruz Bay"
+checked = false
+
+[ports.227]
+name = "St. Kitts"
+country = "Saint Kitts and Nevis"
+lat = 17.3000
+lon = -62.7200
+source = "hand: Basseterre"
+checked = false
+
+[ports.229]
+name = "St. Lucia"
+country = "Saint Lucia"
+lat = 14.0100
+lon = -60.9900
+source = "hand: Castries"
+checked = false
+
+[ports.230]
+name = "St. Maarten"
+country = "Sint Maarten"
+lat = 18.0200
+lon = -63.0500
+source = "hand: Philipsburg"
+checked = false
+
+[ports.231]
+name = "St. Martin"
+country = "Saint Martin"
+lat = 18.0700
+lon = -63.0800
+source = "hand: Marigot"
+checked = false
+
+[ports.233]
+name = "St. Thomas, U.S. Virgin Islands"
+country = "US Virgin Islands"
+lat = 18.3400
+lon = -64.9300
+source = "hand: Charlotte Amalie"
+checked = false
+
+[ports.236]
+name = "Stockholm (Nynashamn), Sweden"
+country = "Sweden"
+lat = 58.9056
+lon = 17.9471
+source = "nominatim: Nynashamn, Sweden"
+checked = false
+
+[ports.238]
+name = "Sydney, Australia"
+country = "Australia"
+lat = -33.8698
+lon = 151.2083
+source = "nominatim: Sydney, Australia"
+checked = false
+
+[ports.253]
+name = "Vancouver, BC, Canada"
+country = "Canada"
+lat = 49.2609
+lon = -123.1140
+source = "nominatim: Vancouver, BC, Canada"
+checked = false
+
+[ports.256]
+name = "Venice, Italy"
+country = "Italy"
+lat = 45.4372
+lon = 12.3346
+source = "nominatim: Venice, Italy"
+checked = false
+
+[ports.268]
+name = "Alicante, Spain"
+country = "Spain"
+lat = 38.3436
+lon = -0.4882
+source = "nominatim: Alicante, Spain"
+checked = false
+
+[ports.274]
+name = "La Romana, Dominican Republic"
+country = "Dominican Republic"
+lat = 18.4227
+lon = -68.9663
+source = "nominatim: La Romana, Dominican Republic"
+checked = false
+
+[ports.281]
+name = "Miami, FL"
+country = "United States"
+lat = 25.7742
+lon = -80.1936
+source = "nominatim: Miami, FL"
+checked = false
+
+[ports.294]
+name = "Marseille, France"
+country = "France"
+lat = 43.2964
+lon = 5.3778
+source = "nominatim: Marseille, France"
+checked = false
+
+[ports.298]
+name = "Monte Carlo, Monaco"
+country = "Monaco"
+lat = 43.7403
+lon = 7.4266
+source = "nominatim: Monte Carlo, Monaco"
+checked = false
+
+[ports.299]
+name = "Nassau, Bahamas"
+country = "Bahamas"
+lat = 25.0782
+lon = -77.3383
+source = "nominatim: Nassau, Bahamas"
+checked = false
+
+[ports.304]
+name = "Ponta Delgada, Azores, Portugal"
+country = "Portugal"
+lat = 37.7393
+lon = -25.6690
+source = "nominatim: Ponta Delgada, Azores, Portugal"
+checked = false
+
+[ports.305]
+name = "Port Canaveral, FL"
+country = "United States"
+lat = 28.4161
+lon = -80.6078
+source = "nominatim: Port Canaveral, FL"
+checked = false
+
+[ports.313]
+name = "Seattle, WA"
+country = "United States"
+lat = 47.6038
+lon = -122.3301
+source = "nominatim: Seattle, WA"
+checked = false
+
+[ports.315]
+name = "Tampa, FL"
+country = "United States"
+lat = 27.9495
+lon = -82.4577
+source = "nominatim: Tampa, FL"
+checked = false
+
+[ports.317]
+name = "Nice (Villefranche), France"
+country = "France"
+lat = 43.7050
+lon = 7.3110
+source = "hand: Villefranche-sur-Mer"
+checked = false
+
+[ports.318]
+name = "Funchal, Madeira, Portugal"
+country = "Portugal"
+lat = 32.6496
+lon = -16.9087
+source = "nominatim: Funchal, Madeira, Portugal"
+checked = false
+
+[ports.320]
+name = "Fort Lauderdale, FL"
+country = "United States"
+lat = 26.1223
+lon = -80.1434
+source = "nominatim: Fort Lauderdale, FL"
+checked = false
+
+[ports.322]
+name = "Belfast, Northern Ireland"
+country = "United Kingdom"
+lat = 54.5964
+lon = -5.9302
+source = "nominatim: Belfast, Northern Ireland"
+checked = false
+
+[ports.324]
+name = "Rotterdam, Netherlands"
+country = "Netherlands"
+lat = 51.9244
+lon = 4.4778
+source = "nominatim: Rotterdam, Netherlands"
+checked = false
+
+[ports.325]
+name = "San Francisco, CA"
+country = "United States"
+lat = 37.7879
+lon = -122.4075
+source = "nominatim: San Francisco, CA"
+checked = false
+
+[ports.326]
+name = "Galveston, TX"
+country = "United States"
+lat = 29.3872
+lon = -94.9927
+source = "nominatim: Galveston, TX"
+checked = false
+
+[ports.329]
+name = "Charleston, SC"
+country = "United States"
+lat = 32.8210
+lon = -79.9561
+source = "nominatim: Charleston, SC"
+checked = false
+
+[ports.334]
+name = "Ephesus / Kusadasi, Turkey"
+country = "Turkey"
+lat = 37.8632
+lon = 27.2669
+source = "nominatim: Kusadasi, Turkey"
+checked = false
+
+[ports.340]
+name = "Kuala Lumpur (Port Kelang), Malaysia"
+country = "Malaysia"
+lat = 3.0028
+lon = 101.3967
+source = "nominatim: Port Kelang, Malaysia"
+checked = false
+
+[ports.344]
+name = "Singapore"
+country = "Singapore"
+lat = 1.2899
+lon = 103.8519
+source = "nominatim: Singapore"
+checked = false
+
+[ports.352]
+name = "Fortaleza, Brazil"
+country = "Brazil"
+lat = -3.7932
+lon = -38.5280
+source = "nominatim: Fortaleza, Brazil"
+checked = false
+
+[ports.361]
+name = "Panama City, Panama"
+country = "Panama"
+lat = 8.9714
+lon = -79.5342
+source = "nominatim: Panama City, Panama"
+checked = false
+
+[ports.362]
+name = "Baltimore, MD"
+country = "United States"
+lat = 39.2909
+lon = -76.6108
+source = "nominatim: Baltimore, MD"
+checked = false
+
+[ports.365]
+name = "Petra (Aqaba), Jordan"
+country = "Jordan"
+lat = 29.5266
+lon = 35.0075
+source = "nominatim: Aqaba, Jordan"
+checked = false
+
+[ports.368]
+name = "Dubai, United Arab Emirates"
+country = "United Arab Emirates"
+lat = 25.2647
+lon = 55.2924
+source = "nominatim: Dubai, United Arab Emirates"
+checked = false
+
+[ports.370]
+name = "Phuket, Thailand"
+country = "Thailand"
+lat = 7.9366
+lon = 98.3529
+source = "nominatim: Phuket, Thailand"
+checked = false
+
+[ports.371]
+name = "Darwin, Australia"
+country = "Australia"
+lat = -12.4604
+lon = 130.8410
+source = "nominatim: Darwin, Australia"
+checked = false
+
+[ports.374]
+name = "Hobart, Tasmania, Australia"
+country = "Australia"
+lat = -42.8825
+lon = 147.3281
+source = "nominatim: Hobart, Tasmania, Australia"
+checked = false
+
+[ports.379]
+name = "Messina, Sicily, Italy"
+country = "Italy"
+lat = 38.1938
+lon = 15.5542
+source = "nominatim: Messina, Sicily, Italy"
+checked = false
+
+[ports.382]
+name = "Cairns, Australia"
+country = "Australia"
+lat = -16.9207
+lon = 145.7722
+source = "nominatim: Cairns, Australia"
+checked = false
+
+[ports.387]
+name = "Catania, Sicily, Italy"
+country = "Italy"
+lat = 37.5024
+lon = 15.0874
+source = "nominatim: Catania, Sicily, Italy"
+checked = false
+
+[ports.402]
+name = "Antalya, Turkey"
+country = "Turkey"
+lat = 36.8866
+lon = 30.7030
+source = "nominatim: Antalya, Turkey"
+checked = false
+
+[ports.403]
+name = "Cannes, France"
+country = "France"
+lat = 43.5515
+lon = 7.0134
+source = "nominatim: Cannes, France"
+checked = false
+
+[ports.404]
+name = "Seville, Spain"
+country = "Spain"
+lat = 37.3886
+lon = -5.9953
+source = "nominatim: Seville, Spain"
+checked = false
+
+[ports.411]
+name = "St. John's, NL, Canada"
+country = "Canada"
+lat = 47.5647
+lon = -52.7067
+source = "nominatim: St. John's, NL, Canada"
+checked = false
+
+[ports.424]
+name = "Ancona, Italy"
+country = "Italy"
+lat = 43.4801
+lon = 13.2187
+source = "nominatim: Ancona, Italy"
+checked = false
+
+[ports.434]
+name = "Glasgow (Greenock), Scotland"
+country = "United Kingdom"
+lat = 55.9473
+lon = -4.7565
+source = "nominatim: Greenock, Scotland"
+checked = false
+
+[ports.435]
+name = "Oporto (Leixoes), Portugal"
+country = "Portugal"
+lat = 41.1865
+lon = -8.6962
+source = "nominatim: Leixoes, Portugal"
+checked = false
+
+[ports.436]
+name = "Bari, Italy"
+country = "Italy"
+lat = 41.1258
+lon = 16.8620
+source = "nominatim: Bari, Italy"
+checked = false
+
+[ports.438]
+name = "Valletta, Malta"
+country = "Malta"
+lat = 35.8990
+lon = 14.5137
+source = "nominatim: Valletta, Malta"
+checked = false
+
+[ports.442]
+name = "Trondheim, Norway"
+country = "Norway"
+lat = 63.4304
+lon = 10.3952
+source = "nominatim: Trondheim, Norway"
+checked = false
+
+[ports.447]
+name = "Tromso, Norway"
+country = "Norway"
+lat = 69.6516
+lon = 18.9559
+source = "nominatim: Tromso, Norway"
+checked = false
+
+[ports.456]
+name = "Arrecife, Lanzarote, Canary Islands"
+country = "Spain"
+lat = 28.9640
+lon = -13.5499
+source = "nominatim: Arrecife, Canary Islands"
+checked = false
+
+[ports.459]
+name = "St. Malo, France"
+country = "France"
+lat = 48.6495
+lon = -2.0260
+source = "nominatim: St. Malo, France"
+checked = false
+
+[ports.464]
+name = "Puerto Caldera, Costa Rica"
+country = "Costa Rica"
+lat = 9.9099
+lon = -84.7186
+source = "nominatim: Puerto Caldera, Costa Rica"
+checked = false
+
+[ports.473]
+name = "Norfolk, VA"
+country = "United States"
+lat = 36.8494
+lon = -76.2900
+source = "nominatim: Norfolk, VA"
+checked = false
+
+[ports.476]
+name = "Walvis Bay, Namibia"
+country = "Namibia"
+lat = -22.9558
+lon = 14.5071
+source = "nominatim: Walvis Bay, Namibia"
+checked = false
+
+[ports.487]
+name = "Las Palmas, Grand Canary Island, Canary Islands"
+country = "Spain"
+lat = 28.1289
+lon = -15.4349
+source = "nominatim: Las Palmas, Canary Islands"
+checked = false
+
+[ports.490]
+name = "Honfleur, France"
+country = "France"
+lat = 49.4197
+lon = 0.2339
+source = "nominatim: Honfleur, France"
+checked = false
+
+[ports.503]
+name = "Cagliari, Sardinia, Italy"
+country = "Italy"
+lat = 39.2172
+lon = 9.1133
+source = "nominatim: Cagliari, Sardinia, Italy"
+checked = false
+
+[ports.515]
+name = "Split, Croatia"
+country = "Croatia"
+lat = 43.5116
+lon = 16.4400
+source = "nominatim: Split, Croatia"
+checked = false
+
+[ports.516]
+name = "Zeebrugge, Belgium"
+country = "Belgium"
+lat = 51.3312
+lon = 3.2076
+source = "nominatim: Zeebrugge, Belgium"
+checked = false
+
+[ports.534]
+name = "Victoria, Seychelles"
+country = "Seychelles"
+lat = -4.6232
+lon = 55.4524
+source = "nominatim: Victoria, Seychelles"
+checked = false
+
+[ports.540]
+name = "Lautoka, Fiji"
+country = "Fiji"
+lat = -17.6046
+lon = 177.4483
+source = "nominatim: Lautoka, Fiji"
+checked = false
+
+[ports.550]
+name = "Halong Bay, Vietnam"
+country = "Vietnam"
+lat = 20.9084
+lon = 107.0683
+source = "nominatim: Halong Bay, Vietnam"
+checked = false
+
+[ports.554]
+name = "Jeddah, Saudi Arabia"
+country = "Saudi Arabia"
+lat = 21.5504
+lon = 39.1742
+source = "nominatim: Jeddah, Saudi Arabia"
+checked = false
+
+[ports.555]
+name = "Edinburgh (Rosyth), Scotland"
+country = "United Kingdom"
+lat = 56.0389
+lon = -3.4207
+source = "nominatim: Rosyth, Scotland"
+checked = false
+
+[ports.561]
+name = "Kiel, Germany"
+country = "Germany"
+lat = 54.3227
+lon = 10.1356
+source = "nominatim: Kiel, Germany"
+checked = false
+
+[ports.567]
+name = "Punta Arenas, Chile"
+country = "Chile"
+lat = -53.1626
+lon = -70.9078
+source = "nominatim: Punta Arenas, Chile"
+checked = false
+
+[ports.568]
+name = "Ushuaia, Argentina"
+country = "Argentina"
+lat = -54.8073
+lon = -68.3084
+source = "nominatim: Ushuaia, Argentina"
+checked = false
+
+[ports.577]
+name = "Philadelphia, PA"
+country = "United States"
+lat = 39.9527
+lon = -75.1635
+source = "nominatim: Philadelphia, PA"
+checked = false
+
+[ports.584]
+name = "Puntarenas, Costa Rica"
+country = "Costa Rica"
+lat = 9.0953
+lon = -84.2003
+source = "nominatim: Puntarenas, Costa Rica"
+checked = false
+
+[ports.590]
+name = "Colon, Panama"
+country = "Panama"
+lat = 9.3553
+lon = -79.8974
+source = "nominatim: Colon, Panama"
+checked = false
+
+[ports.600]
+name = "Cork (Cobh), Ireland"
+country = "Ireland"
+lat = 51.8502
+lon = -8.2951
+source = "nominatim: Cobh, Ireland"
+checked = false
+
+[ports.604]
+name = "West Palm Beach, FL"
+country = "United States"
+lat = 26.7154
+lon = -80.0533
+source = "nominatim: West Palm Beach, FL"
+checked = false
+
+[ports.607]
+name = "Marmaris, Turkey"
+country = "Turkey"
+lat = 36.8523
+lon = 28.2743
+source = "nominatim: Marmaris, Turkey"
+checked = false
+
+[ports.609]
+name = "Salerno, Italy"
+country = "Italy"
+lat = 40.4194
+lon = 15.3106
+source = "nominatim: Salerno, Italy"
+checked = false
+
+[ports.620]
+name = "Saint Pierre and Miquelon, French Territory"
+country = "Saint Pierre and Miquelon"
+lat = 46.7775
+lon = -56.1769
+source = "nominatim: Saint-Pierre, Saint Pierre and Miquelon"
+checked = false
+
+[ports.622]
+name = "Amelia Island, FL"
+country = "United States"
+lat = 30.6077
+lon = -81.4601
+source = "nominatim: Amelia Island, FL"
+checked = false
+
+[ports.628]
+name = "Mahe, Seychelles"
+lat = -4.6750
+lon = 55.4505
+source = "nominatim: Mahe, Seychelles"
+checked = false
+alias_of = 534
+
+[ports.638]
+name = "Manaus, Brazil"
+country = "Brazil"
+lat = -3.1316
+lon = -59.9825
+source = "nominatim: Manaus, Brazil"
+checked = false
+
+[ports.647]
+name = "Sapporo (Muroran), Japan"
+country = "Japan"
+lat = 42.3152
+lon = 140.9741
+source = "nominatim: Muroran, Japan"
+checked = false
+
+[ports.656]
+name = "San Antonio, Chile"
+country = "Chile"
+lat = -33.5809
+lon = -71.6132
+source = "nominatim: San Antonio, Chile"
+checked = false
+
+[ports.658]
+name = "Loreto, Mexico"
+country = "Mexico"
+lat = 26.0098
+lon = -111.3453
+source = "nominatim: Loreto, Mexico"
+checked = false
+
+[ports.663]
+name = "Manila, Philippines"
+country = "Philippines"
+lat = 14.5904
+lon = 120.9804
+source = "nominatim: Manila, Philippines"
+checked = false
+
+[ports.666]
+name = "Broome, Australia"
+country = "Australia"
+lat = -17.9567
+lon = 122.2240
+source = "nominatim: Broome, Australia"
+checked = false
+
+[ports.669]
+name = "Adelaide, Australia"
+country = "Australia"
+lat = -34.9282
+lon = 138.5999
+source = "nominatim: Adelaide, Australia"
+checked = false
+
+[ports.671]
+name = "Port Louis, Mauritius"
+country = "Mauritius"
+lat = -20.1625
+lon = 57.5028
+source = "nominatim: Port Louis, Mauritius"
+checked = false
+
+[ports.673]
+name = "Richards Bay, South Africa"
+country = "South Africa"
+lat = -28.7708
+lon = 32.0578
+source = "nominatim: Richards Bay, South Africa"
+checked = false
+
+[ports.693]
+name = "Fort-de-France, Martinique"
+country = "Martinique"
+lat = 14.6028
+lon = -61.0677
+source = "nominatim: Fort-de-France, Martinique"
+checked = false
+
+[ports.730]
+name = "Honolulu, Oahu, HI"
+country = "Hawaii"
+lat = 21.3045
+lon = -157.8557
+source = "nominatim: Honolulu, HI"
+checked = false
+
+[ports.735]
+name = "Valencia, Spain"
+country = "Spain"
+lat = 39.4697
+lon = -0.3763
+source = "nominatim: Valencia, Spain"
+checked = false
+
+[ports.748]
+name = "Mobile, AL"
+country = "United States"
+lat = 30.6913
+lon = -88.0438
+source = "nominatim: Mobile, AL"
+checked = false
+
+[ports.803]
+name = "Providence, RI"
+country = "United States"
+lat = 41.8240
+lon = -71.4128
+source = "nominatim: Providence, RI"
+checked = false
+
+[ports.814]
+name = "Toronto, ON, Canada"
+country = "Canada"
+lat = 43.6535
+lon = -79.3839
+source = "nominatim: Toronto, ON, Canada"
+checked = false
+
+[ports.815]
+name = "Buffalo, NY"
+country = "United States"
+lat = 42.8864
+lon = -78.8781
+source = "nominatim: Buffalo, NY"
+checked = false
+
+[ports.823]
+name = "Jacksonville, FL"
+country = "United States"
+lat = 30.3262
+lon = -81.6579
+source = "nominatim: Jacksonville, FL"
+checked = false
+
+[ports.824]
+name = "Salvador, Brazil"
+country = "Brazil"
+lat = -12.9822
+lon = -38.4813
+source = "nominatim: Salvador, Brazil"
+checked = false
+
+[ports.825]
+name = "Kobe, Japan"
+country = "Japan"
+lat = 34.6932
+lon = 135.1944
+source = "nominatim: Kobe, Japan"
+checked = false
+
+[ports.826]
+name = "Taipei (Keelung), Taiwan"
+country = "Taiwan"
+lat = 25.1317
+lon = 121.7447
+source = "nominatim: Keelung, Taiwan"
+checked = false
+
+[ports.831]
+name = "Osaka, Japan"
+country = "Japan"
+lat = 34.6938
+lon = 135.5015
+source = "nominatim: Osaka, Japan"
+checked = false
+
+[ports.848]
+name = "Christchurch (Lyttelton), New Zealand"
+country = "New Zealand"
+lat = -43.6025
+lon = 172.7206
+source = "nominatim: Lyttelton, New Zealand"
+checked = false
+
+[ports.849]
+name = "Dunedin (Port Chalmers), New Zealand"
+country = "New Zealand"
+lat = -45.8151
+lon = 170.6223
+source = "nominatim: Port Chalmers, New Zealand"
+checked = false
+
+[ports.852]
+name = "Perth (Fremantle), Australia"
+country = "Australia"
+lat = -32.0534
+lon = 115.7586
+source = "nominatim: Fremantle, Australia"
+checked = false
+
+[ports.859]
+name = "São Paulo (Santos), Brazil"
+country = "Brazil"
+lat = -23.9609
+lon = -46.3166
+source = "nominatim: Santos, Brazil"
+checked = false
+
+[ports.860]
+name = "Tarragona, Spain"
+country = "Spain"
+lat = 41.1172
+lon = 1.2546
+source = "nominatim: Tarragona, Spain"
+checked = false
+
+[ports.873]
+name = "Okinawa (Naha), Japan"
+country = "Japan"
+lat = 26.2122
+lon = 127.6791
+source = "nominatim: Naha, Japan"
+checked = false
+
+[ports.887]
+name = "Ravenna, Italy"
+country = "Italy"
+lat = 44.3639
+lon = 12.0589
+source = "nominatim: Ravenna, Italy"
+checked = false
+
+[ports.899]
+name = "Port Moresby, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -9.4743
+lon = 147.1600
+source = "nominatim: Port Moresby, Papua New Guinea"
+checked = false
+
+[ports.902]
+name = "Tokyo (Yokohama), Japan"
+country = "Japan"
+lat = 35.4503
+lon = 139.6344
+source = "nominatim: Yokohama, Japan"
+checked = false
+
+[ports.904]
+name = "London (Tilbury), England"
+country = "United Kingdom"
+lat = 51.4616
+lon = 0.3637
+source = "nominatim: Tilbury, England"
+checked = false
+
+[ports.910]
+name = "London (Tower Bridge), England"
+country = "United Kingdom"
+lat = 51.5055
+lon = -0.0754
+source = "nominatim: Tower Bridge, England"
+checked = false
+
+[ports.925]
+name = "Otaru, Japan"
+country = "Japan"
+lat = 43.1907
+lon = 140.9946
+source = "nominatim: Otaru, Japan"
+checked = false
+
+[ports.928]
+name = "London, England"
+country = "United Kingdom"
+lat = 51.5074
+lon = -0.1278
+source = "nominatim: London, England"
+checked = false
+
+[ports.935]
+name = "Nuuk, Greenland"
+country = "Greenland"
+lat = 64.1767
+lon = -51.7361
+source = "nominatim: Nuuk, Greenland"
+checked = false
+
+[ports.970]
+name = "Fairbanks, AK"
+country = "United States"
+lat = 64.8378
+lon = -147.7167
+source = "nominatim: Fairbanks, AK"
+checked = false
+
+[ports.972]
+name = "Basel, Switzerland"
+country = "Switzerland"
+lat = 47.5581
+lon = 7.5878
+source = "nominatim: Basel, Switzerland"
+checked = false
+
+[ports.973]
+name = "Budapest, Hungary"
+country = "Hungary"
+lat = 47.4818
+lon = 19.1449
+source = "nominatim: Budapest, Hungary"
+checked = false
+
+[ports.977]
+name = "Hamburg, Germany"
+country = "Germany"
+lat = 53.5502
+lon = 10.0013
+source = "nominatim: Hamburg, Germany"
+checked = false
+
+[ports.982]
+name = "Porto, Portugal"
+country = "Portugal"
+lat = 41.1502
+lon = -8.6103
+source = "nominatim: Porto, Portugal"
+checked = false
+
+[ports.986]
+name = "Brest, France"
+country = "France"
+lat = 48.3912
+lon = -4.4851
+source = "nominatim: Brest, France"
+checked = false
+
+[ports.991]
+name = "Santa Cruz, Tenerife, Canary Islands"
+country = "Spain"
+lat = 28.4672
+lon = -16.2508
+source = "nominatim: Santa Cruz, Tenerife, Canary Islands"
+checked = false
+
+[ports.1031]
+name = "Puerto Natales, Chile"
+country = "Chile"
+lat = -51.7262
+lon = -72.5060
+source = "nominatim: Puerto Natales, Chile"
+checked = false
+
+[ports.1038]
+name = "Fuerte Amador, Panama"
+country = "Panama"
+lat = 8.9108
+lon = -79.5195
+source = "nominatim: Fuerte Amador, Panama"
+checked = false
+
+[ports.1058]
+name = "La Paz, Mexico"
+country = "Mexico"
+lat = 24.1620
+lon = -110.3159
+source = "nominatim: La Paz, Mexico"
+checked = false
+
+[ports.1090]
+name = "Anchorage (Whittier), AK"
+country = "United States"
+lat = 60.7731
+lon = -148.6839
+source = "nominatim: Whittier, AK"
+checked = false
+
+[ports.1104]
+name = "Brugge, Belgium"
+country = "Belgium"
+lat = 51.2086
+lon = 3.2268
+source = "nominatim: Brugge, Belgium"
+checked = false
+
+[ports.1148]
+name = "Paris, France"
+country = "France"
+lat = 48.8589
+lon = 2.3200
+source = "nominatim: Paris, France"
+checked = false
+
+[ports.1224]
+name = "Port Williams, Chile"
+country = "Chile"
+lat = -54.9358
+lon = -67.6063
+source = "nominatim: Puerto Williams, Chile"
+checked = false
+
+[ports.1225]
+name = "Itajai, Brazil"
+country = "Brazil"
+lat = -26.9047
+lon = -48.6553
+source = "nominatim: Itajai, Brazil"
+checked = false
+
+[ports.1226]
+name = "Paranagua, Brazil"
+country = "Brazil"
+lat = -25.5149
+lon = -48.5227
+source = "nominatim: Paranagua, Brazil"
+checked = false
+
+[ports.1228]
+name = "Laem Chabang, Thailand"
+country = "Thailand"
+lat = 13.0879
+lon = 100.9257
+source = "nominatim: Laem Chabang, Thailand"
+checked = false
+
+[ports.1229]
+name = "Ho Chi Minh City (Saigon), Vietnam"
+country = "Vietnam"
+lat = 10.7737
+lon = 106.7166
+source = "nominatim: Saigon, Vietnam"
+checked = false
+
+[ports.1247]
+name = "Santo Domingo, Dominican Republic"
+country = "Dominican Republic"
+lat = 18.4714
+lon = -69.8918
+source = "nominatim: Santo Domingo, Dominican Republic"
+checked = false
+
+[ports.1248]
+name = "Nosy Be, Madagascar"
+country = "Madagascar"
+lat = -13.3119
+lon = 48.2534
+source = "nominatim: Nosy Be, Madagascar"
+checked = false
+
+[ports.1314]
+name = "Savona, Italy"
+country = "Italy"
+lat = 44.2334
+lon = 8.2526
+source = "nominatim: Savona, Italy"
+checked = false
+
+[ports.1316]
+name = "Naples, Italy"
+country = "Italy"
+lat = 40.8359
+lon = 14.2488
+source = "nominatim: Naples, Italy"
+checked = false
+
+[ports.1325]
+name = "Tenerife, Canary Islands"
+lat = 28.2936
+lon = -16.6214
+source = "nominatim: Tenerife, Canary Islands"
+checked = false
+alias_of = 991
+
+[ports.1352]
+name = "Santiago, Chile"
+country = "Chile"
+lat = -33.4377
+lon = -70.6511
+source = "nominatim: Santiago, Chile"
+checked = false
+
+[ports.1353]
+name = "Los Angeles (Long Beach), CA"
+country = "United States"
+lat = 33.7690
+lon = -118.1916
+source = "nominatim: Long Beach, CA"
+checked = false
+
+[ports.1368]
+name = "Troy (Albany), NY"
+country = "United States"
+lat = 42.6512
+lon = -73.7550
+source = "nominatim: Albany, NY"
+checked = false
+
+[ports.1479]
+name = "Liverpool, England"
+country = "United Kingdom"
+lat = 53.3933
+lon = -2.9166
+source = "nominatim: Liverpool, England"
+checked = false
+
+[ports.1493]
+name = "Trieste, Italy"
+country = "Italy"
+lat = 45.6496
+lon = 13.7773
+source = "nominatim: Trieste, Italy"
+checked = false
+
+[ports.1508]
+name = "Bayonne, NJ"
+country = "United States"
+lat = 40.6687
+lon = -74.1143
+source = "nominatim: Bayonne, NJ"
+checked = false
+
+[ports.1509]
+name = "New York, NY"
+country = "United States"
+lat = 40.7127
+lon = -74.0060
+source = "nominatim: New York, NY"
+checked = false
+
+[ports.1517]
+name = "Quito, Ecuador"
+country = "Ecuador"
+lat = -0.2202
+lon = -78.5123
+source = "nominatim: Quito, Ecuador"
+checked = false
+
+[ports.1518]
+name = "Baltra, Galapagos Islands, Ecuador"
+country = "Ecuador"
+lat = -0.4478
+lon = -90.2732
+source = "nominatim: Isla Baltra, Galapagos"
+checked = false
+
+[ports.1530]
+name = "Pensacola, FL"
+country = "United States"
+lat = 30.4213
+lon = -87.2169
+source = "nominatim: Pensacola, FL"
+checked = false
+
+[ports.1544]
+name = "Calgary, Canada"
+country = "Canada"
+lat = 51.0456
+lon = -114.0575
+source = "nominatim: Calgary, Canada"
+checked = false
+
+[ports.1546]
+name = "Glacier Bay National Park & Preserve, AK"
+country = "United States"
+lat = 58.4579
+lon = -135.9064
+source = "nominatim: Bartlett Cove, Alaska"
+checked = false
+
+[ports.1549]
+name = "Washington, DC"
+country = "United States"
+lat = 38.8951
+lon = -77.0364
+source = "nominatim: Washington, DC"
+checked = false
+
+[ports.1551]
+name = "Bangor, ME"
+country = "United States"
+lat = 44.8016
+lon = -68.7713
+source = "nominatim: Bangor, ME"
+checked = false
+
+[ports.1553]
+name = "Stockholm, Sweden"
+country = "Sweden"
+lat = 59.3251
+lon = 18.0711
+source = "nominatim: Stockholm, Sweden"
+checked = false
+
+[ports.1562]
+name = "Nairobi, Kenya"
+country = "Kenya"
+lat = -1.2890
+lon = 36.8173
+source = "nominatim: Nairobi, Kenya"
+checked = false
+
+[ports.1566]
+name = "New York (Brooklyn), NY"
+country = "United States"
+lat = 40.6526
+lon = -73.9497
+source = "nominatim: Brooklyn, NY"
+checked = false
+
+[ports.1604]
+name = "Athens (Lavrion), Greece"
+country = "Greece"
+lat = 37.7143
+lon = 24.0548
+source = "nominatim: Lavrion, Greece"
+checked = false
+
+[ports.1605]
+name = "Edinburgh, Scotland"
+country = "United Kingdom"
+lat = 55.9533
+lon = -3.1884
+source = "nominatim: Edinburgh, Scotland"
+checked = false
+
+[ports.1607]
+name = "Zadar, Croatia"
+country = "Croatia"
+lat = 44.1169
+lon = 15.2353
+source = "nominatim: Zadar, Croatia"
+checked = false
+
+[ports.1632]
+name = "Incheon, South Korea"
+country = "South Korea"
+lat = 37.4560
+lon = 126.7052
+source = "nominatim: Incheon, South Korea"
+checked = false
+
+[ports.1633]
+name = "Maceio, Brazil"
+country = "Brazil"
+lat = -9.6477
+lon = -35.7339
+source = "nominatim: Maceio, Brazil"
+checked = false
+
+[ports.1657]
+name = "Athens, Greece"
+country = "Greece"
+lat = 37.9756
+lon = 23.7348
+source = "nominatim: Athens, Greece"
+checked = false
+
+[ports.1665]
+name = "Sokhna, Egypt"
+country = "Egypt"
+lat = 29.6396
+lon = 32.3057
+source = "nominatim: Sokhna, Egypt"
+checked = false
+
+[ports.1685]
+name = "Grand Canary Island, Canary Islands"
+lat = 28.1289
+lon = -15.4349
+source = "nominatim: Gran Canaria"
+checked = false
+alias_of = 487
+
+[ports.1686]
+name = "Santa Cruz, La Palma, Canary Islands"
+country = "Spain"
+lat = 28.6800
+lon = -17.7600
+source = "hand: Santa Cruz de La Palma"
+checked = false
+
+[ports.1688]
+name = "Kirkenes, Norway"
+country = "Norway"
+lat = 69.7271
+lon = 30.0449
+source = "nominatim: Kirkenes, Norway"
+checked = false
+
+[ports.1691]
+name = "Portsmouth, England"
+country = "United Kingdom"
+lat = 50.8000
+lon = -1.0906
+source = "nominatim: Portsmouth, England"
+checked = false
+
+[ports.1692]
+name = "Bangkok (Klong Toey), Thailand"
+country = "Thailand"
+lat = 13.7000
+lon = 100.5700
+source = "hand: Khlong Toei port, Bangkok"
+checked = false
+
+[ports.1704]
+name = "Cusco, Peru"
+country = "Peru"
+lat = -13.5171
+lon = -71.9785
+source = "nominatim: Cusco, Peru"
+checked = false
+
+[ports.1719]
+name = "Chiang Mai, Thailand"
+country = "Thailand"
+lat = 18.7883
+lon = 98.9859
+source = "nominatim: Chiang Mai, Thailand"
+checked = false
+
+[ports.1724]
+name = "Banff, AB, Canada"
+country = "Canada"
+lat = 51.1751
+lon = -115.5721
+source = "nominatim: Banff, AB, Canada"
+checked = false
+
+[ports.1730]
+name = "Longyearbyen, Spitsbergen, Norway"
+country = "Norway"
+lat = 78.2232
+lon = 15.6464
+source = "nominatim: Longyearbyen, Spitsbergen, Norway"
+checked = false
+
+[ports.1736]
+name = "London (Greenwich), England"
+country = "United Kingdom"
+lat = 51.4821
+lon = -0.0045
+source = "nominatim: Greenwich, England"
+checked = false
+
+[ports.1781]
+name = "Nice, France"
+country = "France"
+lat = 43.7009
+lon = 7.2684
+source = "nominatim: Nice, France"
+checked = false
+
+[ports.1789]
+name = "Anchorage, AK"
+country = "United States"
+lat = 61.2163
+lon = -149.8949
+source = "nominatim: Anchorage, AK"
+checked = false
+
+[ports.1801]
+name = "La Spezia, Italy"
+country = "Italy"
+lat = 44.2384
+lon = 9.6912
+source = "nominatim: La Spezia, Italy"
+checked = false
+
+[ports.1806]
+name = "Brindisi, Italy"
+country = "Italy"
+lat = 40.6359
+lon = 17.6885
+source = "nominatim: Brindisi, Italy"
+checked = false
+
+[ports.1816]
+name = "Doha, Qatar"
+country = "Qatar"
+lat = 25.3109
+lon = 51.5082
+source = "nominatim: Doha, Qatar"
+checked = false
+
+[ports.1840]
+name = "Amsterdam (IJmuiden), Netherlands"
+country = "Netherlands"
+lat = 52.4574
+lon = 4.6116
+source = "nominatim: IJmuiden, Netherlands"
+checked = false
+
+[ports.1863]
+name = "Koror, Palau"
+country = "Palau"
+lat = 7.2260
+lon = 134.1312
+source = "nominatim: Koror, Palau"
+checked = false
+
+[ports.1891]
+name = "Benoa, Bali, Indonesia"
+country = "Indonesia"
+lat = -8.8033
+lon = 115.2097
+source = "nominatim: Benoa, Bali, Indonesia"
+checked = false
+
+[ports.2030]
+name = "Hanoi, Vietnam"
+country = "Vietnam"
+lat = 21.0283
+lon = 105.8540
+source = "nominatim: Hanoi, Vietnam"
+checked = false
+
+[ports.2031]
+name = "Tokyo (Harumi), Japan"
+country = "Japan"
+lat = 35.6527
+lon = 139.7786
+source = "nominatim: Harumi, Japan"
+checked = false
+
+[ports.2035]
+name = "San Jose, Costa Rica"
+country = "Costa Rica"
+lat = 9.9328
+lon = -84.0796
+source = "nominatim: San Jose, Costa Rica"
+checked = false
+
+[ports.2047]
+name = "Duluth, MN"
+country = "United States"
+lat = 46.7838
+lon = -92.1053
+source = "nominatim: Duluth, MN"
+checked = false
+
+[ports.2048]
+name = "St. Petersburg, FL"
+country = "United States"
+lat = 27.7712
+lon = -82.6340
+source = "nominatim: St. Petersburg, FL"
+checked = false
+
+[ports.2134]
+name = "Milwaukee, WI"
+country = "United States"
+lat = 43.0386
+lon = -87.9091
+source = "nominatim: Milwaukee, WI"
+checked = false
+
+[ports.2138]
+name = "Oswego, NY"
+country = "United States"
+lat = 43.4113
+lon = -76.1280
+source = "nominatim: Oswego, NY"
+checked = false
+
+[ports.2206]
+name = "Aberdeen, Scotland"
+country = "United Kingdom"
+lat = 57.1482
+lon = -2.0928
+source = "nominatim: Aberdeen, Scotland"
+checked = false
+
+[ports.2220]
+name = "Sarande, Albania"
+country = "Albania"
+lat = 39.8752
+lon = 20.0065
+source = "nominatim: Sarande, Albania"
+checked = false
+
+[ports.2230]
+name = "Los Angeles (San Pedro), CA"
+country = "United States"
+lat = 33.7359
+lon = -118.2923
+source = "nominatim: San Pedro, CA"
+checked = false
+
+[ports.2233]
+name = "Tema, Ghana"
+country = "Ghana"
+lat = 5.6596
+lon = -0.0097
+source = "nominatim: Tema, Ghana"
+checked = false
+
+[ports.2315]
+name = "Larnaca, Cyprus"
+country = "Cyprus"
+lat = 34.9236
+lon = 33.6236
+source = "nominatim: Larnaca, Cyprus"
+checked = false
+
+[ports.2494]
+name = "New York (Chelsea Piers), NY"
+country = "United States"
+lat = 40.7467
+lon = -74.0100
+source = "nominatim: Chelsea Piers, NY"
+checked = false
+
+[ports.2504]
+name = "La Seyne-sur-Mer, France"
+country = "France"
+lat = 43.1008
+lon = 5.8789
+source = "nominatim: La Seyne-sur-Mer, France"
+checked = false
+
+[ports.2619]
+name = "Venice (Marghera), Italy"
+country = "Italy"
+lat = 45.4758
+lon = 12.2248
+source = "nominatim: Marghera, Italy"
+checked = false
+
+[ports.2928]
+name = "Troon, Scotland"
+country = "United Kingdom"
+lat = 55.5438
+lon = -4.6639
+source = "nominatim: Troon, Scotland"
+checked = false
+
+[ports.3066]
+name = "Kumamoto, Japan"
+country = "Japan"
+lat = 32.6450
+lon = 130.6341
+source = "nominatim: Kumamoto, Japan"
+checked = false
+
+[ports.3087]
+name = "Limerick, Ireland"
+country = "Ireland"
+lat = 52.6613
+lon = -8.6301
+source = "nominatim: Limerick, Ireland"
+checked = false
+
+[ports.3309]
+name = "Camboriu, Brazil"
+country = "Brazil"
+lat = -27.0274
+lon = -48.6536
+source = "nominatim: Camboriu, Brazil"
+checked = false
+
+[ports.3418]
+name = "Fredrikstad, Norway"
+country = "Norway"
+lat = 59.1862
+lon = 10.8680
+source = "nominatim: Fredrikstad, Norway"
+checked = false
+
+[ports.3432]
+name = "Taranto, Italy"
+country = "Italy"
+lat = 40.5488
+lon = 17.0806
+source = "nominatim: Taranto, Italy"
+checked = false
+
+[ports.3482]
+name = "Tacoma, WA"
+country = "United States"
+lat = 47.2455
+lon = -122.4383
+source = "nominatim: Tacoma, WA"
+checked = false
+
+[ports.3498]
+name = "Pointe-a-Pitre, Guadeloupe"
+country = "Guadeloupe"
+lat = 16.2409
+lon = -61.5334
+source = "nominatim: Pointe-a-Pitre, Guadeloupe"
+checked = false
+
+[ports.3642]
+name = "Tokyo (Koto City), Japan"
+country = "Japan"
+lat = 35.6726
+lon = 139.8173
+source = "nominatim: Koto City, Japan"
+checked = false
+
+[ports.3680]
+name = "Chicago (Navy Pier), IL"
+country = "United States"
+lat = 41.8918
+lon = -87.6041
+source = "nominatim: Navy Pier, IL"
+checked = false
+
+[ports.3696]
+name = "Venice (Fusina), Italy"
+country = "Italy"
+lat = 45.4191
+lon = 12.2578
+source = "nominatim: Fusina, Italy"
+checked = false
+
+[ports.3699]
+name = "Venice (Chioggia), Italy"
+country = "Italy"
+lat = 45.2179
+lon = 12.2271
+source = "nominatim: Chioggia, Italy"
+checked = false
+
+[ports.3701]
+name = "Glasgow, Scotland"
+country = "United Kingdom"
+lat = 55.8612
+lon = -4.2502
+source = "nominatim: Glasgow, Scotland"
+checked = false
+
+[ports.3737]
+name = "Palm Beach, FL"
+country = "United States"
+lat = 26.6280
+lon = -80.4494
+source = "nominatim: Palm Beach, FL"
+checked = false
+
+[ports.3738]
+name = "Syracuse, NY"
+country = "United States"
+lat = 43.0481
+lon = -76.1474
+source = "nominatim: Syracuse, NY"
+checked = false
+
+[ports.933]
+name = "Mindelo, Cape Verde"
+country = "Cape Verde"
+lat = 16.8873
+lon = -24.9864
+source = "nominatim: Mindelo, Cape Verde"
+checked = false
