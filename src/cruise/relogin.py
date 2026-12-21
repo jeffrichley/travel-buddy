@@ -65,7 +65,7 @@ class ReloginFetcher:
         page = self._inner.fetch(url)
         if not needs_login(page):
             return page
-        self._say("Session expired: log in again in the browser window ...")
+        self._say("Session expired: logging in again ...")
         path = cookies_path(self._store)
         save_cookies(path, self._browser.login())
         self._inner = self._make_fetcher(load_cookies(path) or {})

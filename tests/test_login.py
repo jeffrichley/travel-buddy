@@ -7,6 +7,7 @@ from typer.testing import CliRunner
 from cruise.cli import Deps, app
 from cruise.cookies import COOKIE_NAMES
 from cruise.http import SITE, Fetcher, Page
+from cruise.login import LoginError, QuietFirst
 from helpers import FakeBrowser, FakeFetcher
 
 TICKER_URL = f"{SITE}/ticker.cfm"
@@ -106,3 +107,44 @@ def test_login_is_quiet_about_the_zip_once_config_has_one(
     result = cli.invoke(app, ["login"], obj=deps)
     assert result.exit_code == 0
     assert "member_zip" not in result.output
+
+
+class _Refusing:
+    """A quiet login that the site refuses."""
+
+    def __init__(self) -> None:
+        self.opened = 0
+
+    def login(self) -> dict[str, str]:
+        self.opened += 1
+        raise LoginError("the site refused the browser")
+
+
+def test_quiet_login_is_used_when_it_works() -> None:
+    quiet, shown, said = FakeBrowser(JAR), FakeBrowser({}), []
+    assert QuietFirst(quiet, shown, said.append).login() == JAR
+    assert (quiet.opened, shown.opened, said) == (1, 0, [])
+
+
+def test_a_refused_quiet_login_falls_back_to_the_window_and_says_why() -> None:
+    quiet, shown, said = _Refusing(), FakeBrowser(JAR), []
+    assert QuietFirst(quiet, shown, said.append).login() == JAR
+    assert (quiet.opened, shown.opened) == (1, 1)
+    assert len(said) == 1
+    assert "the site refused the browser" in said[0]
+
+
+def test_login_show_opens_the_window_instead(
+    cli: CliRunner, tmp_path: Path, logged_in_pages: dict[str, Page]
+) -> None:
+    quiet, shown = FakeBrowser(JAR), FakeBrowser(JAR)
+    deps = Deps(
+        tmp_path,
+        quiet,
+        lambda _c: FakeFetcher(logged_in_pages),
+        shown_browser=shown,
+    )
+    assert cli.invoke(app, ["login", "--show"], obj=deps).exit_code == 0
+    assert (quiet.opened, shown.opened) == (0, 1)
+    assert cli.invoke(app, ["login"], obj=deps).exit_code == 0
+    assert (quiet.opened, shown.opened) == (1, 1)

@@ -16,7 +16,7 @@ from rich.console import Console
 from typer.core import TyperGroup
 
 from cruise.backup import BackupError, StoreTooNew
-from cruise.browser import PlaywrightBrowser
+from cruise.browser import HeadlessBrowser, PlaywrightBrowser
 from cruise.catalog import run_catalog
 from cruise.config import member_email, politeness, politeness_problems
 from cruise.http import Fetcher, HttpxFetcher
@@ -24,7 +24,7 @@ from cruise.journey import Journey, JourneySpec
 from cruise.journey_cli import journey_app
 from cruise.journey_find import catalog_notice
 from cruise.journey_look import run_saved_journeys
-from cruise.login import LoginBrowser, run_login
+from cruise.login import LoginBrowser, QuietFirst, run_login
 from cruise.look import run_look
 from cruise.nominatim import NominatimGeocoder
 from cruise.notify import NotifyError, notify
@@ -104,7 +104,7 @@ class Deps:
 
     Attributes:
         store: The store directory.
-        browser: Opens the login window.
+        browser: Logs in, without a window when it can.
         make_fetcher: Builds a plain-HTTP fetcher from session cookies.
         clock: The current time, for stamping runs.
         open_report: Shows the report file to the user (default: the web browser).
@@ -113,6 +113,8 @@ class Deps:
         geocoder: Looks up new port ids; None skips geocoding.
         editor: Opens a file for editing and waits; returns its exit code.
         meter: Counts the retries the fetcher makes, for the page cap.
+        shown_browser: Logs in in a visible window, for `login --show`; None uses
+            `browser`.
     """
 
     store: Path
@@ -125,6 +127,7 @@ class Deps:
     geocoder: Geocoder | None = None
     editor: Callable[[Path], int] = run_editor
     meter: Meter = field(default_factory=Meter)
+    shown_browser: LoginBrowser | None = None
 
 
 def _paced_httpx(
@@ -157,13 +160,19 @@ def _paced_httpx(
 def _default_deps() -> Deps:
     store = store_dir(os.environ)
     meter = Meter()
+    email = lambda: member_email(config_path(store))  # noqa: E731
+    shown = PlaywrightBrowser(email)
+    stderr = Console(stderr=True)
     return Deps(
         store,
-        PlaywrightBrowser(lambda: member_email(config_path(store))),
+        QuietFirst(
+            HeadlessBrowser(email), shown, lambda s: stderr.print(s, markup=False)
+        ),
         _paced_httpx(store, meter),
         ports_path=PORTS_FILE,
         geocoder=NominatimGeocoder(),
         meter=meter,
+        shown_browser=shown,
     )
 
 
@@ -205,11 +214,17 @@ def _upgrade_note(deps: Deps, *, note: bool) -> None:
 
 
 @app.command()
-def login(ctx: typer.Context) -> None:
-    """Log in in a browser window and save the session cookies."""
+def login(
+    ctx: typer.Context,
+    show: Annotated[
+        bool, typer.Option("--show", help="Log in in a visible browser window.")
+    ] = False,
+) -> None:
+    """Log in (without a window when member_email is set) and save the cookies."""
     deps: Deps = ctx.obj
     console = Console()
-    ok = run_login(deps.store, deps.browser, deps.make_fetcher, console.print)
+    browser = (deps.shown_browser or deps.browser) if show else deps.browser
+    ok = run_login(deps.store, browser, deps.make_fetcher, console.print)
     if not ok:
         raise typer.Exit(1)
 
