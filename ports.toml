@@ -2331,6 +2331,7 @@ checked = false
 
 [ports.33]
 name = "Bora Bora, Society Islands"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -2416,6 +2417,7 @@ checked = false
 
 [ports.78]
 name = "Easter Island, Chilean dependency"
+country = "Chile"
 source = "none"
 checked = false
 
@@ -2429,6 +2431,7 @@ checked = false
 
 [ports.88]
 name = "Gibraltar, UK Territory"
+country = "Gibraltar"
 source = "none"
 checked = false
 
@@ -2466,6 +2469,7 @@ checked = false
 
 [ports.110]
 name = "Huahine, Society Islands"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -2551,6 +2555,7 @@ checked = false
 
 [ports.151]
 name = "Moorea, Society Islands"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -2636,6 +2641,7 @@ checked = false
 
 [ports.181]
 name = "Philippines (Kalanggaman Private Island)"
+country = "Philippines"
 source = "none"
 checked = false
 
@@ -3121,6 +3127,7 @@ checked = false
 
 [ports.405]
 name = "Ceuta, Spanish Territory"
+country = "Spain"
 source = "none"
 checked = false
 
@@ -3134,6 +3141,7 @@ checked = false
 
 [ports.409]
 name = "Torshavn, Faroe Islands, Denmark"
+country = "Faroe Islands"
 source = "none"
 checked = false
 
@@ -3179,6 +3187,7 @@ checked = false
 
 [ports.418]
 name = "King's Wharf, Bermuda"
+country = "Bermuda"
 source = "none"
 checked = false
 
@@ -3352,6 +3361,7 @@ checked = false
 
 [ports.465]
 name = "Raiatea, Society Islands"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -3389,6 +3399,7 @@ checked = false
 
 [ports.472]
 name = "Fakarava, Tuamotu Islands"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -3634,6 +3645,7 @@ checked = false
 
 [ports.525]
 name = "Staffa, Scotland (Expedition Cruising)"
+country = "United Kingdom"
 source = "none"
 checked = false
 
@@ -3751,6 +3763,7 @@ checked = false
 
 [ports.557]
 name = "St. Helena, UK Territory"
+country = "Saint Helena"
 source = "none"
 checked = false
 
@@ -3964,6 +3977,7 @@ checked = false
 
 [ports.626]
 name = "Mayotte, Comoro Islands"
+country = "Mayotte"
 source = "none"
 checked = false
 
@@ -4129,6 +4143,7 @@ checked = false
 
 [ports.672]
 name = "Pointe des Galets, Reunion Island"
+country = "Reunion"
 source = "none"
 checked = false
 
@@ -4174,6 +4189,7 @@ checked = false
 
 [ports.691]
 name = "Nevis, British West Indies"
+country = "Saint Kitts and Nevis"
 source = "none"
 checked = false
 
@@ -4475,6 +4491,7 @@ checked = false
 
 [ports.875]
 name = "Kao-hsiung, Taiwan"
+country = "Taiwan"
 source = "none"
 checked = false
 
@@ -4928,6 +4945,7 @@ checked = false
 
 [ports.1054]
 name = "Cape Horn (Scenic Cruising)"
+country = "Chile"
 source = "none"
 checked = false
 
@@ -4949,6 +4967,7 @@ checked = false
 
 [ports.1180]
 name = "Aitutaki Atoll, Cook Islands"
+country = "Cook Islands"
 source = "none"
 checked = false
 
@@ -4986,11 +5005,13 @@ checked = false
 
 [ports.1192]
 name = "Niue Island, Niue, New Zealand"
+country = "Niue"
 source = "none"
 checked = false
 
 [ports.1193]
 name = "Palmerston Atoll, Cook Islands"
+country = "Cook Islands"
 source = "none"
 checked = false
 
@@ -5044,6 +5065,7 @@ checked = false
 
 [ports.1209]
 name = "Saipan, N. Marianas Islands, U.S. Territory"
+country = "Northern Mariana Islands"
 source = "none"
 checked = false
 
@@ -5145,6 +5167,7 @@ checked = false
 
 [ports.1258]
 name = "Rangiroa, Society Islands"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -5190,11 +5213,13 @@ checked = false
 
 [ports.1279]
 name = "Ha'apai Group, Tonga"
+country = "Tonga"
 source = "none"
 checked = false
 
 [ports.1281]
 name = "Kadavu Group, Fiji"
+country = "Fiji"
 source = "none"
 checked = false
 
@@ -5240,6 +5265,7 @@ checked = false
 
 [ports.1297]
 name = "Kapingamarangi Atoll, Pohnpei"
+country = "Federated States of Micronesia"
 source = "none"
 checked = false
 
@@ -5309,11 +5335,13 @@ checked = false
 
 [ports.1343]
 name = "South Georgia Island (Expedition Cruising)"
+country = "South Georgia"
 source = "none"
 checked = false
 
 [ports.1346]
 name = "Antarctic Peninsula (Expedition Cruising)"
+country = "Antarctica"
 source = "none"
 checked = false
 
@@ -5399,6 +5427,7 @@ checked = false
 
 [ports.1446]
 name = "Szcsecin, Poland"
+country = "Poland"
 source = "none"
 checked = false
 
@@ -5588,6 +5617,7 @@ checked = false
 
 [ports.1674]
 name = "Ronne, Bornholm Island, Denmark"
+country = "Denmark"
 source = "none"
 checked = false
 
@@ -5649,11 +5679,13 @@ checked = false
 
 [ports.1731]
 name = "Svalbard Archipelago, Norway (Expedition Cruising)"
+country = "Norway"
 source = "none"
 checked = false
 
 [ports.1740]
 name = "Lundy, England (Expedition Cruising)"
+country = "United Kingdom"
 source = "none"
 checked = false
 
@@ -5915,6 +5947,7 @@ checked = false
 
 [ports.1900]
 name = "Commonwealth Bay, Antarctica (Expedition Cruising)"
+country = "Antarctica"
 source = "none"
 checked = false
 
@@ -5944,11 +5977,13 @@ checked = false
 
 [ports.1921]
 name = "Ghizo Island, Solomons"
+country = "Solomon Islands"
 source = "none"
 checked = false
 
 [ports.1923]
 name = "Jayapura, Papua Province, Indonesia"
+country = "Indonesia"
 source = "none"
 checked = false
 
@@ -5962,6 +5997,7 @@ checked = false
 
 [ports.1928]
 name = "Kennedy Island, Solomons"
+country = "Solomon Islands"
 source = "none"
 checked = false
 
@@ -6023,6 +6059,7 @@ checked = false
 
 [ports.1982]
 name = "Santa Ana Island, Solomons"
+country = "Solomon Islands"
 source = "none"
 checked = false
 
@@ -6060,6 +6097,7 @@ checked = false
 
 [ports.2008]
 name = "South Shetland Islands (Expedition Cruising)"
+country = "Antarctica"
 source = "none"
 checked = false
 
@@ -6073,11 +6111,13 @@ checked = false
 
 [ports.2017]
 name = "Lofoten Islands, Norway"
+country = "Norway"
 source = "none"
 checked = false
 
 [ports.2018]
 name = "PIO X Glacier, Chile (Expedition Cruising)"
+country = "Chile"
 source = "none"
 checked = false
 
@@ -6131,6 +6171,7 @@ checked = false
 
 [ports.2055]
 name = "Brodick, Scotland (Expedition Cruising)"
+country = "United Kingdom"
 source = "none"
 checked = false
 
@@ -6160,6 +6201,7 @@ checked = false
 
 [ports.2116]
 name = "Tasiilaq, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -6189,6 +6231,7 @@ checked = false
 
 [ports.2127]
 name = "Qikiqtarjuaq, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -6466,6 +6509,7 @@ checked = false
 
 [ports.2273]
 name = "Champagne Bay, Vanuatu"
+country = "Vanuatu"
 source = "none"
 checked = false
 
@@ -6487,6 +6531,7 @@ checked = false
 
 [ports.2278]
 name = "Klaksvik, Faroe Islands, Denmark"
+country = "Faroe Islands"
 source = "none"
 checked = false
 
@@ -6588,11 +6633,13 @@ checked = false
 
 [ports.2318]
 name = "St. Vincent, Cape Verde Islands"
+country = "Cape Verde"
 source = "none"
 checked = false
 
 [ports.2321]
 name = "Marovo Lagoon, Vangunu Islands, Solomon Islands"
+country = "Solomon Islands"
 source = "none"
 checked = false
 
@@ -6606,6 +6653,7 @@ checked = false
 
 [ports.2327]
 name = "Chilean Fjords At Sea"
+country = "Chile"
 source = "none"
 checked = false
 
@@ -6635,6 +6683,7 @@ checked = false
 
 [ports.2340]
 name = "Kimberley Coast, Australia (Whirlpool Passage)"
+country = "Australia"
 source = "none"
 checked = false
 
@@ -6664,6 +6713,7 @@ checked = false
 
 [ports.2375]
 name = "Lamalera Village, Lomblen Island, Indonesia"
+country = "Indonesia"
 source = "none"
 checked = false
 
@@ -6733,11 +6783,13 @@ checked = false
 
 [ports.2438]
 name = "Isabella Bay, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
 [ports.2445]
 name = "Levuka, Ovalau, Fiji"
+country = "Fiji"
 source = "none"
 checked = false
 
@@ -6831,6 +6883,7 @@ checked = false
 
 [ports.2548]
 name = "Kalabahi (Takpala), Indonesia"
+country = "Indonesia"
 source = "none"
 checked = false
 
@@ -6852,6 +6905,7 @@ checked = false
 
 [ports.2566]
 name = "Kepez (Troy & Gallipoli), Turkey"
+country = "Turkey"
 source = "none"
 checked = false
 
@@ -6865,6 +6919,7 @@ checked = false
 
 [ports.2593]
 name = "Alcudia, Majorca, Spain"
+country = "Spain"
 source = "none"
 checked = false
 
@@ -6886,11 +6941,13 @@ checked = false
 
 [ports.2614]
 name = "Garibaldi Fjord, Chile"
+country = "Chile"
 source = "none"
 checked = false
 
 [ports.2621]
 name = "Ocean Cay Marine Reserve, Bahamas"
+country = "Bahamas"
 source = "none"
 checked = false
 
@@ -6928,6 +6985,7 @@ checked = false
 
 [ports.2672]
 name = "Cambridge Bay, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -6949,6 +7007,7 @@ checked = false
 
 [ports.2713]
 name = "Hvalsey, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -6962,6 +7021,7 @@ checked = false
 
 [ports.2716]
 name = "Northeast Greenland National Park, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -7007,16 +7067,19 @@ checked = false
 
 [ports.2732]
 name = "Evighedsfjord, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
 [ports.2736]
 name = "Scoresbysund Fjord System (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
 [ports.2742]
 name = "Qassiarsuk, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -7038,11 +7101,13 @@ checked = false
 
 [ports.2760]
 name = "Lady Franklin Island, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
 [ports.2763]
 name = "Lower Savage Islands, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7088,6 +7153,7 @@ checked = false
 
 [ports.2801]
 name = "Monumental Island, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7101,11 +7167,13 @@ checked = false
 
 [ports.2806]
 name = "Nightingale Island, St. Helena, UK Territory"
+country = "Saint Helena"
 source = "none"
 checked = false
 
 [ports.2810]
 name = "Torngat Mountains National Park, NL, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7135,6 +7203,7 @@ checked = false
 
 [ports.2841]
 name = "Resolution Island, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7172,6 +7241,7 @@ checked = false
 
 [ports.2855]
 name = "Disko Bay, Ilulissat, Greenland"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -7193,6 +7263,7 @@ checked = false
 
 [ports.2865]
 name = "Baffin Island, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7214,6 +7285,7 @@ checked = false
 
 [ports.2889]
 name = "Saglek Fjord, NL, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7251,11 +7323,13 @@ checked = false
 
 [ports.2909]
 name = "Nachvak Fjord, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
 [ports.2910]
 name = "Tristan da Cunha, St. Helena, UK Territory"
+country = "Saint Helena"
 source = "none"
 checked = false
 
@@ -7341,16 +7415,19 @@ checked = false
 
 [ports.2941]
 name = "Pangnirtung, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
 [ports.2947]
 name = "Eastern Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
 [ports.2973]
 name = "Ittoqqortoormiit (Constable Point), Greenland"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -7508,16 +7585,19 @@ checked = false
 
 [ports.3149]
 name = "Skomer Island, United Kingdom (Expedition Cruising)"
+country = "United Kingdom"
 source = "none"
 checked = false
 
 [ports.3152]
 name = "Kilronan, Aaron Islands, Ireland"
+country = "Ireland"
 source = "none"
 checked = false
 
 [ports.3167]
 name = "Ellesmere Island, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7579,6 +7659,7 @@ checked = false
 
 [ports.3191]
 name = "San Luis, Capul Island, Philippines"
+country = "Philippines"
 source = "none"
 checked = false
 
@@ -7592,6 +7673,7 @@ checked = false
 
 [ports.3237]
 name = "Prince Christian Sound, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -7637,6 +7719,7 @@ checked = false
 
 [ports.3349]
 name = "Dynjandi, Iceland (Expedition Cruising)"
+country = "Iceland"
 source = "none"
 checked = false
 
@@ -7714,6 +7797,7 @@ checked = false
 
 [ports.3430]
 name = "Melilla, Spanish Territory"
+country = "Spain"
 source = "none"
 checked = false
 
@@ -7751,6 +7835,7 @@ checked = false
 
 [ports.3461]
 name = "Copinsay Island, Scotland (Expedition Cruising)"
+country = "United Kingdom"
 source = "none"
 checked = false
 
@@ -7788,6 +7873,7 @@ checked = false
 
 [ports.3515]
 name = "Kerama-Shoto Islands, Japan"
+country = "Japan"
 source = "none"
 checked = false
 
@@ -7897,6 +7983,7 @@ checked = false
 
 [ports.3653]
 name = "Fury and Hecla Strait (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -7918,11 +8005,13 @@ checked = false
 
 [ports.3675]
 name = "Canada High Arctic (Northwest Passage) (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
 [ports.3676]
 name = "Southern Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -7944,6 +8033,7 @@ checked = false
 
 [ports.3683]
 name = "Rathlin Island, Northern Ireland (Expedition Cruising)"
+country = "United Kingdom"
 source = "none"
 checked = false
 
@@ -7981,6 +8071,7 @@ checked = false
 
 [ports.3744]
 name = "Motu Mahaea, Taha'a, Society Islands"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -7994,6 +8085,7 @@ checked = false
 
 [ports.3751]
 name = "Falkland Islands (Expedition Cruising)"
+country = "Falkland Islands"
 source = "none"
 checked = false
 
@@ -8007,6 +8099,7 @@ checked = false
 
 [ports.3753]
 name = "Juan Fernandez, Chile (Expedition Cruising)"
+country = "Chile"
 source = "none"
 checked = false
 
@@ -8028,11 +8121,13 @@ checked = false
 
 [ports.3763]
 name = "Faroe Islands, Denmark (Expedition Cruising)"
+country = "Faroe Islands"
 source = "none"
 checked = false
 
 [ports.3766]
 name = "Anaa, Tuamotu Islands, French Polynesia"
+country = "French Polynesia"
 source = "none"
 checked = false
 
@@ -8046,11 +8141,13 @@ checked = false
 
 [ports.3774]
 name = "Runavik, Faroe Islands, Denmark"
+country = "Faroe Islands"
 source = "none"
 checked = false
 
 [ports.3775]
 name = "Kekerton Island, Nunavut, Canada"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -8080,6 +8177,7 @@ checked = false
 
 [ports.3787]
 name = "Kokas, West Papua Province, Indonesia"
+country = "Indonesia"
 source = "none"
 checked = false
 
@@ -8101,21 +8199,25 @@ checked = false
 
 [ports.3790]
 name = "Manokwari, West Papua Province, Indonesia"
+country = "Indonesia"
 source = "none"
 checked = false
 
 [ports.3794]
 name = "Northwest Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
 [ports.3796]
 name = "Shetland Islands, Scotland (Expedition Cruising)"
+country = "United Kingdom"
 source = "none"
 checked = false
 
 [ports.3802]
 name = "Cenderawasih Bay, Indonesia (Expedition Cruising)"
+country = "Indonesia"
 source = "none"
 checked = false
 
@@ -8129,6 +8231,7 @@ checked = false
 
 [ports.3807]
 name = "Indian Harbour, NL, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -8142,6 +8245,7 @@ checked = false
 
 [ports.3813]
 name = "Umiivik Bay, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
@@ -8155,21 +8259,25 @@ checked = false
 
 [ports.3817]
 name = "Kangikitsok, Greenland (Expedition Cruising)"
+country = "Greenland"
 source = "none"
 checked = false
 
 [ports.3823]
 name = "Koh Naka Noi, Thailand"
+country = "Thailand"
 source = "none"
 checked = false
 
 [ports.3826]
 name = "Erik Harbour, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
 [ports.3827]
 name = "Diana Island, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -8191,11 +8299,13 @@ checked = false
 
 [ports.3832]
 name = "Dymond Islands, Nunavut, Canada (Expedition Cruising)"
+country = "Canada"
 source = "none"
 checked = false
 
 [ports.3833]
 name = "Isle Royale, French Guiana"
+country = "French Guiana"
 source = "none"
 checked = false
 
@@ -8233,6 +8343,7 @@ checked = false
 
 [ports.3880]
 name = "Cap Wolstenholme, Nunavut, Canada"
+country = "Canada"
 source = "none"
 checked = false
 
@@ -8246,6 +8357,7 @@ checked = false
 
 [ports.3909]
 name = "Reine, Lofoten Islands, Norway"
+country = "Norway"
 source = "none"
 checked = false
 
