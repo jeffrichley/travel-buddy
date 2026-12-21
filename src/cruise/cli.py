@@ -488,6 +488,7 @@ def _geocode_new_ports(
         seen = repo.ports_seen()
     finally:
         repo.close()
+    added: list[Port] = []
     try:
         added = (
             add_new_ports(deps.ports_path, ports, seen, deps.geocoder)
@@ -496,7 +497,6 @@ def _geocode_new_ports(
         )
         if added:
             ports = load_ports(deps.ports_path)
-            _say_new_ports_without_country(console, added)
     except httpx.HTTPError as err:
         console.print(f"Geocoding stopped, never blocking: {err}", markup=False)
     review = review_lines(ports)
@@ -505,6 +505,7 @@ def _geocode_new_ports(
         console.print(
             f"{review[0].rstrip(':')}, listed at the top of the report.", markup=False
         )
+    _say_new_ports_without_country(console, added)  # last, so it is not missed
     return ports
 
 

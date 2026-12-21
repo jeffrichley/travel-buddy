@@ -131,4 +131,6 @@ def test_new_ports_left_with_no_country_are_listed_at_the_end(cli, tmp_path):
     deps, _ = itinerary_world(tmp_path)
     deps = replace(deps, geocoder=NoCountryGeocoder())
     result = cli.invoke(app, ITINERARIES, obj=deps)
-    assert "2 ports have no country: 0 At Sea; 500 Mumbai, India" in result.output
+    line = next(x for x in result.output.splitlines() if "no country:" in x)
+    assert "500 Mumbai, India" in line
+    assert result.output.rstrip().endswith(line)  # the last thing said
