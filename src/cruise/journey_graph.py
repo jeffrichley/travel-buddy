@@ -15,14 +15,17 @@ Two sweeps:
 
 1. Backward, from the Ports that end a Journey, in reverse time order. It cuts the nodes
    that cannot finish before the deadline and gives each survivor its `Tail`: the least
-   price, the most nights and the earliest arrival any completion can have. These are
-   relaxations (counts, budget and visits ignored), so they are bounds, not answers.
+   price, the most nights and the earliest arrival any completion can have, one tail per
+   set of must-visit entries still to touch (a "need"; a node has 2**n of them, and a
+   need no completion can meet is None, which cuts the label). These are relaxations
+   (counts and budget ignored), so they are bounds, not answers.
 2. Forward, in time order, one Sailing at a time. Each node keeps the labels (price,
-   nights) no other label at the node beats, one set per start day when the days a
-   Journey may span depend on it (`max_days`, `min_days`, `fastest`, `earliest`), per
-   Sailing count when a count bound makes it matter, and per arrival ship when that ship
-   may leave before `min_connect` is up (a change of ship or Port waits that long; the
-   same ship from the same Port does not). A label whose optimistic key (the objective's
+   nights, must-visit entries touched, start day) no other label at the node beats: more
+   entries touched is better, and so is a later start day (the deadline moves out and the
+   days shrink) unless `min_days` makes a shorter trip worse, when each start day keeps
+   its own set. Labels are also kept apart per Sailing count when a count bound makes
+   it matter, and per arrival ship when that ship may leave before `min_connect` is up
+   (a change of ship or Port waits that long; the same ship from the same Port does not). A label whose optimistic key (the objective's
    `bound` over the node's `Tail`) is worse than the K-th best Journey found is dropped.
 
 Exactness: the #1 Journey is exact for every objective, because a label is only ever
@@ -177,11 +180,12 @@ class _Search:
         self.first_hi = spec.window_to.toordinal()
         self.horizon = self._horizon()
         self.slots: dict[int, list[_Edge]] = {}
-        self.tails: dict[int, Tail] = {}
-        self._live: dict[int, list[tuple[_Edge, Tail]]] = {}
-        self._agg: dict[int, Tail | None] = {}
+        # Per node, its tail for each set of must-visit entries still to touch.
+        self.tails: dict[int, list[Tail | None]] = {}
+        self._live: dict[int, list[_Edge]] = {}
+        self._agg: dict[int, list[Tail | None] | None] = {}
         self._nb_cache: dict[int, list[tuple[int, float]]] = {}
-        self.labels: dict[int, dict[tuple[int, int, int, int], list[_Label]]] = {}
+        self.labels: dict[int, dict[tuple[int, int, int], list[_Label]]] = {}
         self._ships: dict[tuple[str, str], int] = {}
         self._exempt: dict[int, frozenset[int]] = {}
         self.results = _Results(top, [])
@@ -190,6 +194,9 @@ class _Search:
         self.by_first = (
             spec.max_days is not None or spec.min_days > 0 or objective.uses_first
         )
+        # Without `min_days`, a later start is never worse: the deadline moves out and
+        # the days shrink. So labels from different start days compare, later wins.
+        self.pool_first = self.by_first and spec.min_days == 0
 
     def _horizon(self) -> int:
         spans: list[int] = []
@@ -228,8 +235,8 @@ class _Search:
             found = self._nb_cache[port] = self.nb(port)
         return found
 
-    def live(self, slot: int) -> list[tuple[_Edge, Tail]]:
-        """The Sailings of a slot that can still finish, with their end node's tail.
+    def live(self, slot: int) -> list[_Edge]:
+        """The Sailings of a slot that can still finish.
 
         Filler Sailings under `no_filler` are left out: only a lone one is allowed, and
         `seed` handles that.
@@ -237,25 +244,35 @@ class _Search:
         found = self._live.get(slot)
         if found is None:
             found = self._live[slot] = [
-                (edge, tail)
+                edge
                 for edge in self.slots.get(slot, ())
-                if not edge.filler and (tail := self.tails.get(edge.end)) is not None
+                if not edge.filler and edge.end in self.tails
             ]
         return found
 
-    def _slot_tail(self, slot: int) -> Tail | None:
-        """The best any Sailing of the slot gives: price in, nights, arrival at the end."""
+    def _slot_tail(self, slot: int) -> list[Tail | None] | None:
+        """Per need, the best any Sailing of the slot gives: price in, nights, arrival.
+
+        A need is a set of must-visit entries (a bitmask) still to touch on the way.
+        """
         if slot in self._agg:
             return self._agg[slot]
-        best: Tail | None = None
-        for edge, tail in self.live(slot):
-            via = Tail(
-                edge.price + tail.cost,
-                edge.nights + tail.nights,
-                tail.arrival,
-                edge.bits | tail.bits,
-            )
-            best = via if best is None else _best_of(best, via)
+        best: list[Tail | None] | None = None
+        for edge in self.live(slot):
+            ends = self.tails[edge.end]
+            if best is None:
+                best = [None] * len(ends)
+            keep = ~edge.bits
+            for need, old in enumerate(best):
+                tail = ends[need & keep]
+                if tail is None:
+                    continue
+                via = Tail(
+                    edge.price + tail.cost,
+                    edge.nights + tail.nights,
+                    tail.arrival,
+                )
+                best[need] = via if old is None else _best_of(old, via)
         self._agg[slot] = best
         return best
 
@@ -263,8 +280,11 @@ class _Search:
         """Whether a Journey may stop in `port`."""
         return self.spec.end_port is None or port in self.ends
 
-    def _tail_of(self, port: int, day: int) -> Tail | None:
-        best = Tail(0, 0, day) if self.is_end(port) else None
+    def _tail_of(self, port: int, day: int) -> list[Tail | None] | None:
+        """The node's tail for each need; None when it cannot finish at all."""
+        best: list[Tail | None] = [None] * (self.full + 1)
+        if self.is_end(port):
+            best[0] = Tail(0, 0, day)
         last = min(day + self.spec.max_ashore, self.horizon)
         rate = self.spec.ashore_cost
         for near, _ in self.neighbors(port):
@@ -273,10 +293,15 @@ class _Search:
                 got = self._slot_tail((near << _SHIFT) | t)
                 if got is None:
                     continue
-                if rate:  # the wait before the Sailing is part of the completion
-                    got = got._replace(cost=got.cost + rate * (t - day))
-                best = got if best is None else _best_of(best, got)
-        return best
+                wait = rate * (t - day)
+                for need, tail in enumerate(got):
+                    if tail is None:
+                        continue
+                    if wait:  # the wait before the Sailing is part of the completion
+                        tail = tail._replace(cost=tail.cost + wait)  # noqa: PLW2901
+                    old = best[need]
+                    best[need] = tail if old is None else _best_of(old, tail)
+        return best if best[0] is not None else None
 
     def sweep_back(self) -> list[int]:
         """Fill `tails` for every node that can finish; return them in time order."""
@@ -286,15 +311,17 @@ class _Search:
             reverse=True,
         )
         for node in nodes:
-            tail = self._tail_of(node >> _SHIFT, node & _DAY)
-            if tail is not None:
-                self.tails[node] = tail
+            tails = self._tail_of(node >> _SHIFT, node & _DAY)
+            if tails is not None:
+                self.tails[node] = tails
         return [node for node in reversed(nodes) if node in self.tails]
 
     # --- the labels ------------------------------------------------------------
 
-    def _beaten(self, cost: int, nights: int, first: int, tail: Tail) -> bool:
+    def _beaten(self, cost: int, nights: int, first: int, tail: Tail | None) -> bool:
         """Whether no completion can get into the best `top` results."""
+        if tail is None:
+            return True
         worst = self.results.worst
         if worst is None:
             return False
@@ -311,20 +338,31 @@ class _Search:
             found = self._exempt[node] = frozenset(
                 edge.ship
                 for t in range(day + spec.min_ashore, last + 1)
-                for edge, _ in self.live((port << _SHIFT) | t)
+                for edge in self.live((port << _SHIFT) | t)
             )
         return found
 
-    def _add(self, label: _Label, key: tuple[int, int, int, int]) -> None:
+    def _add(self, label: _Label, key: tuple[int, int, int]) -> None:
         """Put a label at its node unless one there beats it; drop those it beats."""
         node = label.edge.end
         by_key = self.labels.setdefault(node, {})
         group = by_key.setdefault(key, [])
-        cost, nights = label.cost, label.nights
+        cost, nights, mask, first = label.cost, label.nights, label.mask, label.first
+        pool = self.pool_first
         ties = 0
         for other in group:
-            if other.cost <= cost and other.nights >= nights:
-                if other.cost < cost or other.nights > nights:
+            if (
+                other.cost <= cost
+                and other.nights >= nights
+                and other.mask & mask == mask
+                and (not pool or other.first >= first)
+            ):
+                if (
+                    other.cost < cost
+                    or other.nights > nights
+                    or other.mask != mask
+                    or (pool and other.first > first)
+                ):
                     return
                 ties += 1
         if ties >= self.top:
@@ -335,18 +373,26 @@ class _Search:
             if not (
                 cost <= o.cost
                 and nights >= o.nights
-                and (cost < o.cost or nights > o.nights)
+                and mask & o.mask == o.mask
+                and (not pool or first >= o.first)
+                and (
+                    cost < o.cost
+                    or nights > o.nights
+                    or mask != o.mask
+                    or (pool and first > o.first)
+                )
             )
         ]
         group.append(label)
         self._finish(label, node)
 
-    def _key(self, label: _Label) -> tuple[int, int, int, int]:
+    def _key(self, label: _Label) -> tuple[int, int, int]:
         """What labels at a node must share to be compared.
 
         The count of Sailings (when a bound or minimum makes it matter), the start day
-        (when the key or a days bound reads it), the must-visit mask, and the ship it
-        arrived on when that ship could leave early (`min_connect`).
+        (when the key or a days bound reads it and a later one is not simply better),
+        and the ship it arrived on when that ship could leave early (`min_connect`).
+        The must-visit mask and a better start day compare inside the group instead.
         """
         spec = self.spec
         legs = label.legs
@@ -354,8 +400,7 @@ class _Search:
         ship = label.edge.ship
         return (
             count,
-            label.first if self.by_first else 0,
-            label.mask,
+            label.first if self.by_first and not self.pool_first else 0,
             ship if ship in self.exempt(label.edge.end) else 0,
         )
 
@@ -372,12 +417,15 @@ class _Search:
         self,
         parent: _Label | None,
         edge: _Edge,
-        tail: Tail,
         transfer: tuple[float, int],
         first: int,
     ) -> None:
         """Take `edge` after `parent` (None for the first Sailing), if bounds allow."""
         spec = self.spec
+        mask = (parent.mask if parent else 0) | edge.bits
+        tail = self.tails[edge.end][self.full & ~mask]
+        if tail is None:
+            return  # no way on from here touches every must-visit entry
         cost = edge.price
         if parent is not None:
             cost += parent.cost + spec.ashore_cost * (edge.depart - parent.edge.arrive)
@@ -390,9 +438,6 @@ class _Search:
             or (spec.max_sailings is not None and legs > spec.max_sailings)
         ):
             return
-        mask = (parent.mask if parent else 0) | edge.bits
-        if (mask | tail.bits) != self.full:
-            return  # no way on from here touches every must-visit entry
         nights = edge.nights + (parent.nights if parent else 0)
         if self._beaten(cost, nights, first, tail):
             return
@@ -420,8 +465,8 @@ class _Search:
             transfer = (km, spec.start_port)
             for day in range(self.first_lo, self.first_hi + 1):
                 slot = (near << _SHIFT) | day
-                for edge, tail in self.live(slot):
-                    self._step(None, edge, tail, transfer, day)
+                for edge in self.live(slot):
+                    self._step(None, edge, transfer, day)
                 if spec.no_filler:
                     for edge in self.slots.get(slot, ()):
                         if edge.filler:
@@ -429,23 +474,23 @@ class _Search:
 
     def _options(
         self, port: int, day: int
-    ) -> list[tuple[_Edge, Tail, tuple[float, int], bool]]:
+    ) -> list[tuple[_Edge, tuple[float, int], bool]]:
         """The Sailings that may follow arriving at (`port`, `day`).
 
-        Each comes with its tail, the Transfer taken (km, Port left), and whether only
+        Each comes with the Transfer taken (km, Port left), and whether only
         the ship the label arrived on may take it: a Sailing from this Port before
         `min_connect` is up.
         """
         spec = self.spec
-        found: list[tuple[_Edge, Tail, tuple[float, int], bool]] = []
+        found: list[tuple[_Edge, tuple[float, int], bool]] = []
         last = min(day + spec.max_ashore, self.horizon)
         for near, km in self.neighbors(port):
             same_port = near == port
             for t in range(day + spec.ashore_before(not same_port), last + 1):
                 early = same_port and t < day + spec.min_connect
                 found.extend(
-                    (edge, tail, (km, port), early)
-                    for edge, tail in self.live((near << _SHIFT) | t)
+                    (edge, (km, port), early)
+                    for edge in self.live((near << _SHIFT) | t)
                 )
         return found
 
@@ -461,13 +506,16 @@ class _Search:
             for group in by_key.values():
                 for label in group:
                     if self._beaten(
-                        label.cost, label.nights, label.first, self.tails[node]
+                        label.cost,
+                        label.nights,
+                        label.first,
+                        self.tails[node][self.full & ~label.mask],
                     ):
                         continue
-                    for edge, tail, transfer, early in options:
+                    for edge, transfer, early in options:
                         if early and edge.ship != label.edge.ship:
                             continue
-                        self._step(label, edge, tail, transfer, label.first)
+                        self._step(label, edge, transfer, label.first)
 
     # --- the answer ------------------------------------------------------------
 
