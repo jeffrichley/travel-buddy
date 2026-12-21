@@ -176,6 +176,8 @@ def _leg_notes(leg: Departure) -> list[str]:
         notes.append(f"resident rate{standard}; {RESIDENCY_NOTE}")
     if leg.package is not None and leg.package.is_cruisetour:
         notes.append(f"[{leg.package.label}]")
+    if leg.met:
+        notes.append(f"must-visit met at port of call: {'; '.join(leg.met)}")
     return notes
 
 

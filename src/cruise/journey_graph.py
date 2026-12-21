@@ -215,9 +215,7 @@ class _Search:
             depart, arrive = dep.depart.toordinal(), dep.arrive.toordinal()
             if arrive > self.horizon or depart < self.first_lo:
                 continue
-            bits = self.port_bits.get(dep.start_port, 0) | self.port_bits.get(
-                dep.end_port, 0
-            )
+            bits = self.spec.touched(dep, self.port_bits)
             ship = self._ships.setdefault(dep.ship, len(self._ships) + 1)
             edge = _Edge(dep, depart, arrive, bits, ship)
             edge.filler = self.spec.no_filler and is_filler(dep, self.neighbors)

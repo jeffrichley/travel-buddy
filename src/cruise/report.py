@@ -512,6 +512,8 @@ def _block(leg: Departure) -> str:
         notes.append("Resident Rate ⚑")
     if leg.package is not None and leg.package.is_cruisetour:
         notes.append(leg.package.label)
+    if leg.met:
+        notes.append(f"Port of call: {'; '.join(leg.met)}")
     cabin = f" {leg.cabin}" if leg.cabin else ""
     detail = f"{leg.nights}n · {_money(leg.price)}{cabin}{' ⚑' if leg.resident else ''}"
     tip = f"{leg.ship_name} ({leg.line}) · {_day(leg.depart)}"

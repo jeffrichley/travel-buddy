@@ -166,3 +166,14 @@ def test_strip_header_shows_the_split_only_when_days_ashore_cost(repo):
     _store(repo, Journey(legs, ashore_rate=100), name="summer")
     html = _section(_page(repo))
     assert "$1,400 ($1,200 sailings + $200 ashore)" in html
+
+
+def test_a_port_of_call_that_met_a_must_visit_is_named_on_its_block(repo):
+    _store(repo, Journey((_leg(1, met=("Mumbai, India",)),)))
+    assert "Port of call: Mumbai, India" in _section(_page(repo))
+    _store(repo, Journey((_leg(2),)), name="other")
+    assert "Port of call" not in _section(
+        _page(
+            repo, [SavedJourney("other", "Seattle", date(2027, 5, 1), date(2027, 6, 1))]
+        )
+    )

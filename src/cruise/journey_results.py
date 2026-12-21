@@ -15,6 +15,7 @@ from cruise.journey import Departure, Journey
 
 def _leg(leg: Departure) -> dict[str, Any]:
     data = asdict(leg)
+    del data["calls"]  # only what met a must-visit entry is kept: `met`
     data["depart"] = leg.depart.isoformat()
     package = leg.package
     data["package"] = (
@@ -45,7 +46,11 @@ def decode_journey(text: str) -> Journey:
         package = raw.pop("package")
         legs.append(
             Departure(
-                **{**raw, "depart": date.fromisoformat(raw["depart"])},
+                **{
+                    **raw,
+                    "depart": date.fromisoformat(raw["depart"]),
+                    "met": tuple(raw.get("met", ())),
+                },
                 package=None if package is None else Package(*package),
             )
         )
