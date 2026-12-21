@@ -152,6 +152,54 @@ def test_a_geocoded_country_is_written_and_a_missing_one_is_listed_to_check(tmp_
     assert "  9 Atlantis (unchecked, no country)" in review_lines(again)
 
 
+def test_a_place_with_no_country_takes_the_one_its_name_states(tmp_path):
+    path, ports = _ports(tmp_path)
+    geo = FakeGeocoder(
+        {
+            "Staffa, Scotland (Expedition Cruising)": Place(56.4, -6.3, "Staffa"),
+            "Lautoka, Fiji": Place(-17.6, 177.4, "Lautoka"),
+            "Dock, Nowhere": Place(1.0, 2.0, "Dock"),
+        }
+    )
+    names = {
+        8: "Staffa, Scotland (Expedition Cruising)",
+        9: "Lautoka, Fiji",
+        10: "Dock, Nowhere",
+    }
+    added = add_new_ports(path, ports, names, geo)
+    # "Fiji" is not yet a country in the file, so only the alias resolves ...
+    assert [p.country for p in added] == ["United Kingdom", None, None]
+    assert load_ports(path).get(8).country == "United Kingdom"
+
+
+def test_a_country_found_earlier_in_the_run_counts_as_known(tmp_path):
+    path, ports = _ports(tmp_path)
+    geo = FakeGeocoder(
+        {
+            "Suva, Fiji": Place(-18.1, 178.4, "Suva", "Fiji"),
+            "Lautoka, Fiji": Place(-17.6, 177.4, "Lautoka"),
+        }
+    )
+    added = add_new_ports(path, ports, {8: "Suva, Fiji", 9: "Lautoka, Fiji"}, geo)
+    assert [p.country for p in added] == ["Fiji", "Fiji"]
+
+
+def test_the_geocoders_country_wins_over_the_name(tmp_path):
+    path, ports = _ports(tmp_path)
+    geo = FakeGeocoder({"Hilo, Hawaii": Place(19.7, -155.1, "Hilo", "United States")})
+    added = add_new_ports(path, ports, {8: "Hilo, Hawaii"}, geo)
+    assert added[0].country == "United States"
+
+
+def test_a_country_comes_from_the_name_even_when_the_geocoder_finds_nothing(tmp_path):
+    path, ports = _ports(tmp_path)
+    added = add_new_ports(
+        path, ports, {8: "Brodick, Scotland (Expedition Cruising)"}, FakeGeocoder({})
+    )
+    assert added[0].country == "United Kingdom"
+    assert load_ports(path).get(8).lat is None
+
+
 def test_known_ids_and_aliases_are_never_geocoded(tmp_path):
     path, ports = _ports(tmp_path)
     geo = FakeGeocoder({})

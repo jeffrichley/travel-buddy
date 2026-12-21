@@ -39,6 +39,7 @@ from cruise.output import (
 from cruise.pacing import Meter, PacedFetcher, PaceState
 from cruise.ports import (
     Geocoder,
+    Port,
     Ports,
     add_new_ports,
     load_ports,
@@ -488,10 +489,14 @@ def _geocode_new_ports(
     finally:
         repo.close()
     try:
-        if deps.geocoder is not None and add_new_ports(
-            deps.ports_path, ports, seen, deps.geocoder
-        ):
+        added = (
+            add_new_ports(deps.ports_path, ports, seen, deps.geocoder)
+            if deps.geocoder is not None
+            else []
+        )
+        if added:
             ports = load_ports(deps.ports_path)
+            _say_new_ports_without_country(console, added)
     except httpx.HTTPError as err:
         console.print(f"Geocoding stopped, never blocking: {err}", markup=False)
     review = review_lines(ports)
@@ -501,6 +506,15 @@ def _geocode_new_ports(
             f"{review[0].rstrip(':')}, listed at the top of the report.", markup=False
         )
     return ports
+
+
+def _say_new_ports_without_country(console: Console, added: list[Port]) -> None:
+    """Name the new Ports left with no country, to fix by hand in `ports.toml`."""
+    bare = [p for p in added if not p.country]
+    if bare:
+        noun = "port has" if len(bare) == 1 else "ports have"
+        names = "; ".join(f"{p.id} {p.name}" for p in bare)
+        console.print(f"{len(bare)} {noun} no country: {names}", markup=False)
 
 
 def _say_missing_countries(console: Console, ports: Ports) -> None:

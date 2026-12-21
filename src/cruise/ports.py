@@ -16,6 +16,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
 
+from cruise.port_country import country_from_name
 from cruise.tomlvals import is_int, is_number, quote
 
 
@@ -282,10 +283,12 @@ def _queries(name: str) -> list[str]:
     return [f"{match['dock']}{match['tail']}".strip(), name]
 
 
-def _block(port_id: int, name: str, place: Place | None, source: str) -> str:
+def _block(
+    port_id: int, name: str, place: Place | None, country: str | None, source: str
+) -> str:
     lines = [f"[ports.{port_id}]", f"name = {quote(name)}"]
-    if place is not None and place.country:
-        lines.append(f"country = {quote(place.country)}")
+    if country:
+        lines.append(f"country = {quote(country)}")
     if place is not None:
         lines += [f"lat = {place.lat:.4f}", f"lon = {place.lon:.4f}"]
     lines += [f"source = {quote(source)}", "checked = false"]
@@ -298,7 +301,8 @@ def add_new_ports(
     """Geocode port ids the file does not list and append them, unchecked.
 
     A failed geocode still writes the entry, without coordinates, so it shows up for
-    review instead of being retried every run.
+    review instead of being retried every run. A place the geocoder gave no country
+    takes the one its name states, if it does (`country_from_name`).
 
     Args:
         path: The `ports.toml` to append to.
@@ -311,6 +315,7 @@ def add_new_ports(
     """
     blocks: list[str] = []
     added: list[Port] = []
+    known = set(ports.countries())
     for port_id in sorted(set(seen) - {p.id for p in ports.all()}):
         name = seen[port_id]
         place, used = None, "none"
@@ -319,7 +324,12 @@ def add_new_ports(
             if place is not None:
                 used = f"nominatim: {query}"
                 break
-        blocks.append(_block(port_id, name, place, used))
+        country = None if place is None else place.country
+        if not country:  # the geocoder found none: the name may say
+            country = country_from_name(name, known)
+        if country:
+            known.add(country)
+        blocks.append(_block(port_id, name, place, country, used))
         added.append(
             Port(
                 port_id,
@@ -329,7 +339,7 @@ def add_new_ports(
                 used,
                 False,
                 None,
-                None if place is None else place.country,
+                country,
             )
         )
     if blocks:
