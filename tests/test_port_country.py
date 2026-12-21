@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from cruise.port_country import country_from_name
+from cruise.port_country import TERRITORIES, country_from_name, place_country
 from cruise.ports import load_ports
 
 REPO = Path(__file__).parent.parent
@@ -136,34 +136,14 @@ def test_the_name_alone_gives_the_country_a_person_chose(ports, name, country):
     assert country_from_name(name, ports.countries()) == country
 
 
-# Stored countries the name disagrees with, by port name: (stored, from the name).
-# Most were geocoded before this rule: Nominatim names the sovereign (France) where the
-# hand-filled ports of #7 name the territory. Either reads as a country: `country:France`
-# finds the first, `country:French Polynesia` the second. Unifying them is a data
-# decision for ports.toml, not for the parser, which falls back only when the geocoder
-# is silent.
-SOVEREIGN_STORED = {
-    "Martinique": ("France", "Martinique"),
-    "Hilo, Hawaii, HI": ("United States", "Hawaii"),
-    "Kona, Hawaii, HI": ("United States", "Hawaii"),
-    "Devil's Island, French Guiana": ("France", "French Guiana"),
-    "Hatiheu, Marquesas Islands, French Polynesia": ("France", "French Polynesia"),
-    "Omoa, Marquesas Islands, French Polynesia": ("France", "French Polynesia"),
-    "La Possession, Reunion Island": ("France", "Reunion"),
-    "Pagan, N. Marianas Islands": ("United States", "Northern Mariana Islands"),
-    "Hanavave, French Polynesia": ("France", "French Polynesia"),
-    "Îles du Salut, French Guiana": ("France", "French Guiana"),
-    "Tahuata, Marquesas Islands, French Polynesia": ("France", "French Polynesia"),
-    "Tahanea, French Polynesia": ("France", "French Polynesia"),
-}
-# The geocoder got this one wrong (Pitcairn is not in Bangladesh); the name is right.
-GEOCODER_WRONG = {
-    "Pitcairn Island, UK Territory (Technical Stop)": ("Bangladesh", "United Kingdom"),
-}
+# Ports whose stored country the name disagrees with, by port name: (stored, from the
+# name). Real oddities only, each with its reason; a sovereign stored for a territory is
+# never one (fix the data). None today.
+ODDITIES: dict[str, tuple[str, str]] = {}
 
 
 def test_every_stored_country_that_its_name_states_agrees_with_the_name(ports):
-    """Ports whose name yields a country store that one, bar the listed exceptions."""
+    """Ports whose name yields a country store that one, bar the documented oddities."""
     known = ports.countries()
     disagree = {
         p.name: (p.country, derived)
@@ -172,7 +152,67 @@ def test_every_stored_country_that_its_name_states_agrees_with_the_name(ports):
         and (derived := country_from_name(p.name, known)) is not None
         and derived != p.country
     }
-    assert disagree == SOVEREIGN_STORED | GEOCODER_WRONG
+    assert disagree == ODDITIES
+
+
+def test_no_port_stores_a_sovereign_for_a_place_in_one_of_its_territories(ports):
+    """The rule of #14, over the whole file: the place people name, not the ruler."""
+    known = ports.countries()
+    wrong = {
+        p.name: (p.country, place)
+        for p in ports.all()
+        if p.alias_of is None
+        and p.country in TERRITORIES
+        and (place := place_country(p.country, None, p.name, known)) != p.country
+    }
+    assert wrong == {}
+
+
+def test_territories_are_countries_of_their_own_never_the_sovereigns_in_the_file(
+    ports,
+):
+    stored = set(ports.countries())
+    overlap = {t for ts in TERRITORIES.values() for t in ts} & set(TERRITORIES)
+    assert overlap == set()
+    for sovereign, territories in TERRITORIES.items():
+        for territory in territories:
+            assert territory != sovereign
+            if territory in stored:
+                assert ports.in_country(territory)
+    assert {"Hawaii", "French Polynesia", "Martinique", "Pitcairn Islands"} <= stored
+
+
+def test_country_hawaii_is_every_hawaii_port(ports):
+    assert ports.in_country("Hawaii") == [291, 295, 336, 337, 730]
+    assert ports.in_country("hawaii") == ports.in_country("Hawaii")
+
+
+def test_country_france_leaves_out_the_overseas_places(ports):
+    france = set(ports.in_country("France"))
+    overseas = {
+        pid
+        for territory in TERRITORIES["France"]
+        for pid in ports.in_country(territory)
+    }
+    assert france and overseas
+    assert france.isdisjoint(overseas)
+    assert {139, 339, 467, 541, 1187} <= overseas
+    assert 235 not in france  # St. Vincent was geocoded into the Pyrenees
+
+
+def test_an_overseas_port_is_stored_as_its_own_place(ports):
+    own = {
+        139: "Martinique",
+        339: "French Guiana",
+        460: "French Polynesia",
+        541: "New Caledonia",
+        637: "American Samoa",
+        921: "Pitcairn Islands",
+        2252: "Jersey",
+        2309: "Norfolk Island",
+        32: "Bonaire",
+    }
+    assert {pid: ports.get(pid).country for pid in own} == own
 
 
 def test_a_name_with_no_country_in_it_gives_none():
@@ -193,4 +233,48 @@ def test_a_territory_beats_its_parent_wherever_they_sit_in_the_name():
     )
     assert (
         country_from_name("Torshavn, Denmark, Faroe Islands", known) == "Faroe Islands"
+    )
+
+
+KNOWN = [
+    "France",
+    "French Polynesia",
+    "Hawaii",
+    "Martinique",
+    "United States",
+    "Denmark",
+    "Greenland",
+]
+
+
+@pytest.mark.parametrize(
+    ("country", "region", "name", "expected"),
+    [
+        ("France", "Martinique", "Fort-de-France", "Martinique"),
+        ("France", "La Réunion", "Saint-Denis", "Reunion"),
+        ("France", "Polynésie française", "Papeete", "French Polynesia"),
+        ("France", "Nouvelle-Calédonie", "Noumea", "New Caledonia"),
+        ("United States", "Hawaii", "Lahaina", "Hawaii"),
+        ("United States", "Puerto Rico", "Ponce", "Puerto Rico"),
+        ("Denmark", "Capital Region", "Copenhagen, Denmark", "Denmark"),
+        ("United States", "Hawaii", "Hilo, Hawaii, HI", "Hawaii"),
+        ("United States", "Alaska", "Juneau, AK", "United States"),
+        ("France", "Corsica", "Ajaccio, Corsica, France", "France"),
+        ("France", None, "Hanavave, French Polynesia", "French Polynesia"),
+        ("United States", None, "Kona, Hawaii, HI", "Hawaii"),
+        ("Netherlands", None, "Kralendijk, Bonaire", "Bonaire"),
+        ("Fiji", "Western", "Lautoka, Fiji", "Fiji"),
+        (None, None, "Hilo, Hawaii, HI", "Hawaii"),
+        (None, None, "Atlantis", None),
+    ],
+)
+def test_a_port_in_a_territory_is_stored_as_the_territory(
+    country, region, name, expected
+):
+    assert place_country(country, region, name, [*KNOWN, "Bonaire"]) == expected
+
+
+def test_a_name_that_gives_another_country_does_not_override_the_geocoder():
+    assert place_country("France", None, "Bern, Switzerland", ["Switzerland"]) == (
+        "France"
     )

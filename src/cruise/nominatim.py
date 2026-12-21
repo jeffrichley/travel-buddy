@@ -60,10 +60,13 @@ class NominatimGeocoder:
         if not results:
             return None
         top = results[0]
-        country = (top.get("address") or {}).get("country")
+        address = top.get("address") or {}
+        country = address.get("country")
+        region = address.get("state") or address.get("region")
         return Place(
             float(top["lat"]),
             float(top["lon"]),
             str(top["display_name"]),
             str(country) if country else None,
+            str(region) if region else None,
         )

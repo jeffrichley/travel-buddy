@@ -83,3 +83,40 @@ def test_a_result_without_an_address_has_no_country():
         sleep=lambda _: None,
     )
     assert geo.geocode("x").country is None
+
+
+def test_it_returns_the_state_or_region_the_address_gives():
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(
+            200,
+            json=[
+                {
+                    "lat": "14.6",
+                    "lon": "-61.1",
+                    "display_name": "Fort-de-France",
+                    "address": {"country": "France", "state": "Martinique"},
+                }
+            ],
+        )
+
+    geo = NominatimGeocoder(httpx.MockTransport(handler), sleep=lambda _: None)
+    place = geo.geocode("Fort-de-France")
+    assert (place.country, place.region) == ("France", "Martinique")
+
+
+def test_no_state_in_the_address_is_no_region():
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(
+            200,
+            json=[
+                {
+                    "lat": "1",
+                    "lon": "2",
+                    "display_name": "X",
+                    "address": {"country": "Monaco"},
+                }
+            ],
+        )
+
+    geo = NominatimGeocoder(httpx.MockTransport(handler), sleep=lambda _: None)
+    assert geo.geocode("X").region is None
