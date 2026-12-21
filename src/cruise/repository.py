@@ -491,6 +491,12 @@ _SAME_ROUTE = """t.line = s.line AND t.ship_name = s.ship_name
     AND t.end_port_id = s.end_port_id AND t.nights = s.nights"""
 
 
+# What `_SAME_ROUTE` compares, in one tuple per Sailing.
+_ROUTE_COLUMNS = (
+    "s.line, s.ship_name, s.start_date, s.start_port_id, s.end_port_id, s.nights"
+)
+
+
 def _stops(text: str) -> list[Stop]:
     return [Stop(*item) for item in json.loads(text)]
 
@@ -1613,21 +1619,37 @@ class Repository:
         return None if row is None else _stops(row[0])
 
     def itineraries(self, sailing_ids: list[int]) -> dict[int, list[Stop]]:
-        """The itinerary of each of these Sailings: its own, else a same-route sibling's."""
+        """The itinerary of each of these Sailings: its own, else a same-route sibling's.
+
+        The few stored itineraries are read once and matched to the Sailings' routes
+        here, so a long list costs one scan, not one per chunk of ids.
+        """
         if not sailing_ids:
             return {}
-        marks = ",".join("?" * len(sailing_ids))
-        rows = self._db.execute(
+        by_route: dict[tuple[object, ...], list[Stop]] = {}
+        own: dict[int, list[Stop]] = {}
+        for sid, *route, text in self._db.execute(
             f"""
-            SELECT s.id, i.stops
-            FROM sailings s JOIN sailings t ON {_SAME_ROUTE}
-                JOIN itineraries i ON i.fastdeal = t.fastdeal
-            WHERE s.id IN ({marks})
-            ORDER BY s.id, t.id = s.id
-            """,  # a Sailing's own row comes last, so it wins
-            sailing_ids,
-        )
-        return {sid: _stops(text) for sid, text in rows}
+            SELECT t.id, {_ROUTE_COLUMNS.replace("s.", "t.")}, i.stops
+            FROM itineraries i JOIN sailings t ON t.fastdeal = i.fastdeal
+            ORDER BY t.id
+            """
+        ):
+            stops = _stops(text)
+            by_route[tuple(route)] = stops  # the newest sibling stands for the route
+            own[sid] = stops
+        found: dict[int, list[Stop]] = {}
+        for at in range(0, len(sailing_ids), _CHUNK):
+            ids = sailing_ids[at : at + _CHUNK]
+            marks = ",".join("?" * len(ids))
+            for sid, *route in self._db.execute(
+                f"SELECT s.id, {_ROUTE_COLUMNS} FROM sailings s WHERE s.id IN ({marks})",
+                ids,
+            ):
+                served = own[sid] if sid in own else by_route.get(tuple(route))
+                if served is not None:
+                    found[sid] = served
+        return found
 
     def sailings_lacking_itinerary(
         self, *, min_nights: int, today: date, fresh_days: int = MARKET_FRESH_DAYS

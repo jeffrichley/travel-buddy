@@ -72,13 +72,13 @@ class StoreSource:
 
     def _departures(self, rows: list[StoredRow]) -> list[Departure]:
         packages: dict[int, Package] = {}
-        itineraries: dict[int, list[Stop]] = {}
         for at in range(
             0, len(rows), PACKAGE_CHUNK
         ):  # stay under SQLite's variable cap
             ids = [row.sailing_id for row in rows[at : at + PACKAGE_CHUNK]]
             packages.update(self._repo.packages(ids))
-            itineraries.update(self._repo.itineraries(ids))
+        # One call for all: it reads the stored itineraries once, and chunks its own ids.
+        itineraries = self._repo.itineraries([row.sailing_id for row in rows])
         return [
             Departure(
                 sailing_id=row.sailing_id,

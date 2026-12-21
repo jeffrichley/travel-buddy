@@ -222,6 +222,23 @@ def test_itinerary_round_trip(repo):
     assert repo.itinerary(sailing) == stops
 
 
+def test_itineraries_serve_a_sibling_deal_but_prefer_the_sailings_own(repo):
+    run = repo.start_run(T0)
+    one = _observe(repo, run)
+    sibling = _observe(repo, run, replace(ROW, fastdeal=12578, price=7000))
+    other_route = _observe(repo, run, replace(ROW, fastdeal=12579, nights=9))
+    shared = [Stop("Monday, June 7", "Ketchikan, AK", 120, "10:00am", "6:00pm")]
+    repo.save_itinerary(one, shared)
+    assert repo.itineraries([one, sibling, other_route]) == {
+        one: shared,
+        sibling: shared,
+    }
+    own = [Stop("Tuesday, June 8", "Juneau, AK", 120, "9:00am", "5:00pm")]
+    repo.save_itinerary(sibling, own)
+    assert repo.itineraries([one, sibling])[sibling] == own
+    assert repo.itineraries([]) == {}
+
+
 def test_matches_carry_the_package(repo):
     run = repo.start_run(T0)
     sailing = _observe(repo, run)
