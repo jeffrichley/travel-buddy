@@ -2296,3 +2296,5971 @@ lat = 16.8873
 lon = -24.9864
 source = "nominatim: Mindelo, Cape Verde"
 checked = false
+
+[ports.4]
+name = "Acapulco, Mexico"
+country = "Mexico"
+lat = 16.8680
+lon = -99.8940
+source = "nominatim: Acapulco, Mexico"
+checked = false
+
+[ports.10]
+name = "Arica, Chile"
+country = "Chile"
+lat = -18.4785
+lon = -70.3211
+source = "nominatim: Arica, Chile"
+checked = false
+
+[ports.27]
+name = "Belize City, Belize"
+country = "Belize"
+lat = 17.5003
+lon = -88.1989
+source = "nominatim: Belize City, Belize"
+checked = false
+
+[ports.32]
+name = "Bonaire"
+country = "Netherlands"
+lat = 12.1670
+lon = -68.2876
+source = "nominatim: Bonaire"
+checked = false
+
+[ports.33]
+name = "Bora Bora, Society Islands"
+source = "none"
+checked = false
+
+[ports.36]
+name = "Bremerhaven, Germany"
+country = "Germany"
+lat = 53.5505
+lon = 8.5852
+source = "nominatim: Bremerhaven, Germany"
+checked = false
+
+[ports.47]
+name = "Capri, Italy"
+country = "Italy"
+lat = 40.5488
+lon = 14.2284
+source = "nominatim: Capri, Italy"
+checked = false
+
+[ports.51]
+name = "Charlottetown, PE, Canada"
+country = "Canada"
+lat = 46.2354
+lon = -63.1265
+source = "nominatim: Charlottetown, PE, Canada"
+checked = false
+
+[ports.53]
+name = "Christmas Island, Kiribati"
+country = "Kiribati"
+lat = 1.8710
+lon = -157.4352
+source = "nominatim: Christmas Island, Kiribati"
+checked = false
+
+[ports.57]
+name = "Colombo, Sri Lanka"
+country = "Sri Lanka"
+lat = 6.9389
+lon = 79.8542
+source = "nominatim: Colombo, Sri Lanka"
+checked = false
+
+[ports.63]
+name = "Crete (Heraklion), Greece"
+country = "Greece"
+lat = 35.3391
+lon = 25.1333
+source = "nominatim: Heraklion, Greece"
+checked = false
+
+[ports.64]
+name = "Curacao"
+country = "Curacao"
+lat = 12.1176
+lon = -68.9309
+source = "nominatim: Curacao"
+checked = false
+
+[ports.67]
+name = "Dalian, China"
+country = "China"
+lat = 38.9130
+lon = 121.6098
+source = "nominatim: Dalian, China"
+checked = false
+
+[ports.70]
+name = "Dikili, Turkey"
+country = "Turkey"
+lat = 39.0750
+lon = 26.8892
+source = "nominatim: Dikili, Turkey"
+checked = false
+
+[ports.71]
+name = "Dominica"
+country = "Dominica"
+lat = 15.4113
+lon = -61.3654
+source = "nominatim: Dominica"
+checked = false
+
+[ports.78]
+name = "Easter Island, Chilean dependency"
+source = "none"
+checked = false
+
+[ports.81]
+name = "Ensenada, Mexico"
+country = "Mexico"
+lat = 31.8659
+lon = -116.6030
+source = "nominatim: Ensenada, Mexico"
+checked = false
+
+[ports.88]
+name = "Gibraltar, UK Territory"
+source = "none"
+checked = false
+
+[ports.89]
+name = "Grand Cayman, Cayman Islands"
+country = "Cayman Islands"
+lat = 19.3298
+lon = -81.1712
+source = "nominatim: Grand Cayman, Cayman Islands"
+checked = false
+
+[ports.97]
+name = "Half Moon Cay, Bahamas"
+country = "Bahamas"
+lat = 24.5771
+lon = -75.9233
+source = "nominatim: Half Moon Cay, Bahamas"
+checked = false
+
+[ports.100]
+name = "Hamilton, Bermuda"
+country = "Bermuda"
+lat = 32.2943
+lon = -64.7853
+source = "nominatim: Hamilton, Bermuda"
+checked = false
+
+[ports.106]
+name = "Homer, AK"
+country = "United States"
+lat = 59.6454
+lon = -151.5446
+source = "nominatim: Homer, AK"
+checked = false
+
+[ports.110]
+name = "Huahine, Society Islands"
+source = "none"
+checked = false
+
+[ports.111]
+name = "Huatulco, Mexico"
+country = "Mexico"
+lat = 15.8313
+lon = -96.3198
+source = "nominatim: Huatulco, Mexico"
+checked = false
+
+[ports.112]
+name = "Ibiza, Spain"
+country = "Spain"
+lat = 38.9744
+lon = 1.4197
+source = "nominatim: Ibiza, Spain"
+checked = false
+
+[ports.117]
+name = "Jerusalem / Tel Aviv (Ashdod), Israel"
+country = "Israel"
+lat = 31.7977
+lon = 34.6530
+source = "nominatim: Ashdod, Israel"
+checked = false
+
+[ports.126]
+name = "La Serena, Chile"
+country = "Chile"
+lat = -29.9027
+lon = -71.2520
+source = "nominatim: La Serena, Chile"
+checked = false
+
+[ports.128]
+name = "Limassol, Cyprus"
+country = "Cyprus"
+lat = 34.6853
+lon = 33.0333
+source = "nominatim: Limassol, Cyprus"
+checked = false
+
+[ports.137]
+name = "Manta, Ecuador"
+country = "Ecuador"
+lat = -1.0320
+lon = -80.8169
+source = "nominatim: Manta, Ecuador"
+checked = false
+
+[ports.138]
+name = "Manzanillo, Mexico"
+country = "Mexico"
+lat = 19.0506
+lon = -104.3160
+source = "nominatim: Manzanillo, Mexico"
+checked = false
+
+[ports.139]
+name = "Martinique"
+country = "France"
+lat = 14.6368
+lon = -61.0158
+source = "nominatim: Martinique"
+checked = false
+
+[ports.142]
+name = "Mazatlan, Mexico"
+country = "Mexico"
+lat = 23.2036
+lon = -106.4208
+source = "nominatim: Mazatlan, Mexico"
+checked = false
+
+[ports.148]
+name = "Montego Bay, Jamaica"
+country = "Jamaica"
+lat = 18.4725
+lon = -77.9217
+source = "nominatim: Montego Bay, Jamaica"
+checked = false
+
+[ports.151]
+name = "Moorea, Society Islands"
+source = "none"
+checked = false
+
+[ports.152]
+name = "Mykonos, Greece"
+country = "Greece"
+lat = 37.4514
+lon = 25.3923
+source = "nominatim: Mykonos, Greece"
+checked = false
+
+[ports.153]
+name = "Nagasaki, Japan"
+country = "Japan"
+lat = 33.1155
+lon = 129.7874
+source = "nominatim: Nagasaki, Japan"
+checked = false
+
+[ports.156]
+name = "Nafplion, Greece"
+country = "Greece"
+lat = 37.5659
+lon = 22.8069
+source = "nominatim: Nafplion, Greece"
+checked = false
+
+[ports.157]
+name = "Haifa, Israel"
+country = "Israel"
+lat = 32.8191
+lon = 34.9984
+source = "nominatim: Haifa, Israel"
+checked = false
+
+[ports.162]
+name = "Newport, RI"
+country = "United States"
+lat = 41.4900
+lon = -71.3138
+source = "nominatim: Newport, RI"
+checked = false
+
+[ports.163]
+name = "Nha Trang, Vietnam"
+country = "Vietnam"
+lat = 12.2085
+lon = 109.2871
+source = "nominatim: Nha Trang, Vietnam"
+checked = false
+
+[ports.165]
+name = "North Cape, Norway"
+country = "Norway"
+lat = 71.1700
+lon = 25.7859
+source = "nominatim: North Cape, Norway"
+checked = false
+
+[ports.168]
+name = "Ocho Rios, Jamaica"
+country = "Jamaica"
+lat = 18.4081
+lon = -77.1011
+source = "nominatim: Ocho Rios, Jamaica"
+checked = false
+
+[ports.170]
+name = "Olympia (Katakolon), Greece"
+country = "Greece"
+lat = 37.6573
+lon = 21.3169
+source = "nominatim: Katakolon, Greece"
+checked = false
+
+[ports.179]
+name = "Penang, Malaysia"
+country = "Malaysia"
+lat = 5.4065
+lon = 100.2559
+source = "nominatim: Penang, Malaysia"
+checked = false
+
+[ports.181]
+name = "Philippines (Kalanggaman Private Island)"
+source = "none"
+checked = false
+
+[ports.182]
+name = "Pisco, Peru"
+country = "Peru"
+lat = -13.7100
+lon = -76.2030
+source = "nominatim: Pisco, Peru"
+checked = false
+
+[ports.185]
+name = "Playa Flamingo, Costa Rica"
+country = "Costa Rica"
+lat = 10.4284
+lon = -85.7933
+source = "nominatim: Playa Flamingo, Costa Rica"
+checked = false
+
+[ports.189]
+name = "Portofino, Italy"
+country = "Italy"
+lat = 44.3033
+lon = 9.2096
+source = "nominatim: Portofino, Italy"
+checked = false
+
+[ports.191]
+name = "Prince Rupert, BC, Canada"
+country = "Canada"
+lat = 54.3127
+lon = -130.3255
+source = "nominatim: Prince Rupert, BC, Canada"
+checked = false
+
+[ports.192]
+name = "Puerto Vallarta, Mexico"
+country = "Mexico"
+lat = 20.6407
+lon = -105.2203
+source = "nominatim: Puerto Vallarta, Mexico"
+checked = false
+
+[ports.193]
+name = "Punta del Este, Uruguay"
+country = "Uruguay"
+lat = -34.9632
+lon = -54.9440
+source = "nominatim: Punta del Este, Uruguay"
+checked = false
+
+[ports.198]
+name = "Recife, Brazil"
+country = "Brazil"
+lat = -8.0585
+lon = -34.8848
+source = "nominatim: Recife, Brazil"
+checked = false
+
+[ports.200]
+name = "Rhodes, Greece"
+country = "Greece"
+lat = 36.1724
+lon = 27.9195
+source = "nominatim: Rhodes, Greece"
+checked = false
+
+[ports.201]
+name = "Riga, Latvia"
+country = "Latvia"
+lat = 56.9494
+lon = 24.1052
+source = "nominatim: Riga, Latvia"
+checked = false
+
+[ports.213]
+name = "Santorini, Greece"
+country = "Greece"
+lat = 36.4071
+lon = 25.4567
+source = "nominatim: Santorini, Greece"
+checked = false
+
+[ports.215]
+name = "Sardinia, Italy"
+country = "Italy"
+lat = 40.0913
+lon = 9.0306
+source = "nominatim: Sardinia, Italy"
+checked = false
+
+[ports.219]
+name = "Skagway, AK"
+country = "United States"
+lat = 59.4570
+lon = -135.2950
+source = "nominatim: Skagway, AK"
+checked = false
+
+[ports.222]
+name = "St. Barts"
+country = "France"
+lat = 17.8968
+lon = -62.8256
+source = "nominatim: St. Barts"
+checked = false
+
+[ports.234]
+name = "St. Tropez, France"
+country = "France"
+lat = 43.2727
+lon = 6.6405
+source = "nominatim: St. Tropez, France"
+checked = false
+
+[ports.235]
+name = "St. Vincent"
+country = "France"
+lat = 43.1614
+lon = -0.1493
+source = "nominatim: St. Vincent"
+checked = false
+
+[ports.240]
+name = "Tallinn, Estonia"
+country = "Estonia"
+lat = 59.4372
+lon = 24.7573
+source = "nominatim: Tallinn, Estonia"
+checked = false
+
+[ports.241]
+name = "Taormina (Giardini Naxos), Sicily, Italy"
+country = "Italy"
+lat = 37.8354
+lon = 15.2718
+source = "nominatim: Giardini Naxos, Sicily, Italy"
+checked = false
+
+[ports.244]
+name = "Tobago"
+country = "Trinidad and Tobago"
+lat = 11.2405
+lon = -60.6720
+source = "nominatim: Tobago"
+checked = false
+
+[ports.245]
+name = "Tonga"
+country = "Tonga"
+lat = -19.9161
+lon = -175.2026
+source = "nominatim: Tonga"
+checked = false
+
+[ports.246]
+name = "Tortola, British Virgin Islands"
+country = "British Virgin Islands"
+lat = 18.4211
+lon = -64.6388
+source = "nominatim: Tortola, British Virgin Islands"
+checked = false
+
+[ports.248]
+name = "Townsville, Australia"
+country = "Australia"
+lat = -19.2569
+lon = 146.8240
+source = "nominatim: Townsville, Australia"
+checked = false
+
+[ports.249]
+name = "Trinidad"
+country = "Trinidad and Tobago"
+lat = 10.4427
+lon = -61.2614
+source = "nominatim: Trinidad"
+checked = false
+
+[ports.251]
+name = "Valdez, AK"
+country = "United States"
+lat = 61.1299
+lon = -146.3494
+source = "nominatim: Valdez, AK"
+checked = false
+
+[ports.258]
+name = "Victoria, BC, Canada"
+country = "Canada"
+lat = 48.4283
+lon = -123.3650
+source = "nominatim: Victoria, BC, Canada"
+checked = false
+
+[ports.260]
+name = "Volos, Greece"
+country = "Greece"
+lat = 39.3625
+lon = 22.9402
+source = "nominatim: Volos, Greece"
+checked = false
+
+[ports.263]
+name = "Zanzibar, Tanzania"
+country = "Tanzania"
+lat = -6.1000
+lon = 39.3210
+source = "nominatim: Zanzibar, Tanzania"
+checked = false
+
+[ports.264]
+name = "Zihuatanejo, Mexico"
+country = "Mexico"
+lat = 17.6469
+lon = -101.5519
+source = "nominatim: Zihuatanejo, Mexico"
+checked = false
+
+[ports.267]
+name = "Alghero, Sardinia, Italy"
+country = "Italy"
+lat = 40.5587
+lon = 8.3153
+source = "nominatim: Alghero, Sardinia, Italy"
+checked = false
+
+[ports.271]
+name = "Bequia, Grenadines"
+country = "Saint Vincent and the Grenadines"
+lat = 13.0165
+lon = -61.2320
+source = "nominatim: Bequia, Grenadines"
+checked = false
+
+[ports.272]
+name = "Boca da Valeria, Brazil"
+country = "Brazil"
+lat = -12.8656
+lon = -38.4355
+source = "nominatim: Boca da Valeria, Brazil"
+checked = false
+
+[ports.275]
+name = "Catalina Island, CA"
+country = "United States"
+lat = 33.3889
+lon = -118.4239
+source = "nominatim: Catalina Island, CA"
+checked = false
+
+[ports.278]
+name = "Cozumel, Mexico"
+country = "Mexico"
+lat = 20.4321
+lon = -86.9207
+source = "nominatim: Cozumel, Mexico"
+checked = false
+
+[ports.285]
+name = "Haines, AK"
+country = "United States"
+lat = 59.0831
+lon = -135.3431
+source = "nominatim: Haines, AK"
+checked = false
+
+[ports.288]
+name = "Horta, Azores, Portugal"
+country = "Portugal"
+lat = 38.5796
+lon = -28.7096
+source = "nominatim: Horta, Azores, Portugal"
+checked = false
+
+[ports.291]
+name = "Nawiliwili, Kauai, HI"
+country = "United States"
+lat = 21.9620
+lon = -159.3530
+source = "nominatim: Nawiliwili, Kauai, HI"
+checked = false
+
+[ports.292]
+name = "La Goulette, Tunisia"
+country = "Tunisia"
+lat = 36.8159
+lon = 10.3042
+source = "nominatim: La Goulette, Tunisia"
+checked = false
+
+[ports.295]
+name = "Kahului, Maui, HI"
+country = "United States"
+lat = 20.8894
+lon = -156.4727
+source = "nominatim: Kahului, Maui, HI"
+checked = false
+
+[ports.302]
+name = "Panama Canal (Full Transit)"
+country = "Chile"
+lat = -33.4596
+lon = -70.7007
+source = "nominatim: Full Transit"
+checked = false
+
+[ports.308]
+name = "Roatan, Honduras"
+country = "Honduras"
+lat = 16.3490
+lon = -86.4978
+source = "nominatim: Roatan, Honduras"
+checked = false
+
+[ports.310]
+name = "San Juan del Sur, Nicaragua"
+country = "Nicaragua"
+lat = 11.2200
+lon = -85.7800
+source = "nominatim: San Juan del Sur, Nicaragua"
+checked = false
+
+[ports.311]
+name = "Santarem, Brazil"
+country = "Brazil"
+lat = -2.4385
+lon = -54.6996
+source = "nominatim: Santarem, Brazil"
+checked = false
+
+[ports.321]
+name = "Vigo, Spain"
+country = "Spain"
+lat = 42.1986
+lon = -8.7280
+source = "nominatim: Vigo, Spain"
+checked = false
+
+[ports.331]
+name = "Royal Naval Dockyard, Bermuda"
+country = "Bermuda"
+lat = 32.3276
+lon = -64.8340
+source = "nominatim: Royal Naval Dockyard, Bermuda"
+checked = false
+
+[ports.332]
+name = "Freeport (Port Lucaya), Bahamas"
+country = "Bahamas"
+lat = 26.5129
+lon = -78.6420
+source = "nominatim: Port Lucaya, Bahamas"
+checked = false
+
+[ports.336]
+name = "Hilo, Hawaii, HI"
+country = "United States"
+lat = 19.7074
+lon = -155.0816
+source = "nominatim: Hilo, Hawaii, HI"
+checked = false
+
+[ports.337]
+name = "Kona, Hawaii, HI"
+country = "United States"
+lat = 19.6472
+lon = -155.9966
+source = "nominatim: Kona, Hawaii, HI"
+checked = false
+
+[ports.339]
+name = "Devil's Island, French Guiana"
+country = "France"
+lat = 5.2938
+lon = -52.5830
+source = "nominatim: Devil's Island, French Guiana"
+checked = false
+
+[ports.354]
+name = "Astoria, OR"
+country = "United States"
+lat = 46.1882
+lon = -123.8320
+source = "nominatim: Astoria, OR"
+checked = false
+
+[ports.364]
+name = "Sharm-El-Sheikh, Egypt"
+country = "Egypt"
+lat = 27.8644
+lon = 34.2954
+source = "nominatim: Sharm-El-Sheikh, Egypt"
+checked = false
+
+[ports.367]
+name = "Muscat, Oman"
+country = "Oman"
+lat = 23.6124
+lon = 58.5938
+source = "nominatim: Muscat, Oman"
+checked = false
+
+[ports.369]
+name = "Cochin, India"
+country = "India"
+lat = 9.9679
+lon = 76.2444
+source = "nominatim: Cochin, India"
+checked = false
+
+[ports.372]
+name = "Tauranga, New Zealand"
+country = "New Zealand"
+lat = -37.6830
+lon = 176.1681
+source = "nominatim: Tauranga, New Zealand"
+checked = false
+
+[ports.381]
+name = "Tangier, Morocco"
+country = "Morocco"
+lat = 35.7695
+lon = -5.8045
+source = "nominatim: Tangier, Morocco"
+checked = false
+
+[ports.391]
+name = "Sanary-Sur-Mer, France"
+country = "France"
+lat = 43.1177
+lon = 5.8009
+source = "nominatim: Sanary-Sur-Mer, France"
+checked = false
+
+[ports.392]
+name = "Calvi, Corsica, France"
+country = "France"
+lat = 42.5677
+lon = 8.7589
+source = "nominatim: Calvi, Corsica, France"
+checked = false
+
+[ports.395]
+name = "Bodrum, Turkey"
+country = "Turkey"
+lat = 37.0344
+lon = 27.4307
+source = "nominatim: Bodrum, Turkey"
+checked = false
+
+[ports.396]
+name = "Patmos, Greece"
+country = "Greece"
+lat = 37.3247
+lon = 26.5382
+source = "nominatim: Patmos, Greece"
+checked = false
+
+[ports.398]
+name = "Crete (Aghios Nikolaos), Greece"
+country = "Greece"
+lat = 38.0070
+lon = 23.7277
+source = "nominatim: Aghios Nikolaos, Greece"
+checked = false
+
+[ports.399]
+name = "Monemvasia, Greece"
+country = "Greece"
+lat = 36.6879
+lon = 23.0506
+source = "nominatim: Monemvasia, Greece"
+checked = false
+
+[ports.401]
+name = "Paros Island, Greece"
+country = "Greece"
+lat = 37.0651
+lon = 25.1920
+source = "nominatim: Paros Island, Greece"
+checked = false
+
+[ports.405]
+name = "Ceuta, Spanish Territory"
+source = "none"
+checked = false
+
+[ports.407]
+name = "Motril, Spain"
+country = "Spain"
+lat = 36.7451
+lon = -3.5208
+source = "nominatim: Motril, Spain"
+checked = false
+
+[ports.409]
+name = "Torshavn, Faroe Islands, Denmark"
+source = "none"
+checked = false
+
+[ports.410]
+name = "Nanortalik, Greenland"
+country = "Greenland"
+lat = 60.1400
+lon = -45.2429
+source = "nominatim: Nanortalik, Greenland"
+checked = false
+
+[ports.412]
+name = "Flam, Norway"
+country = "Norway"
+lat = 60.8630
+lon = 7.1132
+source = "nominatim: Flam, Norway"
+checked = false
+
+[ports.414]
+name = "L'Anse aux Meadows, NL, Canada"
+country = "Canada"
+lat = 51.6018
+lon = -55.5324
+source = "nominatim: L'Anse aux Meadows, NL, Canada"
+checked = false
+
+[ports.416]
+name = "Lerwick, Shetland Islands, Scotland"
+country = "United Kingdom"
+lat = 60.1531
+lon = -1.1427
+source = "nominatim: Lerwick, Shetland Islands, Scotland"
+checked = false
+
+[ports.417]
+name = "Costa Maya, Mexico"
+country = "Mexico"
+lat = 18.7309
+lon = -87.6905
+source = "nominatim: Costa Maya, Mexico"
+checked = false
+
+[ports.418]
+name = "King's Wharf, Bermuda"
+source = "none"
+checked = false
+
+[ports.421]
+name = "Hydra, Greece"
+country = "Greece"
+lat = 37.3321
+lon = 23.4664
+source = "nominatim: Hydra, Greece"
+checked = false
+
+[ports.422]
+name = "Cephalonia, Greece"
+country = "Greece"
+lat = 38.2660
+lon = 20.5374
+source = "nominatim: Cephalonia, Greece"
+checked = false
+
+[ports.423]
+name = "Korcula, Croatia"
+country = "Croatia"
+lat = 42.9438
+lon = 16.9135
+source = "nominatim: Korcula, Croatia"
+checked = false
+
+[ports.425]
+name = "Hvar, Croatia"
+country = "Croatia"
+lat = 43.1739
+lon = 16.5565
+source = "nominatim: Hvar, Croatia"
+checked = false
+
+[ports.428]
+name = "Portovenere, Italy"
+country = "Italy"
+lat = 44.0507
+lon = 9.8345
+source = "nominatim: Portovenere, Italy"
+checked = false
+
+[ports.429]
+name = "Portoferraio, Elba, Italy"
+country = "Italy"
+lat = 42.7484
+lon = 10.2350
+source = "nominatim: Portoferraio, Elba, Italy"
+checked = false
+
+[ports.430]
+name = "Bonifacio, Corsica, France"
+country = "France"
+lat = 41.3872
+lon = 9.1591
+source = "nominatim: Bonifacio, Corsica, France"
+checked = false
+
+[ports.432]
+name = "La Coruna, Spain"
+country = "Spain"
+lat = 43.3455
+lon = -8.4139
+source = "nominatim: La Coruna, Spain"
+checked = false
+
+[ports.439]
+name = "Geiranger, Norway"
+country = "Norway"
+lat = 62.1006
+lon = 7.2059
+source = "nominatim: Geiranger, Norway"
+checked = false
+
+[ports.440]
+name = "Kristiansand, Norway"
+country = "Norway"
+lat = 58.0856
+lon = 7.9319
+source = "nominatim: Kristiansand, Norway"
+checked = false
+
+[ports.441]
+name = "Olden, Norway"
+country = "Norway"
+lat = 61.8352
+lon = 6.8072
+source = "nominatim: Olden, Norway"
+checked = false
+
+[ports.443]
+name = "Honningsvag, Norway"
+country = "Norway"
+lat = 70.9803
+lon = 25.9778
+source = "nominatim: Honningsvag, Norway"
+checked = false
+
+[ports.444]
+name = "Vik, Norway"
+country = "Norway"
+lat = 61.0350
+lon = 6.5941
+source = "nominatim: Vik, Norway"
+checked = false
+
+[ports.449]
+name = "Visby, Sweden"
+country = "Sweden"
+lat = 57.6379
+lon = 18.2980
+source = "nominatim: Visby, Sweden"
+checked = false
+
+[ports.451]
+name = "Alesund, Norway"
+country = "Norway"
+lat = 62.4802
+lon = 6.5551
+source = "nominatim: Alesund, Norway"
+checked = false
+
+[ports.452]
+name = "Molde, Norway"
+country = "Norway"
+lat = 62.6016
+lon = 8.1386
+source = "nominatim: Molde, Norway"
+checked = false
+
+[ports.453]
+name = "Andalsnes, Norway"
+country = "Norway"
+lat = 62.5682
+lon = 7.6868
+source = "nominatim: Andalsnes, Norway"
+checked = false
+
+[ports.454]
+name = "Tunis, Tunisia"
+country = "Tunisia"
+lat = 36.8002
+lon = 10.1858
+source = "nominatim: Tunis, Tunisia"
+checked = false
+
+[ports.460]
+name = "Nuku Hiva, Marquesas Islands"
+country = "France"
+lat = -8.8733
+lon = -140.1246
+source = "nominatim: Nuku Hiva, Marquesas Islands"
+checked = false
+
+[ports.461]
+name = "Puerto Quetzal, Guatemala"
+country = "Guatemala"
+lat = 13.9334
+lon = -90.7889
+source = "nominatim: Puerto Quetzal, Guatemala"
+checked = false
+
+[ports.462]
+name = "San Andres Island, Colombia"
+country = "Colombia"
+lat = 12.5376
+lon = -81.7204
+source = "nominatim: San Andres Island, Colombia"
+checked = false
+
+[ports.465]
+name = "Raiatea, Society Islands"
+source = "none"
+checked = false
+
+[ports.467]
+name = "Hatiheu, Marquesas Islands, French Polynesia"
+country = "France"
+lat = -8.8293
+lon = -140.0840
+source = "nominatim: Hatiheu, Marquesas Islands, French Polynesia"
+checked = false
+
+[ports.468]
+name = "Taiohae, Marquesas Islands"
+country = "France"
+lat = -8.8991
+lon = -140.1559
+source = "nominatim: Taiohae, Marquesas Islands"
+checked = false
+
+[ports.470]
+name = "Atuona, Marquesas Islands"
+country = "France"
+lat = -9.7793
+lon = -139.0619
+source = "nominatim: Atuona, Marquesas Islands"
+checked = false
+
+[ports.471]
+name = "Omoa, Marquesas Islands, French Polynesia"
+country = "France"
+lat = -10.5124
+lon = -138.6832
+source = "nominatim: Omoa, Marquesas Islands, French Polynesia"
+checked = false
+
+[ports.472]
+name = "Fakarava, Tuamotu Islands"
+source = "none"
+checked = false
+
+[ports.474]
+name = "Luxor (Safaga), Egypt"
+country = "Egypt"
+lat = 26.7633
+lon = 33.9384
+source = "nominatim: Safaga, Egypt"
+checked = false
+
+[ports.478]
+name = "Lome, Togo"
+country = "Togo"
+lat = 6.1304
+lon = 1.2158
+source = "nominatim: Lome, Togo"
+checked = false
+
+[ports.479]
+name = "Takoradi, Ghana"
+country = "Ghana"
+lat = 4.8826
+lon = -1.7496
+source = "nominatim: Takoradi, Ghana"
+checked = false
+
+[ports.480]
+name = "Abidjan, Ivory Coast"
+country = "Ivory Coast"
+lat = 5.3204
+lon = -4.0161
+source = "nominatim: Abidjan, Ivory Coast"
+checked = false
+
+[ports.481]
+name = "Banjul, Gambia"
+country = "The Gambia"
+lat = 13.4410
+lon = -16.5628
+source = "nominatim: Banjul, Gambia"
+checked = false
+
+[ports.483]
+name = "Ajaccio, Corsica, France"
+country = "France"
+lat = 41.9264
+lon = 8.7376
+source = "nominatim: Ajaccio, Corsica, France"
+checked = false
+
+[ports.485]
+name = "Puerto Banus, Spain"
+country = "Spain"
+lat = 36.4889
+lon = -4.9547
+source = "nominatim: Puerto Banus, Spain"
+checked = false
+
+[ports.486]
+name = "Lanzarote, Canary Islands"
+country = "Spain"
+lat = 29.0397
+lon = -13.6363
+source = "nominatim: Lanzarote, Canary Islands"
+checked = false
+
+[ports.488]
+name = "Itea, Greece"
+country = "Greece"
+lat = 38.4335
+lon = 22.4239
+source = "nominatim: Itea, Greece"
+checked = false
+
+[ports.494]
+name = "Bilbao, Spain"
+country = "Spain"
+lat = 43.2630
+lon = -2.9350
+source = "nominatim: Bilbao, Spain"
+checked = false
+
+[ports.496]
+name = "Carcassonne (Sete), France"
+country = "France"
+lat = 43.4014
+lon = 3.6960
+source = "nominatim: Sete, France"
+checked = false
+
+[ports.497]
+name = "Port-Vendres, France"
+country = "France"
+lat = 42.5204
+lon = 3.1056
+source = "nominatim: Port-Vendres, France"
+checked = false
+
+[ports.498]
+name = "Canakkale, Turkey"
+country = "Turkey"
+lat = 40.0550
+lon = 26.9278
+source = "nominatim: Canakkale, Turkey"
+checked = false
+
+[ports.501]
+name = "Alanya, Turkey"
+country = "Turkey"
+lat = 36.8866
+lon = 30.7030
+source = "nominatim: Alanya, Turkey"
+checked = false
+
+[ports.504]
+name = "Agadir, Morocco"
+country = "Morocco"
+lat = 30.4205
+lon = -9.5839
+source = "nominatim: Agadir, Morocco"
+checked = false
+
+[ports.505]
+name = "Lipari, Italy"
+country = "Italy"
+lat = 38.4693
+lon = 14.9565
+source = "nominatim: Lipari, Italy"
+checked = false
+
+[ports.506]
+name = "Porto Empedocle, Sicily, Italy"
+country = "Italy"
+lat = 37.2883
+lon = 13.5275
+source = "nominatim: Porto Empedocle, Sicily, Italy"
+checked = false
+
+[ports.507]
+name = "Santander, Spain"
+country = "Spain"
+lat = 43.4619
+lon = -3.8100
+source = "nominatim: Santander, Spain"
+checked = false
+
+[ports.508]
+name = "Cherbourg, France"
+country = "France"
+lat = 49.6425
+lon = -1.6250
+source = "nominatim: Cherbourg, France"
+checked = false
+
+[ports.509]
+name = "Fowey, England"
+country = "United Kingdom"
+lat = 50.3358
+lon = -4.6366
+source = "nominatim: Fowey, England"
+checked = false
+
+[ports.510]
+name = "Holyhead, Wales"
+country = "United Kingdom"
+lat = 53.3107
+lon = -4.6331
+source = "nominatim: Holyhead, Wales"
+checked = false
+
+[ports.511]
+name = "Iona, Scotland"
+country = "United Kingdom"
+lat = 56.3289
+lon = -6.4084
+source = "nominatim: Iona, Scotland"
+checked = false
+
+[ports.512]
+name = "Tobermory (Mull), Scotland"
+country = "United Kingdom"
+lat = 56.4597
+lon = -5.8621
+source = "nominatim: Mull, Scotland"
+checked = false
+
+[ports.513]
+name = "Isle of Skye (Portree), Scotland"
+country = "United Kingdom"
+lat = 57.4131
+lon = -6.1944
+source = "nominatim: Portree, Scotland"
+checked = false
+
+[ports.514]
+name = "Kirkwall, Scotland"
+country = "United Kingdom"
+lat = 58.9817
+lon = -2.9603
+source = "nominatim: Kirkwall, Scotland"
+checked = false
+
+[ports.517]
+name = "Gdansk (Gdynia), Poland"
+country = "Poland"
+lat = 54.5165
+lon = 18.5403
+source = "nominatim: Gdynia, Poland"
+checked = false
+
+[ports.519]
+name = "Portland, England"
+country = "United Kingdom"
+lat = 50.5673
+lon = -2.4473
+source = "nominatim: Portland, England"
+checked = false
+
+[ports.522]
+name = "Londonderry, Northern Ireland"
+country = "United Kingdom"
+lat = 54.9979
+lon = -7.3213
+source = "nominatim: Londonderry, Northern Ireland"
+checked = false
+
+[ports.523]
+name = "Invergordon, Scotland"
+country = "United Kingdom"
+lat = 57.6884
+lon = -4.1692
+source = "nominatim: Invergordon, Scotland"
+checked = false
+
+[ports.524]
+name = "Stornoway, Scotland"
+country = "United Kingdom"
+lat = 58.2168
+lon = -6.3947
+source = "nominatim: Stornoway, Scotland"
+checked = false
+
+[ports.525]
+name = "Staffa, Scotland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.527]
+name = "Sydney, NS, Canada"
+country = "Canada"
+lat = 46.1382
+lon = -60.1942
+source = "nominatim: Sydney, NS, Canada"
+checked = false
+
+[ports.528]
+name = "Antwerp, Belgium"
+country = "Belgium"
+lat = 51.2211
+lon = 4.3997
+source = "nominatim: Antwerp, Belgium"
+checked = false
+
+[ports.529]
+name = "St. Peter Port, Guernsey, Channel Islands"
+country = "Guernsey"
+lat = 49.4578
+lon = -2.5350
+source = "nominatim: St. Peter Port, Guernsey, Channel Islands"
+checked = false
+
+[ports.530]
+name = "St. Jean de Luz, France"
+country = "France"
+lat = 43.3872
+lon = -1.6637
+source = "nominatim: St. Jean de Luz, France"
+checked = false
+
+[ports.536]
+name = "Male, Maldives"
+country = "Maldives"
+lat = 4.1780
+lon = 73.5107
+source = "nominatim: Male, Maldives"
+checked = false
+
+[ports.537]
+name = "Da Nang, Vietnam"
+country = "Vietnam"
+lat = 16.0685
+lon = 108.2240
+source = "nominatim: Da Nang, Vietnam"
+checked = false
+
+[ports.538]
+name = "Apia, Samoa"
+country = "Samoa"
+lat = -13.8345
+lon = -171.7631
+source = "nominatim: Apia, Samoa"
+checked = false
+
+[ports.539]
+name = "Vava'u, Tonga"
+country = "Tonga"
+lat = -18.6231
+lon = -174.0021
+source = "nominatim: Vava'u, Tonga"
+checked = false
+
+[ports.541]
+name = "Noumea, New Caledonia"
+country = "France"
+lat = -22.2745
+lon = 166.4424
+source = "nominatim: Noumea, New Caledonia"
+checked = false
+
+[ports.545]
+name = "Komodo, Indonesia"
+country = "Indonesia"
+lat = -8.5892
+lon = 119.4624
+source = "nominatim: Komodo, Indonesia"
+checked = false
+
+[ports.548]
+name = "Muara (Bandar Seri Begawan), Brunei"
+country = "Brunei"
+lat = 4.8895
+lon = 114.9418
+source = "nominatim: Bandar Seri Begawan, Brunei"
+checked = false
+
+[ports.552]
+name = "Goa (Mormugao), India"
+country = "India"
+lat = 15.4102
+lon = 73.7936
+source = "nominatim: Mormugao, India"
+checked = false
+
+[ports.553]
+name = "Salalah, Oman"
+country = "Oman"
+lat = 17.0175
+lon = 54.1011
+source = "nominatim: Salalah, Oman"
+checked = false
+
+[ports.556]
+name = "Akureyri, Iceland"
+country = "Iceland"
+lat = 65.6839
+lon = -18.1122
+source = "nominatim: Akureyri, Iceland"
+checked = false
+
+[ports.557]
+name = "St. Helena, UK Territory"
+source = "none"
+checked = false
+
+[ports.559]
+name = "Edinburgh (S Queensferry), Scotland"
+country = "United Kingdom"
+lat = 55.9902
+lon = -3.3967
+source = "nominatim: S Queensferry, Scotland"
+checked = false
+
+[ports.560]
+name = "Stavanger, Norway"
+country = "Norway"
+lat = 58.9700
+lon = 5.7318
+source = "nominatim: Stavanger, Norway"
+checked = false
+
+[ports.562]
+name = "Ulvik, Norway"
+country = "Norway"
+lat = 60.6050
+lon = 7.2251
+source = "nominatim: Ulvik, Norway"
+checked = false
+
+[ports.563]
+name = "Coquimbo, Chile"
+country = "Chile"
+lat = -30.7547
+lon = -70.9006
+source = "nominatim: Coquimbo, Chile"
+checked = false
+
+[ports.564]
+name = "Puerto Montt, Chile"
+country = "Chile"
+lat = -41.4718
+lon = -72.9396
+source = "nominatim: Puerto Montt, Chile"
+checked = false
+
+[ports.565]
+name = "Castro, Chile"
+country = "Chile"
+lat = -42.4824
+lon = -73.7643
+source = "nominatim: Castro, Chile"
+checked = false
+
+[ports.566]
+name = "Puerto Chacabuco, Chile"
+country = "Chile"
+lat = -45.4628
+lon = -72.8182
+source = "nominatim: Puerto Chacabuco, Chile"
+checked = false
+
+[ports.569]
+name = "Port Stanley, Falkland Islands"
+country = "Falkland Islands"
+lat = -51.6931
+lon = -57.8565
+source = "nominatim: Port Stanley, Falkland Islands"
+checked = false
+
+[ports.571]
+name = "Red Bay, NL, Canada"
+country = "Canada"
+lat = 51.7330
+lon = -56.4256
+source = "nominatim: Red Bay, NL, Canada"
+checked = false
+
+[ports.572]
+name = "Corner Brook, NL, Canada"
+country = "Canada"
+lat = 48.9532
+lon = -57.9474
+source = "nominatim: Corner Brook, NL, Canada"
+checked = false
+
+[ports.576]
+name = "Lunenburg, NS, Canada"
+country = "Canada"
+lat = 44.3775
+lon = -64.3155
+source = "nominatim: Lunenburg, NS, Canada"
+checked = false
+
+[ports.579]
+name = "Jost Van Dyke, British Virgin Islands"
+country = "British Virgin Islands"
+lat = 18.4468
+lon = -64.7490
+source = "nominatim: Jost Van Dyke, British Virgin Islands"
+checked = false
+
+[ports.587]
+name = "General San Martin, Peru"
+country = "Peru"
+lat = -11.0722
+lon = -75.2402
+source = "nominatim: General San Martin, Peru"
+checked = false
+
+[ports.589]
+name = "Puerto Madryn, Argentina"
+country = "Argentina"
+lat = -42.7673
+lon = -65.0366
+source = "nominatim: Puerto Madryn, Argentina"
+checked = false
+
+[ports.592]
+name = "Roseau, Dominica"
+country = "Dominica"
+lat = 15.2992
+lon = -61.3873
+source = "nominatim: Roseau, Dominica"
+checked = false
+
+[ports.595]
+name = "Kalmar, Sweden"
+country = "Sweden"
+lat = 56.6629
+lon = 16.3662
+source = "nominatim: Kalmar, Sweden"
+checked = false
+
+[ports.596]
+name = "Helsingborg, Sweden"
+country = "Sweden"
+lat = 56.0442
+lon = 12.7037
+source = "nominatim: Helsingborg, Sweden"
+checked = false
+
+[ports.599]
+name = "Waterford (Dunmore East), Ireland"
+country = "Ireland"
+lat = 52.1488
+lon = -6.9947
+source = "nominatim: Dunmore East, Ireland"
+checked = false
+
+[ports.601]
+name = "Almeria, Spain"
+country = "Spain"
+lat = 36.8686
+lon = -2.3120
+source = "nominatim: Almeria, Spain"
+checked = false
+
+[ports.602]
+name = "Qaqortoq, Greenland"
+country = "Greenland"
+lat = 60.7182
+lon = -46.0385
+source = "nominatim: Qaqortoq, Greenland"
+checked = false
+
+[ports.605]
+name = "Samana, Dominican Republic"
+country = "Dominican Republic"
+lat = 19.2037
+lon = -69.3390
+source = "nominatim: Samana, Dominican Republic"
+checked = false
+
+[ports.610]
+name = "Siracusa, Sicily, Italy"
+country = "Italy"
+lat = 37.0316
+lon = 15.2124
+source = "nominatim: Siracusa, Sicily, Italy"
+checked = false
+
+[ports.615]
+name = "Porto Santo, Portugal"
+country = "Portugal"
+lat = 33.0658
+lon = -16.3362
+source = "nominatim: Porto Santo, Portugal"
+checked = false
+
+[ports.617]
+name = "Trapani, Sicily, Italy"
+country = "Italy"
+lat = 37.9004
+lon = 12.7116
+source = "nominatim: Trapani, Sicily, Italy"
+checked = false
+
+[ports.618]
+name = "Toulon, France"
+country = "France"
+lat = 43.1257
+lon = 5.9305
+source = "nominatim: Toulon, France"
+checked = false
+
+[ports.621]
+name = "Gaspe, QC, Canada"
+country = "Canada"
+lat = 48.6147
+lon = -66.0666
+source = "nominatim: Gaspe, QC, Canada"
+checked = false
+
+[ports.626]
+name = "Mayotte, Comoro Islands"
+source = "none"
+checked = false
+
+[ports.629]
+name = "La Digue, Seychelles"
+country = "Seychelles"
+lat = -4.3601
+lon = 55.8385
+source = "nominatim: La Digue, Seychelles"
+checked = false
+
+[ports.632]
+name = "Port Arthur, Tasmania, Australia"
+country = "Australia"
+lat = -43.1435
+lon = 147.8440
+source = "nominatim: Port Arthur, Tasmania, Australia"
+checked = false
+
+[ports.633]
+name = "Picton, New Zealand"
+country = "New Zealand"
+lat = -41.2909
+lon = 174.0069
+source = "nominatim: Picton, New Zealand"
+checked = false
+
+[ports.634]
+name = "Wellington, New Zealand"
+country = "New Zealand"
+lat = -41.2888
+lon = 174.7772
+source = "nominatim: Wellington, New Zealand"
+checked = false
+
+[ports.635]
+name = "Napier, New Zealand"
+country = "New Zealand"
+lat = -39.4902
+lon = 176.9178
+source = "nominatim: Napier, New Zealand"
+checked = false
+
+[ports.636]
+name = "Yasawa, Fiji"
+country = "Fiji"
+lat = -17.2909
+lon = 177.1258
+source = "nominatim: Yasawa, Fiji"
+checked = false
+
+[ports.637]
+name = "Pago Pago, American Samoa"
+country = "United States"
+lat = -14.2755
+lon = -170.7048
+source = "nominatim: Pago Pago, American Samoa"
+checked = false
+
+[ports.639]
+name = "West Point, Falkland Islands"
+country = "Falkland Islands"
+lat = -51.3488
+lon = -60.6869
+source = "nominatim: West Point, Falkland Islands"
+checked = false
+
+[ports.641]
+name = "Puerto Limon, Costa Rica"
+country = "Costa Rica"
+lat = 9.9900
+lon = -83.0303
+source = "nominatim: Puerto Limon, Costa Rica"
+checked = false
+
+[ports.645]
+name = "São Vicente, Cape Verde"
+country = "Cape Verde"
+lat = 16.8494
+lon = -24.9719
+source = "nominatim: São Vicente, Cape Verde"
+checked = false
+
+[ports.646]
+name = "Dutch Harbor, AK"
+country = "United States"
+lat = 53.8868
+lon = -166.5418
+source = "nominatim: Dutch Harbor, AK"
+checked = false
+
+[ports.649]
+name = "Kagoshima, Japan"
+country = "Japan"
+lat = 31.5216
+lon = 130.5474
+source = "nominatim: Kagoshima, Japan"
+checked = false
+
+[ports.651]
+name = "Ko Samui, Thailand"
+country = "Thailand"
+lat = 9.5072
+lon = 99.9958
+source = "nominatim: Ko Samui, Thailand"
+checked = false
+
+[ports.654]
+name = "Rarotonga, Cook Islands"
+country = "Cook Islands"
+lat = -21.2368
+lon = -159.7775
+source = "nominatim: Rarotonga, Cook Islands"
+checked = false
+
+[ports.655]
+name = "Fanning Island, Kiribati"
+country = "Kiribati"
+lat = 3.8717
+lon = -159.3118
+source = "nominatim: Fanning Island, Kiribati"
+checked = false
+
+[ports.657]
+name = "Iquique, Chile"
+country = "Chile"
+lat = -20.2141
+lon = -70.1525
+source = "nominatim: Iquique, Chile"
+checked = false
+
+[ports.662]
+name = "Kota Kinabalu, Malaysia"
+country = "Malaysia"
+lat = 5.9780
+lon = 116.0729
+source = "nominatim: Kota Kinabalu, Malaysia"
+checked = false
+
+[ports.664]
+name = "Semarang, Indonesia"
+country = "Indonesia"
+lat = -6.9904
+lon = 110.4229
+source = "nominatim: Semarang, Indonesia"
+checked = false
+
+[ports.667]
+name = "Geraldton, Australia"
+country = "Australia"
+lat = -28.7830
+lon = 114.6239
+source = "nominatim: Geraldton, Australia"
+checked = false
+
+[ports.670]
+name = "Abu Dhabi, United Arab Emirates"
+country = "United Arab Emirates"
+lat = 24.4538
+lon = 54.3774
+source = "nominatim: Abu Dhabi, United Arab Emirates"
+checked = false
+
+[ports.672]
+name = "Pointe des Galets, Reunion Island"
+source = "none"
+checked = false
+
+[ports.674]
+name = "East London, South Africa"
+country = "South Africa"
+lat = -33.0192
+lon = 27.8999
+source = "nominatim: East London, South Africa"
+checked = false
+
+[ports.675]
+name = "La Rochelle, France"
+country = "France"
+lat = 46.1597
+lon = -1.1516
+source = "nominatim: La Rochelle, France"
+checked = false
+
+[ports.677]
+name = "Thessaloniki, Greece"
+country = "Greece"
+lat = 40.6403
+lon = 22.9353
+source = "nominatim: Thessaloniki, Greece"
+checked = false
+
+[ports.678]
+name = "Kavala (Philippi), Greece"
+country = "Greece"
+lat = 41.0133
+lon = 24.2840
+source = "nominatim: Philippi, Greece"
+checked = false
+
+[ports.680]
+name = "Amorgos, Greece"
+country = "Greece"
+lat = 36.8525
+lon = 25.8985
+source = "nominatim: Amorgos, Greece"
+checked = false
+
+[ports.691]
+name = "Nevis, British West Indies"
+source = "none"
+checked = false
+
+[ports.695]
+name = "Anguilla"
+country = "Anguilla"
+lat = 18.1955
+lon = -63.0750
+source = "nominatim: Anguilla"
+checked = false
+
+[ports.697]
+name = "Portimao, Portugal"
+country = "Portugal"
+lat = 37.1376
+lon = -8.5368
+source = "nominatim: Portimao, Portugal"
+checked = false
+
+[ports.700]
+name = "Amalfi, Italy"
+country = "Italy"
+lat = 40.6337
+lon = 14.6026
+source = "nominatim: Amalfi, Italy"
+checked = false
+
+[ports.701]
+name = "Whitsunday Islands, Australia"
+country = "Australia"
+lat = -20.2419
+lon = 148.9808
+source = "nominatim: Whitsunday Islands, Australia"
+checked = false
+
+[ports.702]
+name = "Ile des Pins, New Caledonia"
+country = "France"
+lat = -22.6051
+lon = 167.4686
+source = "nominatim: Ile des Pins, New Caledonia"
+checked = false
+
+[ports.706]
+name = "Kaikoura, New Zealand"
+country = "New Zealand"
+lat = -42.4006
+lon = 173.6811
+source = "nominatim: Kaikoura, New Zealand"
+checked = false
+
+[ports.707]
+name = "Akaroa, New Zealand"
+country = "New Zealand"
+lat = -43.8043
+lon = 172.9678
+source = "nominatim: Akaroa, New Zealand"
+checked = false
+
+[ports.708]
+name = "Bastia, Corsica, France"
+country = "France"
+lat = 42.6975
+lon = 9.4498
+source = "nominatim: Bastia, Corsica, France"
+checked = false
+
+[ports.710]
+name = "Gythion, Greece"
+country = "Greece"
+lat = 36.7275
+lon = 22.5461
+source = "nominatim: Gythion, Greece"
+checked = false
+
+[ports.714]
+name = "Mangalore, India"
+country = "India"
+lat = 12.8698
+lon = 74.8430
+source = "nominatim: Mangalore, India"
+checked = false
+
+[ports.717]
+name = "Moyo, Indonesia"
+country = "Indonesia"
+lat = -8.5307
+lon = 117.4997
+source = "nominatim: Moyo, Indonesia"
+checked = false
+
+[ports.718]
+name = "Satonda, Indonesia"
+country = "Indonesia"
+lat = -8.1097
+lon = 117.7481
+source = "nominatim: Satonda, Indonesia"
+checked = false
+
+[ports.720]
+name = "Thursday Island, Australia"
+country = "Australia"
+lat = -10.5786
+lon = 142.2189
+source = "nominatim: Thursday Island, Australia"
+checked = false
+
+[ports.725]
+name = "Puerto Plata, Dominican Republic"
+country = "Dominican Republic"
+lat = 19.7977
+lon = -70.6933
+source = "nominatim: Puerto Plata, Dominican Republic"
+checked = false
+
+[ports.733]
+name = "Port Blair, Andaman Islands, India"
+country = "India"
+lat = 11.6645
+lon = 92.7390
+source = "nominatim: Port Blair, Andaman Islands, India"
+checked = false
+
+[ports.811]
+name = "Tadoussac, Canada"
+country = "Canada"
+lat = 48.1433
+lon = -69.7175
+source = "nominatim: Tadoussac, Canada"
+checked = false
+
+[ports.827]
+name = "Bitung, Indonesia"
+country = "Indonesia"
+lat = 1.4434
+lon = 125.1941
+source = "nominatim: Bitung, Indonesia"
+checked = false
+
+[ports.828]
+name = "Albany, Australia"
+country = "Australia"
+lat = -35.0248
+lon = 117.8836
+source = "nominatim: Albany, Australia"
+checked = false
+
+[ports.829]
+name = "Burnie, Tasmania, Australia"
+country = "Australia"
+lat = -41.0524
+lon = 145.9064
+source = "nominatim: Burnie, Tasmania, Australia"
+checked = false
+
+[ports.832]
+name = "Hiroshima, Japan"
+country = "Japan"
+lat = 34.3917
+lon = 132.4518
+source = "nominatim: Hiroshima, Japan"
+checked = false
+
+[ports.833]
+name = "Kodiak, AK"
+country = "United States"
+lat = 57.7902
+lon = -152.4067
+source = "nominatim: Kodiak, AK"
+checked = false
+
+[ports.835]
+name = "Accra (Tema), Ghana"
+country = "Ghana"
+lat = 5.6596
+lon = -0.0097
+source = "nominatim: Tema, Ghana"
+checked = false
+
+[ports.836]
+name = "Luderitz, Namibia"
+country = "Namibia"
+lat = -26.6500
+lon = 15.1573
+source = "nominatim: Luderitz, Namibia"
+checked = false
+
+[ports.837]
+name = "Cotonou, Benin"
+country = "Benin"
+lat = 6.3677
+lon = 2.4253
+source = "nominatim: Cotonou, Benin"
+checked = false
+
+[ports.843]
+name = "Malacca, Malaysia"
+country = "Malaysia"
+lat = 2.3294
+lon = 102.2881
+source = "nominatim: Malacca, Malaysia"
+checked = false
+
+[ports.846]
+name = "Falmouth (Cornwall), England"
+country = "United Kingdom"
+lat = 50.4433
+lon = -4.6247
+source = "nominatim: Cornwall, England"
+checked = false
+
+[ports.847]
+name = "Port-Vila, Vanuatu"
+country = "Vanuatu"
+lat = -17.7415
+lon = 168.3150
+source = "nominatim: Port-Vila, Vanuatu"
+checked = false
+
+[ports.850]
+name = "Milford Sound, New Zealand"
+country = "New Zealand"
+lat = -44.6190
+lon = 167.8688
+source = "nominatim: Milford Sound, New Zealand"
+checked = false
+
+[ports.854]
+name = "Sihanoukville, Cambodia"
+country = "Cambodia"
+lat = 10.6220
+lon = 103.5223
+source = "nominatim: Sihanoukville, Cambodia"
+checked = false
+
+[ports.857]
+name = "Merida (Progreso), Mexico"
+country = "Mexico"
+lat = 21.2822
+lon = -89.6637
+source = "nominatim: Progreso, Mexico"
+checked = false
+
+[ports.861]
+name = "Romblon Island, Philippines"
+country = "Philippines"
+lat = 12.5519
+lon = 122.2852
+source = "nominatim: Romblon Island, Philippines"
+checked = false
+
+[ports.862]
+name = "Sandakan, Malaysia"
+country = "Malaysia"
+lat = 5.8391
+lon = 118.1159
+source = "nominatim: Sandakan, Malaysia"
+checked = false
+
+[ports.863]
+name = "Xiamen, China"
+country = "China"
+lat = 24.4801
+lon = 118.0853
+source = "nominatim: Xiamen, China"
+checked = false
+
+[ports.867]
+name = "Nagoya, Japan"
+country = "Japan"
+lat = 35.1851
+lon = 136.8998
+source = "nominatim: Nagoya, Japan"
+checked = false
+
+[ports.869]
+name = "Sakaiminato, Japan"
+country = "Japan"
+lat = 35.5392
+lon = 133.2319
+source = "nominatim: Sakaiminato, Japan"
+checked = false
+
+[ports.870]
+name = "Kanazawa, Japan"
+country = "Japan"
+lat = 36.5616
+lon = 136.6569
+source = "nominatim: Kanazawa, Japan"
+checked = false
+
+[ports.871]
+name = "Hakodate, Japan"
+country = "Japan"
+lat = 41.7688
+lon = 140.7290
+source = "nominatim: Hakodate, Japan"
+checked = false
+
+[ports.875]
+name = "Kao-hsiung, Taiwan"
+source = "none"
+checked = false
+
+[ports.877]
+name = "Langkawi, Malaysia"
+country = "Malaysia"
+lat = 6.3700
+lon = 99.7929
+source = "nominatim: Langkawi, Malaysia"
+checked = false
+
+[ports.881]
+name = "Nuku'alofa, Tonga"
+country = "Tonga"
+lat = -21.1343
+lon = -175.2018
+source = "nominatim: Nuku'alofa, Tonga"
+checked = false
+
+[ports.882]
+name = "Suva, Fiji"
+country = "Fiji"
+lat = -18.1416
+lon = 178.4422
+source = "nominatim: Suva, Fiji"
+checked = false
+
+[ports.884]
+name = "Nelson, New Zealand"
+country = "New Zealand"
+lat = -41.2711
+lon = 173.2837
+source = "nominatim: Nelson, New Zealand"
+checked = false
+
+[ports.888]
+name = "Izmir, Turkey"
+country = "Turkey"
+lat = 38.4193
+lon = 27.1285
+source = "nominatim: Izmir, Turkey"
+checked = false
+
+[ports.889]
+name = "Palamos, Spain"
+country = "Spain"
+lat = 41.8495
+lon = 3.1279
+source = "nominatim: Palamos, Spain"
+checked = false
+
+[ports.890]
+name = "Argostoli, Greece"
+country = "Greece"
+lat = 38.1757
+lon = 20.4879
+source = "nominatim: Argostoli, Greece"
+checked = false
+
+[ports.894]
+name = "Gothenburg, Sweden"
+country = "Sweden"
+lat = 57.7072
+lon = 11.9670
+source = "nominatim: Gothenburg, Sweden"
+checked = false
+
+[ports.896]
+name = "Ilha Grande, Brazil"
+country = "Brazil"
+lat = -2.8520
+lon = -41.8167
+source = "nominatim: Ilha Grande, Brazil"
+checked = false
+
+[ports.897]
+name = "Laguna San Rafael, Chile"
+country = "Chile"
+lat = -46.6748
+lon = -73.9318
+source = "nominatim: Laguna San Rafael, Chile"
+checked = false
+
+[ports.898]
+name = "São Francisco do Sul, Brazil"
+country = "Brazil"
+lat = -26.2495
+lon = -48.6308
+source = "nominatim: São Francisco do Sul, Brazil"
+checked = false
+
+[ports.900]
+name = "Timaru, New Zealand"
+country = "New Zealand"
+lat = -44.3930
+lon = 171.2510
+source = "nominatim: Timaru, New Zealand"
+checked = false
+
+[ports.901]
+name = "Douglas, Isle of Man"
+country = "Isle of Man"
+lat = 54.1498
+lon = -4.4779
+source = "nominatim: Douglas, Isle of Man"
+checked = false
+
+[ports.903]
+name = "Tianjin, China"
+country = "China"
+lat = 39.3033
+lon = 117.4164
+source = "nominatim: Tianjin, China"
+checked = false
+
+[ports.905]
+name = "Karlskrona, Sweden"
+country = "Sweden"
+lat = 56.1621
+lon = 15.5866
+source = "nominatim: Karlskrona, Sweden"
+checked = false
+
+[ports.906]
+name = "Port Elizabeth, South Africa"
+country = "South Africa"
+lat = -33.9619
+lon = 25.6187
+source = "nominatim: Port Elizabeth, South Africa"
+checked = false
+
+[ports.907]
+name = "Dar es Salaam, Tanzania"
+country = "Tanzania"
+lat = -6.8161
+lon = 39.2804
+source = "nominatim: Dar es Salaam, Tanzania"
+checked = false
+
+[ports.915]
+name = "Belem, Brazil"
+country = "Brazil"
+lat = -1.4506
+lon = -48.4682
+source = "nominatim: Belem, Brazil"
+checked = false
+
+[ports.918]
+name = "Alter do Chao, Brazil"
+country = "Brazil"
+lat = -2.4905
+lon = -55.0081
+source = "nominatim: Alter do Chao, Brazil"
+checked = false
+
+[ports.920]
+name = "Parintins, Brazil"
+country = "Brazil"
+lat = -2.6345
+lon = -56.7319
+source = "nominatim: Parintins, Brazil"
+checked = false
+
+[ports.921]
+name = "Pitcairn Island, UK Territory (Technical Stop)"
+country = "Bangladesh"
+lat = 23.7815
+lon = 90.3522
+source = "nominatim: Technical Stop"
+checked = false
+
+[ports.922]
+name = "Shimizu, Japan"
+country = "Japan"
+lat = 35.0991
+lon = 138.9027
+source = "nominatim: Shimizu, Japan"
+checked = false
+
+[ports.924]
+name = "Sendai, Japan"
+country = "Japan"
+lat = 38.2678
+lon = 140.8691
+source = "nominatim: Sendai, Japan"
+checked = false
+
+[ports.934]
+name = "Oban, Scotland"
+country = "United Kingdom"
+lat = 56.4120
+lon = -5.4724
+source = "nominatim: Oban, Scotland"
+checked = false
+
+[ports.937]
+name = "Jeju Island, South Korea"
+country = "South Korea"
+lat = 33.3803
+lon = 126.5483
+source = "nominatim: Jeju Island, South Korea"
+checked = false
+
+[ports.940]
+name = "Golfito, Costa Rica"
+country = "Costa Rica"
+lat = 8.4276
+lon = -83.0588
+source = "nominatim: Golfito, Costa Rica"
+checked = false
+
+[ports.942]
+name = "Santa Marta, Colombia"
+country = "Colombia"
+lat = 11.2321
+lon = -74.1951
+source = "nominatim: Santa Marta, Colombia"
+checked = false
+
+[ports.949]
+name = "San Salvador, Bahamas"
+country = "Bahamas"
+lat = 24.0320
+lon = -74.4900
+source = "nominatim: San Salvador, Bahamas"
+checked = false
+
+[ports.953]
+name = "Bay of Islands, New Zealand"
+country = "New Zealand"
+lat = -35.2550
+lon = 174.1627
+source = "nominatim: Bay of Islands, New Zealand"
+checked = false
+
+[ports.955]
+name = "Surabaya, Indonesia"
+country = "Indonesia"
+lat = -7.2463
+lon = 112.7378
+source = "nominatim: Surabaya, Indonesia"
+checked = false
+
+[ports.958]
+name = "Tioman Island, Malaysia"
+country = "Malaysia"
+lat = 2.8065
+lon = 104.1722
+source = "nominatim: Tioman Island, Malaysia"
+checked = false
+
+[ports.962]
+name = "Pattaya, Thailand"
+country = "Thailand"
+lat = 12.9367
+lon = 100.8865
+source = "nominatim: Pattaya, Thailand"
+checked = false
+
+[ports.964]
+name = "Pangkor Island, Malaysia"
+country = "Malaysia"
+lat = 4.2274
+lon = 100.5591
+source = "nominatim: Pangkor Island, Malaysia"
+checked = false
+
+[ports.987]
+name = "Eidfjord, Norway"
+country = "Norway"
+lat = 60.3457
+lon = 7.4012
+source = "nominatim: Eidfjord, Norway"
+checked = false
+
+[ports.988]
+name = "Ilheus, Brazil"
+country = "Brazil"
+lat = -14.7926
+lon = -39.0454
+source = "nominatim: Ilheus, Brazil"
+checked = false
+
+[ports.993]
+name = "Newhaven, England"
+country = "United Kingdom"
+lat = 50.7945
+lon = 0.0484
+source = "nominatim: Newhaven, England"
+checked = false
+
+[ports.994]
+name = "Dunkerque, France"
+country = "France"
+lat = 51.0348
+lon = 2.3773
+source = "nominatim: Dunkerque, France"
+checked = false
+
+[ports.999]
+name = "Newcastle-upon-Tyne, England"
+country = "United Kingdom"
+lat = 54.9738
+lon = -1.6132
+source = "nominatim: Newcastle-upon-Tyne, England"
+checked = false
+
+[ports.1001]
+name = "Dundee, Scotland"
+country = "United Kingdom"
+lat = 56.4606
+lon = -2.9702
+source = "nominatim: Dundee, Scotland"
+checked = false
+
+[ports.1002]
+name = "Buzios, Brazil"
+country = "Brazil"
+lat = -22.7759
+lon = -41.9455
+source = "nominatim: Buzios, Brazil"
+checked = false
+
+[ports.1004]
+name = "Porto Belo, Brazil"
+country = "Brazil"
+lat = -27.1655
+lon = -48.6078
+source = "nominatim: Porto Belo, Brazil"
+checked = false
+
+[ports.1006]
+name = "Salaverry (Trujillo), Peru"
+country = "Peru"
+lat = -8.1117
+lon = -79.0288
+source = "nominatim: Trujillo, Peru"
+checked = false
+
+[ports.1007]
+name = "Port Antonio, Jamaica"
+country = "Jamaica"
+lat = 18.1752
+lon = -76.4474
+source = "nominatim: Port Antonio, Jamaica"
+checked = false
+
+[ports.1009]
+name = "Berlin, Germany"
+country = "Germany"
+lat = 52.5174
+lon = 13.3951
+source = "nominatim: Berlin, Germany"
+checked = false
+
+[ports.1011]
+name = "Yangon (Thilawa), Myanmar"
+country = "Myanmar"
+lat = 16.6677
+lon = 96.2531
+source = "nominatim: Thilawa, Myanmar"
+checked = false
+
+[ports.1018]
+name = "Antsiranana, Madagascar"
+country = "Madagascar"
+lat = -12.2780
+lon = 49.2914
+source = "nominatim: Antsiranana, Madagascar"
+checked = false
+
+[ports.1024]
+name = "Aarhus, Denmark"
+country = "Denmark"
+lat = 56.1496
+lon = 10.2134
+source = "nominatim: Aarhus, Denmark"
+checked = false
+
+[ports.1025]
+name = "Cartagena, Spain"
+country = "Spain"
+lat = 37.6155
+lon = -0.9875
+source = "nominatim: Cartagena, Spain"
+checked = false
+
+[ports.1026]
+name = "Lorient, France"
+country = "France"
+lat = 47.7477
+lon = -3.3661
+source = "nominatim: Lorient, France"
+checked = false
+
+[ports.1027]
+name = "Palopo, Indonesia"
+country = "Indonesia"
+lat = -2.9996
+lon = 120.1921
+source = "nominatim: Palopo, Indonesia"
+checked = false
+
+[ports.1028]
+name = "Ko Kood, Thailand"
+country = "Thailand"
+lat = 11.6622
+lon = 102.5681
+source = "nominatim: Ko Kood, Thailand"
+checked = false
+
+[ports.1029]
+name = "Khasab, Oman"
+country = "Oman"
+lat = 26.1841
+lon = 56.2470
+source = "nominatim: Khasab, Oman"
+checked = false
+
+[ports.1030]
+name = "Majahual, Mexico"
+country = "Mexico"
+lat = 21.1367
+lon = -97.3975
+source = "nominatim: Majahual, Mexico"
+checked = false
+
+[ports.1032]
+name = "Natal, Brazil"
+country = "Brazil"
+lat = -5.8054
+lon = -35.2081
+source = "nominatim: Natal, Brazil"
+checked = false
+
+[ports.1041]
+name = "Djupivogur, Iceland"
+country = "Iceland"
+lat = 64.6430
+lon = -14.2776
+source = "nominatim: Djupivogur, Iceland"
+checked = false
+
+[ports.1042]
+name = "Porto Vecchio, Corsica, France"
+country = "France"
+lat = 41.5911
+lon = 9.2794
+source = "nominatim: Porto Vecchio, Corsica, France"
+checked = false
+
+[ports.1054]
+name = "Cape Horn (Scenic Cruising)"
+source = "none"
+checked = false
+
+[ports.1062]
+name = "Guaymas, Mexico"
+country = "Mexico"
+lat = 27.9216
+lon = -110.8994
+source = "nominatim: Guaymas, Mexico"
+checked = false
+
+[ports.1162]
+name = "Ilhabela, Brazil"
+country = "Brazil"
+lat = -23.8452
+lon = -45.3448
+source = "nominatim: Ilhabela, Brazil"
+checked = false
+
+[ports.1180]
+name = "Aitutaki Atoll, Cook Islands"
+source = "none"
+checked = false
+
+[ports.1181]
+name = "Ambrym Island, Vanuatu"
+country = "Vanuatu"
+lat = -16.2348
+lon = 168.0656
+source = "nominatim: Ambrym Island, Vanuatu"
+checked = false
+
+[ports.1187]
+name = "La Possession, Reunion Island"
+country = "France"
+lat = -20.9647
+lon = 55.3322
+source = "nominatim: La Possession, Reunion Island"
+checked = false
+
+[ports.1188]
+name = "Lifou, New Caledonia"
+country = "France"
+lat = -20.9329
+lon = 167.1658
+source = "nominatim: Lifou, New Caledonia"
+checked = false
+
+[ports.1191]
+name = "Nanaimo, BC, Canada"
+country = "Canada"
+lat = 49.1639
+lon = -123.9381
+source = "nominatim: Nanaimo, BC, Canada"
+checked = false
+
+[ports.1192]
+name = "Niue Island, Niue, New Zealand"
+source = "none"
+checked = false
+
+[ports.1193]
+name = "Palmerston Atoll, Cook Islands"
+source = "none"
+checked = false
+
+[ports.1195]
+name = "Taveuni, Fiji"
+country = "Fiji"
+lat = -16.8261
+lon = -179.9355
+source = "nominatim: Taveuni, Fiji"
+checked = false
+
+[ports.1199]
+name = "Plymouth, England"
+country = "United Kingdom"
+lat = 50.3714
+lon = -4.1425
+source = "nominatim: Plymouth, England"
+checked = false
+
+[ports.1203]
+name = "Klaipeda, Lithuania"
+country = "Lithuania"
+lat = 55.7128
+lon = 21.1350
+source = "nominatim: Klaipeda, Lithuania"
+checked = false
+
+[ports.1204]
+name = "Lombok, Indonesia"
+country = "Indonesia"
+lat = -8.5836
+lon = 116.3581
+source = "nominatim: Lombok, Indonesia"
+checked = false
+
+[ports.1205]
+name = "Saint John, NB, Canada"
+country = "Canada"
+lat = 45.2788
+lon = -66.0585
+source = "nominatim: Saint John, NB, Canada"
+checked = false
+
+[ports.1208]
+name = "Honiara, Solomon Islands"
+country = "Solomon Islands"
+lat = -9.4311
+lon = 159.9553
+source = "nominatim: Honiara, Solomon Islands"
+checked = false
+
+[ports.1209]
+name = "Saipan, N. Marianas Islands, U.S. Territory"
+source = "none"
+checked = false
+
+[ports.1214]
+name = "Olbia, Italy"
+country = "Italy"
+lat = 40.9233
+lon = 9.5027
+source = "nominatim: Olbia, Italy"
+checked = false
+
+[ports.1215]
+name = "Port Mahon, Menorca, Spain"
+country = "Spain"
+lat = 39.8895
+lon = 4.2662
+source = "nominatim: Port Mahon, Menorca, Spain"
+checked = false
+
+[ports.1221]
+name = "Santo Tomas de Castilla, Guatemala"
+country = "Guatemala"
+lat = 15.6866
+lon = -88.6118
+source = "nominatim: Santo Tomas de Castilla, Guatemala"
+checked = false
+
+[ports.1227]
+name = "Exmouth, Australia"
+country = "Australia"
+lat = -21.9324
+lon = 114.1258
+source = "nominatim: Exmouth, Australia"
+checked = false
+
+[ports.1232]
+name = "Rio Grande, Brazil"
+country = "Brazil"
+lat = -25.8598
+lon = -51.7005
+source = "nominatim: Rio Grande, Brazil"
+checked = false
+
+[ports.1235]
+name = "Fuerteventura, Canary Islands"
+country = "Spain"
+lat = 28.4004
+lon = -14.0049
+source = "nominatim: Fuerteventura, Canary Islands"
+checked = false
+
+[ports.1236]
+name = "Grand Turk, Turks and Caicos Islands"
+country = "Turks and Caicos Islands"
+lat = 21.4680
+lon = -71.1387
+source = "nominatim: Grand Turk, Turks and Caicos Islands"
+checked = false
+
+[ports.1240]
+name = "Fujairah, United Arab Emirates"
+country = "United Arab Emirates"
+lat = 25.4147
+lon = 56.2314
+source = "nominatim: Fujairah, United Arab Emirates"
+checked = false
+
+[ports.1244]
+name = "Ilulissat (Jakobshavn), Greenland"
+country = "Greenland"
+lat = 69.2197
+lon = -51.0986
+source = "nominatim: Jakobshavn, Greenland"
+checked = false
+
+[ports.1245]
+name = "Sisimiut (Holsteinborg), Greenland"
+country = "Greenland"
+lat = 66.9372
+lon = -53.6665
+source = "nominatim: Holsteinborg, Greenland"
+checked = false
+
+[ports.1250]
+name = "Antofagasta, Chile"
+country = "Chile"
+lat = -23.6464
+lon = -70.3980
+source = "nominatim: Antofagasta, Chile"
+checked = false
+
+[ports.1256]
+name = "Wrangell, AK"
+country = "United States"
+lat = 56.4706
+lon = -132.3829
+source = "nominatim: Wrangell, AK"
+checked = false
+
+[ports.1258]
+name = "Rangiroa, Society Islands"
+source = "none"
+checked = false
+
+[ports.1265]
+name = "Mangareva, Gambier Islands"
+country = "France"
+lat = -23.1045
+lon = -134.9696
+source = "nominatim: Mangareva, Gambier Islands"
+checked = false
+
+[ports.1267]
+name = "Ducie, Pitcairn Islands"
+country = "Pitcairn Islands"
+lat = -24.6824
+lon = -124.7855
+source = "nominatim: Ducie, Pitcairn Islands"
+checked = false
+
+[ports.1269]
+name = "Savusavu, Fiji"
+country = "Fiji"
+lat = -16.7802
+lon = 179.3329
+source = "nominatim: Savusavu, Fiji"
+checked = false
+
+[ports.1270]
+name = "Fulanga, Fiji"
+country = "Fiji"
+lat = -19.1364
+lon = -178.6058
+source = "nominatim: Fulanga, Fiji"
+checked = false
+
+[ports.1271]
+name = "Neiafu, Tonga"
+country = "Tonga"
+lat = -18.6516
+lon = -173.9833
+source = "nominatim: Neiafu, Tonga"
+checked = false
+
+[ports.1279]
+name = "Ha'apai Group, Tonga"
+source = "none"
+checked = false
+
+[ports.1281]
+name = "Kadavu Group, Fiji"
+source = "none"
+checked = false
+
+[ports.1282]
+name = "Pentecost Island, Vanuatu"
+country = "Vanuatu"
+lat = -15.7321
+lon = 168.1783
+source = "nominatim: Pentecost Island, Vanuatu"
+checked = false
+
+[ports.1286]
+name = "Madang, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -5.0000
+lon = 145.5000
+source = "nominatim: Madang, Papua New Guinea"
+checked = false
+
+[ports.1287]
+name = "Ali Island, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -3.1267
+lon = 142.4732
+source = "nominatim: Ali Island, Papua New Guinea"
+checked = false
+
+[ports.1295]
+name = "Pohnpei Island, Pohnpei"
+country = "Federated States of Micronesia"
+lat = 6.8870
+lon = 158.2406
+source = "nominatim: Pohnpei Island, Pohnpei"
+checked = false
+
+[ports.1296]
+name = "Nukuoro Atoll, Pohnpei"
+country = "Federated States of Micronesia"
+lat = 3.8423
+lon = 154.9146
+source = "nominatim: Nukuoro Atoll, Pohnpei"
+checked = false
+
+[ports.1297]
+name = "Kapingamarangi Atoll, Pohnpei"
+source = "none"
+checked = false
+
+[ports.1300]
+name = "Rabaul, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -4.1985
+lon = 152.1728
+source = "nominatim: Rabaul, Papua New Guinea"
+checked = false
+
+[ports.1312]
+name = "Kushiro, Japan"
+country = "Japan"
+lat = 42.9850
+lon = 144.3820
+source = "nominatim: Kushiro, Japan"
+checked = false
+
+[ports.1317]
+name = "Sorrento, Italy"
+country = "Italy"
+lat = 40.6249
+lon = 14.3748
+source = "nominatim: Sorrento, Italy"
+checked = false
+
+[ports.1318]
+name = "Aalborg, Denmark"
+country = "Denmark"
+lat = 57.0463
+lon = 9.9215
+source = "nominatim: Aalborg, Denmark"
+checked = false
+
+[ports.1319]
+name = "Skagen, Denmark"
+country = "Denmark"
+lat = 57.7260
+lon = 10.5845
+source = "nominatim: Skagen, Denmark"
+checked = false
+
+[ports.1320]
+name = "Ystad, Sweden"
+country = "Sweden"
+lat = 55.4295
+lon = 13.8201
+source = "nominatim: Ystad, Sweden"
+checked = false
+
+[ports.1321]
+name = "Imperia, Italy"
+country = "Italy"
+lat = 43.9584
+lon = 7.8667
+source = "nominatim: Imperia, Italy"
+checked = false
+
+[ports.1322]
+name = "Kotor, Montenegro"
+country = "Montenegro"
+lat = 42.4249
+lon = 18.7713
+source = "nominatim: Kotor, Montenegro"
+checked = false
+
+[ports.1343]
+name = "South Georgia Island (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.1346]
+name = "Antarctic Peninsula (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.1367]
+name = "Mackinac Island, MI"
+country = "United States"
+lat = 45.8658
+lon = -84.6305
+source = "nominatim: Mackinac Island, MI"
+checked = false
+
+[ports.1375]
+name = "Parati, Brazil"
+country = "Brazil"
+lat = -23.2196
+lon = -44.7154
+source = "nominatim: Parati, Brazil"
+checked = false
+
+[ports.1377]
+name = "Roses, Spain"
+country = "Spain"
+lat = 42.2632
+lon = 3.1755
+source = "nominatim: Roses, Spain"
+checked = false
+
+[ports.1383]
+name = "Flatey Island, Iceland"
+country = "Iceland"
+lat = 66.1647
+lon = -17.8617
+source = "nominatim: Flatey Island, Iceland"
+checked = false
+
+[ports.1384]
+name = "Isafjordur, Iceland"
+country = "Iceland"
+lat = 66.0727
+lon = -23.1194
+source = "nominatim: Isafjordur, Iceland"
+checked = false
+
+[ports.1385]
+name = "Seydisfjordur, Iceland"
+country = "Iceland"
+lat = 65.2598
+lon = -14.0049
+source = "nominatim: Seydisfjordur, Iceland"
+checked = false
+
+[ports.1387]
+name = "Hammerfest, Norway"
+country = "Norway"
+lat = 70.6413
+lon = 23.8361
+source = "nominatim: Hammerfest, Norway"
+checked = false
+
+[ports.1389]
+name = "Paamiut, Greenland"
+country = "Greenland"
+lat = 61.9946
+lon = -49.6659
+source = "nominatim: Paamiut, Greenland"
+checked = false
+
+[ports.1390]
+name = "Battle Harbour, NL, Canada"
+country = "Canada"
+lat = 52.2725
+lon = -55.5837
+source = "nominatim: Battle Harbour, NL, Canada"
+checked = false
+
+[ports.1419]
+name = "Stewart Island, New Zealand"
+country = "New Zealand"
+lat = -46.9867
+lon = 167.8821
+source = "nominatim: Stewart Island, New Zealand"
+checked = false
+
+[ports.1446]
+name = "Szcsecin, Poland"
+source = "none"
+checked = false
+
+[ports.1460]
+name = "Pula, Croatia"
+country = "Croatia"
+lat = 44.8702
+lon = 13.8455
+source = "nominatim: Pula, Croatia"
+checked = false
+
+[ports.1465]
+name = "Harstad, Norway"
+country = "Norway"
+lat = 68.7999
+lon = 16.5440
+source = "nominatim: Harstad, Norway"
+checked = false
+
+[ports.1466]
+name = "Alta, Norway"
+country = "Norway"
+lat = 69.9666
+lon = 23.2733
+source = "nominatim: Alta, Norway"
+checked = false
+
+[ports.1486]
+name = "Icy Strait Point, AK"
+country = "United States"
+lat = 58.1298
+lon = -135.4616
+source = "nominatim: Icy Strait Point, AK"
+checked = false
+
+[ports.1542]
+name = "Phillip Island, Australia"
+country = "Australia"
+lat = -38.5072
+lon = 145.1888
+source = "nominatim: Phillip Island, Australia"
+checked = false
+
+[ports.1565]
+name = "Naxos, Greece"
+country = "Greece"
+lat = 37.0600
+lon = 25.4708
+source = "nominatim: Naxos, Greece"
+checked = false
+
+[ports.1567]
+name = "Puerto Chiapas, Mexico"
+country = "Mexico"
+lat = 14.7105
+lon = -92.4002
+source = "nominatim: Puerto Chiapas, Mexico"
+checked = false
+
+[ports.1600]
+name = "Saguenay, QC, Canada"
+country = "Canada"
+lat = 48.4060
+lon = -71.0692
+source = "nominatim: Saguenay, QC, Canada"
+checked = false
+
+[ports.1602]
+name = "Algiers, Algeria"
+country = "Algeria"
+lat = 36.7729
+lon = 3.0588
+source = "nominatim: Algiers, Algeria"
+checked = false
+
+[ports.1609]
+name = "Cai Lan, Vietnam"
+country = "Vietnam"
+lat = 20.9784
+lon = 107.0483
+source = "nominatim: Cai Lan, Vietnam"
+checked = false
+
+[ports.1610]
+name = "Gijon, Spain"
+country = "Spain"
+lat = 43.5449
+lon = -5.6627
+source = "nominatim: Gijon, Spain"
+checked = false
+
+[ports.1613]
+name = "Arendal, Norway"
+country = "Norway"
+lat = 58.4267
+lon = 8.9469
+source = "nominatim: Arendal, Norway"
+checked = false
+
+[ports.1620]
+name = "Fiordland National Park, New Zealand"
+country = "New Zealand"
+lat = -45.2916
+lon = 167.4880
+source = "nominatim: Fiordland National Park, New Zealand"
+checked = false
+
+[ports.1621]
+name = "Chan May, Vietnam"
+country = "Vietnam"
+lat = 16.2872
+lon = 108.0479
+source = "nominatim: Chan May, Vietnam"
+checked = false
+
+[ports.1623]
+name = "Chuuk, Micronesia"
+country = "Federated States of Micronesia"
+lat = 8.6062
+lon = 151.8327
+source = "nominatim: Chuuk, Micronesia"
+checked = false
+
+[ports.1629]
+name = "Rovinj, Croatia"
+country = "Croatia"
+lat = 45.0826
+lon = 13.6343
+source = "nominatim: Rovinj, Croatia"
+checked = false
+
+[ports.1634]
+name = "Yorkeys Knob, Australia"
+country = "Australia"
+lat = -16.8102
+lon = 145.7211
+source = "nominatim: Yorkeys Knob, Australia"
+checked = false
+
+[ports.1637]
+name = "Cooktown, Australia"
+country = "Australia"
+lat = -15.3718
+lon = 144.9029
+source = "nominatim: Cooktown, Australia"
+checked = false
+
+[ports.1662]
+name = "Hue, Vietnam"
+country = "Vietnam"
+lat = 16.5530
+lon = 107.6900
+source = "nominatim: Hue, Vietnam"
+checked = false
+
+[ports.1664]
+name = "Pylos, Greece"
+country = "Greece"
+lat = 36.9138
+lon = 21.6964
+source = "nominatim: Pylos, Greece"
+checked = false
+
+[ports.1667]
+name = "Newcastle, Australia"
+country = "Australia"
+lat = -32.9193
+lon = 151.7795
+source = "nominatim: Newcastle, Australia"
+checked = false
+
+[ports.1668]
+name = "Miyako, Japan"
+country = "Japan"
+lat = 39.6396
+lon = 141.9461
+source = "nominatim: Miyako, Japan"
+checked = false
+
+[ports.1672]
+name = "Lysekil, Sweden"
+country = "Sweden"
+lat = 58.2772
+lon = 11.4431
+source = "nominatim: Lysekil, Sweden"
+checked = false
+
+[ports.1674]
+name = "Ronne, Bornholm Island, Denmark"
+source = "none"
+checked = false
+
+[ports.1679]
+name = "Topolobampo, Mexico"
+country = "Mexico"
+lat = 25.6014
+lon = -109.0543
+source = "nominatim: Topolobampo, Mexico"
+checked = false
+
+[ports.1682]
+name = "Koper, Slovenia"
+country = "Slovenia"
+lat = 45.5480
+lon = 13.7305
+source = "nominatim: Koper, Slovenia"
+checked = false
+
+[ports.1684]
+name = "La Palma, Canary Islands"
+country = "Spain"
+lat = 28.6551
+lon = -17.8573
+source = "nominatim: La Palma, Canary Islands"
+checked = false
+
+[ports.1689]
+name = "Kristiansund, Norway"
+country = "Norway"
+lat = 63.2168
+lon = 7.5453
+source = "nominatim: Kristiansund, Norway"
+checked = false
+
+[ports.1705]
+name = "Rotorua, New Zealand"
+country = "New Zealand"
+lat = -38.1361
+lon = 176.2525
+source = "nominatim: Rotorua, New Zealand"
+checked = false
+
+[ports.1727]
+name = "Sibenik, Croatia"
+country = "Croatia"
+lat = 43.7341
+lon = 15.8945
+source = "nominatim: Sibenik, Croatia"
+checked = false
+
+[ports.1728]
+name = "Kangerlussuaq, Greenland"
+country = "Greenland"
+lat = 67.0087
+lon = -50.6913
+source = "nominatim: Kangerlussuaq, Greenland"
+checked = false
+
+[ports.1731]
+name = "Svalbard Archipelago, Norway (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.1740]
+name = "Lundy, England (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.1742]
+name = "Maloy, Norway"
+country = "Norway"
+lat = 61.9182
+lon = 5.1707
+source = "nominatim: Maloy, Norway"
+checked = false
+
+[ports.1744]
+name = "Floro, Norway"
+country = "Norway"
+lat = 61.6003
+lon = 5.0350
+source = "nominatim: Floro, Norway"
+checked = false
+
+[ports.1747]
+name = "Bodo, Norway"
+country = "Norway"
+lat = 67.2844
+lon = 14.3818
+source = "nominatim: Bodo, Norway"
+checked = false
+
+[ports.1749]
+name = "Svolvaer, Norway"
+country = "Norway"
+lat = 68.2417
+lon = 14.6671
+source = "nominatim: Svolvaer, Norway"
+checked = false
+
+[ports.1757]
+name = "Skjolden, Norway"
+country = "Norway"
+lat = 68.2754
+lon = 14.1919
+source = "nominatim: Skjolden, Norway"
+checked = false
+
+[ports.1760]
+name = "Bronnoysund, Norway"
+country = "Norway"
+lat = 65.4749
+lon = 12.2116
+source = "nominatim: Bronnoysund, Norway"
+checked = false
+
+[ports.1788]
+name = "Falmouth, Jamaica"
+country = "Jamaica"
+lat = 18.4929
+lon = -77.6574
+source = "nominatim: Falmouth, Jamaica"
+checked = false
+
+[ports.1795]
+name = "Airlie Beach, Australia"
+country = "Australia"
+lat = -20.2725
+lon = 148.7181
+source = "nominatim: Airlie Beach, Australia"
+checked = false
+
+[ports.1802]
+name = "Bandol, France"
+country = "France"
+lat = 43.1358
+lon = 5.7524
+source = "nominatim: Bandol, France"
+checked = false
+
+[ports.1803]
+name = "Karimunjawa, Indonesia"
+country = "Indonesia"
+lat = -5.8796
+lon = 110.4329
+source = "nominatim: Karimunjawa, Indonesia"
+checked = false
+
+[ports.1809]
+name = "Corinto, Nicaragua"
+country = "Nicaragua"
+lat = 12.4600
+lon = -87.1600
+source = "nominatim: Corinto, Nicaragua"
+checked = false
+
+[ports.1810]
+name = "Crete (Chania), Greece"
+country = "Greece"
+lat = 35.5121
+lon = 24.0192
+source = "nominatim: Chania, Greece"
+checked = false
+
+[ports.1817]
+name = "Kupang, Indonesia"
+country = "Indonesia"
+lat = -10.1632
+lon = 123.6018
+source = "nominatim: Kupang, Indonesia"
+checked = false
+
+[ports.1820]
+name = "Macapa, Brazil"
+country = "Brazil"
+lat = 0.0402
+lon = -51.0570
+source = "nominatim: Macapa, Brazil"
+checked = false
+
+[ports.1821]
+name = "Fukuoka, Japan"
+country = "Japan"
+lat = 33.6251
+lon = 130.6180
+source = "nominatim: Fukuoka, Japan"
+checked = false
+
+[ports.1823]
+name = "Golfo Dulce, Costa Rica"
+country = "Costa Rica"
+lat = 8.5561
+lon = -83.2304
+source = "nominatim: Golfo Dulce, Costa Rica"
+checked = false
+
+[ports.1827]
+name = "Maputo, Mozambique"
+country = "Mozambique"
+lat = -25.9662
+lon = 32.5675
+source = "nominatim: Maputo, Mozambique"
+checked = false
+
+[ports.1829]
+name = "Heimaey, Iceland"
+country = "Iceland"
+lat = 63.4267
+lon = -20.2699
+source = "nominatim: Heimaey, Iceland"
+checked = false
+
+[ports.1835]
+name = "Mariehamn, Finland"
+country = "Finland"
+lat = 60.1024
+lon = 19.9413
+source = "nominatim: Mariehamn, Finland"
+checked = false
+
+[ports.1836]
+name = "Luganville, Vanuatu"
+country = "Vanuatu"
+lat = -15.5121
+lon = 167.1784
+source = "nominatim: Luganville, Vanuatu"
+checked = false
+
+[ports.1844]
+name = "Opatija, Croatia"
+country = "Croatia"
+lat = 45.3385
+lon = 14.3090
+source = "nominatim: Opatija, Croatia"
+checked = false
+
+[ports.1852]
+name = "Chios, Greece"
+country = "Greece"
+lat = 38.3758
+lon = 26.0647
+source = "nominatim: Chios, Greece"
+checked = false
+
+[ports.1854]
+name = "Dravuni Island, Fiji"
+country = "Fiji"
+lat = -18.7622
+lon = 178.5222
+source = "nominatim: Dravuni Island, Fiji"
+checked = false
+
+[ports.1865]
+name = "Jakarta, Indonesia"
+country = "Indonesia"
+lat = -6.1754
+lon = 106.8272
+source = "nominatim: Jakarta, Indonesia"
+checked = false
+
+[ports.1868]
+name = "Eden, Australia"
+country = "Australia"
+lat = -37.0640
+lon = 149.9035
+source = "nominatim: Eden, Australia"
+checked = false
+
+[ports.1883]
+name = "Baie-Comeau, QC, Canada"
+country = "Canada"
+lat = 49.2118
+lon = -68.1801
+source = "nominatim: Baie-Comeau, QC, Canada"
+checked = false
+
+[ports.1888]
+name = "Bluff, New Zealand"
+country = "New Zealand"
+lat = -46.5988
+lon = 168.3434
+source = "nominatim: Bluff, New Zealand"
+checked = false
+
+[ports.1889]
+name = "Aomori, Japan"
+country = "Japan"
+lat = 40.8869
+lon = 140.5901
+source = "nominatim: Aomori, Japan"
+checked = false
+
+[ports.1893]
+name = "Hunter River, Australia"
+country = "Australia"
+lat = -32.5471
+lon = 151.1806
+source = "nominatim: Hunter River, Australia"
+checked = false
+
+[ports.1895]
+name = "King George Falls, Australia"
+country = "Australia"
+lat = -14.0431
+lon = 127.3210
+source = "nominatim: King George Falls, Australia"
+checked = false
+
+[ports.1898]
+name = "Montgomery Reef, Australia"
+country = "Australia"
+lat = -15.9333
+lon = 124.2681
+source = "nominatim: Montgomery Reef, Australia"
+checked = false
+
+[ports.1899]
+name = "Raft Point, Australia"
+country = "Australia"
+lat = -17.0941
+lon = 139.5782
+source = "nominatim: Raft Point, Australia"
+checked = false
+
+[ports.1900]
+name = "Commonwealth Bay, Antarctica (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.1903]
+name = "Alotau (Milne Bay), Papua New Guinea"
+country = "Papua New Guinea"
+lat = -10.0226
+lon = 151.5800
+source = "nominatim: Milne Bay, Papua New Guinea"
+checked = false
+
+[ports.1914]
+name = "Vansittart Bay, Australia"
+country = "Australia"
+lat = -13.9806
+lon = 126.3029
+source = "nominatim: Vansittart Bay, Australia"
+checked = false
+
+[ports.1915]
+name = "Talbot Bay, Australia"
+country = "Australia"
+lat = -16.2946
+lon = 123.8623
+source = "nominatim: Talbot Bay, Australia"
+checked = false
+
+[ports.1921]
+name = "Ghizo Island, Solomons"
+source = "none"
+checked = false
+
+[ports.1923]
+name = "Jayapura, Papua Province, Indonesia"
+source = "none"
+checked = false
+
+[ports.1927]
+name = "Uwajima, Japan"
+country = "Japan"
+lat = 33.2232
+lon = 132.5607
+source = "nominatim: Uwajima, Japan"
+checked = false
+
+[ports.1928]
+name = "Kennedy Island, Solomons"
+source = "none"
+checked = false
+
+[ports.1942]
+name = "Miyajima, Japan"
+country = "Japan"
+lat = 34.2714
+lon = 132.3089
+source = "nominatim: Miyajima, Japan"
+checked = false
+
+[ports.1949]
+name = "Phu Quoc, Vietnam"
+country = "Vietnam"
+lat = 10.2288
+lon = 104.0144
+source = "nominatim: Phu Quoc, Vietnam"
+checked = false
+
+[ports.1951]
+name = "Raja Ampat, Papua Province, Indonesia (Misool)"
+country = "Indonesia"
+lat = -1.8671
+lon = 130.0705
+source = "nominatim: Misool"
+checked = false
+
+[ports.1970]
+name = "Kuala Terengganu, Malaysia"
+country = "Malaysia"
+lat = 5.3296
+lon = 103.1383
+source = "nominatim: Kuala Terengganu, Malaysia"
+checked = false
+
+[ports.1971]
+name = "Indonesia (Sabalana Island)"
+country = "Indonesia"
+lat = -6.8479
+lon = 119.1047
+source = "nominatim: Sabalana Island"
+checked = false
+
+[ports.1979]
+name = "Puerto Princesa, Palawan, Philippines"
+country = "Philippines"
+lat = 9.7805
+lon = 118.7301
+source = "nominatim: Puerto Princesa, Palawan, Philippines"
+checked = false
+
+[ports.1980]
+name = "Praslin, Seychelles"
+country = "Seychelles"
+lat = -4.3251
+lon = 55.7356
+source = "nominatim: Praslin, Seychelles"
+checked = false
+
+[ports.1982]
+name = "Santa Ana Island, Solomons"
+source = "none"
+checked = false
+
+[ports.1984]
+name = "Waingapu, East Sumba"
+country = "Indonesia"
+lat = -9.6497
+lon = 120.2637
+source = "nominatim: Waingapu, East Sumba"
+checked = false
+
+[ports.1991]
+name = "Pare Pare, Indonesia"
+country = "Indonesia"
+lat = -4.0057
+lon = 119.6236
+source = "nominatim: Pare Pare, Indonesia"
+checked = false
+
+[ports.1992]
+name = "Makassar, Indonesia"
+country = "Indonesia"
+lat = -5.1343
+lon = 119.4124
+source = "nominatim: Makassar, Indonesia"
+checked = false
+
+[ports.1997]
+name = "Ishigaki Island, Japan"
+country = "Japan"
+lat = 24.4710
+lon = 124.2385
+source = "nominatim: Ishigaki Island, Japan"
+checked = false
+
+[ports.2008]
+name = "South Shetland Islands (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2014]
+name = "Grundarfjordur, Iceland"
+country = "Iceland"
+lat = 64.9250
+lon = -23.2593
+source = "nominatim: Grundarfjordur, Iceland"
+checked = false
+
+[ports.2017]
+name = "Lofoten Islands, Norway"
+source = "none"
+checked = false
+
+[ports.2018]
+name = "PIO X Glacier, Chile (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2022]
+name = "Niigata, Japan"
+country = "Japan"
+lat = 37.6452
+lon = 138.7669
+source = "nominatim: Niigata, Japan"
+checked = false
+
+[ports.2024]
+name = "Paris (Calais), France"
+country = "France"
+lat = 50.9525
+lon = 1.8538
+source = "nominatim: Calais, France"
+checked = false
+
+[ports.2027]
+name = "Churchill, MB, Canada"
+country = "Canada"
+lat = 58.7693
+lon = -94.1730
+source = "nominatim: Churchill, MB, Canada"
+checked = false
+
+[ports.2045]
+name = "Iqaluit, Canada"
+country = "Canada"
+lat = 63.7493
+lon = -68.5214
+source = "nominatim: Iqaluit, Canada"
+checked = false
+
+[ports.2052]
+name = "Bangor, Northern Ireland"
+country = "United Kingdom"
+lat = 54.6626
+lon = -5.6679
+source = "nominatim: Bangor, Northern Ireland"
+checked = false
+
+[ports.2053]
+name = "Bantry, Ireland"
+country = "Ireland"
+lat = 51.6798
+lon = -9.4524
+source = "nominatim: Bantry, Ireland"
+checked = false
+
+[ports.2055]
+name = "Brodick, Scotland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2067]
+name = "Fair Isle, Scotland"
+country = "United Kingdom"
+lat = 59.5326
+lon = -1.6310
+source = "nominatim: Fair Isle, Scotland"
+checked = false
+
+[ports.2088]
+name = "Isle of Bute, Scotland"
+country = "United Kingdom"
+lat = 55.8242
+lon = -5.0815
+source = "nominatim: Isle of Bute, Scotland"
+checked = false
+
+[ports.2094]
+name = "Kinsale, Ireland"
+country = "Ireland"
+lat = 51.7057
+lon = -8.5230
+source = "nominatim: Kinsale, Ireland"
+checked = false
+
+[ports.2116]
+name = "Tasiilaq, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2119]
+name = "Galway, Ireland"
+country = "Ireland"
+lat = 53.2744
+lon = -9.0491
+source = "nominatim: Galway, Ireland"
+checked = false
+
+[ports.2120]
+name = "Havre Saint-Pierre, QC, Canada"
+country = "Canada"
+lat = 50.2464
+lon = -63.6004
+source = "nominatim: Havre Saint-Pierre, QC, Canada"
+checked = false
+
+[ports.2122]
+name = "Killybegs, Ireland"
+country = "Ireland"
+lat = 54.6362
+lon = -8.4443
+source = "nominatim: Killybegs, Ireland"
+checked = false
+
+[ports.2127]
+name = "Qikiqtarjuaq, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2131]
+name = "Milos, Greece"
+country = "Greece"
+lat = 36.7093
+lon = 24.5068
+source = "nominatim: Milos, Greece"
+checked = false
+
+[ports.2160]
+name = "Detroit, MI"
+country = "United States"
+lat = 42.3316
+lon = -83.0466
+source = "nominatim: Detroit, MI"
+checked = false
+
+[ports.2200]
+name = "Praia, Cape Verde"
+country = "Cape Verde"
+lat = 14.9163
+lon = -23.5095
+source = "nominatim: Praia, Cape Verde"
+checked = false
+
+[ports.2205]
+name = "Hualien, Taiwan"
+country = "Taiwan"
+lat = 23.9913
+lon = 121.6197
+source = "nominatim: Hualien, Taiwan"
+checked = false
+
+[ports.2208]
+name = "Beppu, Japan"
+country = "Japan"
+lat = 33.2846
+lon = 131.4913
+source = "nominatim: Beppu, Japan"
+checked = false
+
+[ports.2211]
+name = "Cesme, Turkey"
+country = "Turkey"
+lat = 38.3244
+lon = 26.3030
+source = "nominatim: Cesme, Turkey"
+checked = false
+
+[ports.2212]
+name = "Esperance, Australia"
+country = "Australia"
+lat = -33.8582
+lon = 121.8932
+source = "nominatim: Esperance, Australia"
+checked = false
+
+[ports.2214]
+name = "Kochi, Japan"
+country = "Japan"
+lat = 33.5588
+lon = 133.5311
+source = "nominatim: Kochi, Japan"
+checked = false
+
+[ports.2216]
+name = "Oban (Halfmoon Bay), New Zealand"
+country = "New Zealand"
+lat = -46.8980
+lon = 168.1284
+source = "nominatim: Halfmoon Bay, New Zealand"
+checked = false
+
+[ports.2217]
+name = "Otranto (Lecce), Italy"
+country = "Italy"
+lat = 40.1522
+lon = 18.2261
+source = "nominatim: Lecce, Italy"
+checked = false
+
+[ports.2218]
+name = "Rosendal, Norway"
+country = "Norway"
+lat = 59.9870
+lon = 6.0068
+source = "nominatim: Rosendal, Norway"
+checked = false
+
+[ports.2222]
+name = "Kangaroo Island, Australia"
+country = "Australia"
+lat = -35.8183
+lon = 137.1566
+source = "nominatim: Kangaroo Island, Australia"
+checked = false
+
+[ports.2223]
+name = "Ambon, Indonesia"
+country = "Indonesia"
+lat = -3.6959
+lon = 128.1788
+source = "nominatim: Ambon, Indonesia"
+checked = false
+
+[ports.2226]
+name = "São Tomé, Sao Tomé and Principe"
+country = "São Tomé and Príncipe"
+lat = 0.3389
+lon = 6.7313
+source = "nominatim: São Tomé, Sao Tomé and Principe"
+checked = false
+
+[ports.2228]
+name = "Maizuru, Japan"
+country = "Japan"
+lat = 35.4747
+lon = 135.3860
+source = "nominatim: Maizuru, Japan"
+checked = false
+
+[ports.2239]
+name = "Mystery Island, Vanuatu"
+country = "Vanuatu"
+lat = -20.2495
+lon = 169.7702
+source = "nominatim: Mystery Island, Vanuatu"
+checked = false
+
+[ports.2243]
+name = "Nydri (Lefkada), Greece"
+country = "Greece"
+lat = 38.7066
+lon = 20.6417
+source = "nominatim: Lefkada, Greece"
+checked = false
+
+[ports.2245]
+name = "Igoumenitsa, Greece"
+country = "Greece"
+lat = 39.5045
+lon = 20.2639
+source = "nominatim: Igoumenitsa, Greece"
+checked = false
+
+[ports.2246]
+name = "Boracay, Philippines"
+country = "Philippines"
+lat = 11.9694
+lon = 121.9227
+source = "nominatim: Boracay, Philippines"
+checked = false
+
+[ports.2247]
+name = "Luanda, Angola"
+country = "Angola"
+lat = -8.8273
+lon = 13.2440
+source = "nominatim: Luanda, Angola"
+checked = false
+
+[ports.2248]
+name = "Haugesund, Norway"
+country = "Norway"
+lat = 59.4682
+lon = 5.0828
+source = "nominatim: Haugesund, Norway"
+checked = false
+
+[ports.2250]
+name = "Santa Margherita, Italy"
+country = "Italy"
+lat = 45.4918
+lon = 11.3113
+source = "nominatim: Santa Margherita, Italy"
+checked = false
+
+[ports.2251]
+name = "Sept-Iles, QC, Canada"
+country = "Canada"
+lat = 50.2110
+lon = -66.3791
+source = "nominatim: Sept-Iles, QC, Canada"
+checked = false
+
+[ports.2252]
+name = "St. Helier, United Kingdom"
+country = "United Kingdom"
+lat = 51.3867
+lon = -0.1801
+source = "nominatim: St. Helier, United Kingdom"
+checked = false
+
+[ports.2256]
+name = "Wismar, Germany"
+country = "Germany"
+lat = 53.8910
+lon = 11.4648
+source = "nominatim: Wismar, Germany"
+checked = false
+
+[ports.2257]
+name = "Symi, Greece"
+country = "Greece"
+lat = 36.5904
+lon = 27.8412
+source = "nominatim: Symi, Greece"
+checked = false
+
+[ports.2259]
+name = "Mgarr (Victoria), Malta"
+country = "Malta"
+lat = 36.0429
+lon = 14.2398
+source = "nominatim: Victoria, Malta"
+checked = false
+
+[ports.2260]
+name = "Mossel Bay, South Africa"
+country = "South Africa"
+lat = -34.1832
+lon = 22.1536
+source = "nominatim: Mossel Bay, South Africa"
+checked = false
+
+[ports.2261]
+name = "Le Verdon, France"
+country = "France"
+lat = 43.8004
+lon = 6.2544
+source = "nominatim: Le Verdon, France"
+checked = false
+
+[ports.2262]
+name = "Ferrol, Spain"
+country = "Spain"
+lat = 43.5113
+lon = -8.2625
+source = "nominatim: Ferrol, Spain"
+checked = false
+
+[ports.2264]
+name = "Margaret River, Australia"
+country = "Australia"
+lat = -33.9532
+lon = 115.0769
+source = "nominatim: Margaret River, Australia"
+checked = false
+
+[ports.2265]
+name = "Narvik, Norway"
+country = "Norway"
+lat = 68.4384
+lon = 17.4272
+source = "nominatim: Narvik, Norway"
+checked = false
+
+[ports.2266]
+name = "Gisborne, New Zealand"
+country = "New Zealand"
+lat = -38.6613
+lon = 178.0206
+source = "nominatim: Gisborne, New Zealand"
+checked = false
+
+[ports.2271]
+name = "Amber Cove, Dominican Republic"
+country = "Dominican Republic"
+lat = 19.8345
+lon = -70.7755
+source = "nominatim: Amber Cove, Dominican Republic"
+checked = false
+
+[ports.2273]
+name = "Champagne Bay, Vanuatu"
+source = "none"
+checked = false
+
+[ports.2275]
+name = "Crotone, Italy"
+country = "Italy"
+lat = 39.1874
+lon = 16.8783
+source = "nominatim: Crotone, Italy"
+checked = false
+
+[ports.2276]
+name = "Port Lincoln, Australia"
+country = "Australia"
+lat = -34.7212
+lon = 135.8592
+source = "nominatim: Port Lincoln, Australia"
+checked = false
+
+[ports.2278]
+name = "Klaksvik, Faroe Islands, Denmark"
+source = "none"
+checked = false
+
+[ports.2280]
+name = "Eskifjordur, Iceland"
+country = "Iceland"
+lat = 65.0713
+lon = -14.0124
+source = "nominatim: Eskifjordur, Iceland"
+checked = false
+
+[ports.2282]
+name = "Magdalen Islands, QC, Canada"
+country = "Canada"
+lat = 47.7897
+lon = -61.4836
+source = "nominatim: Magdalen Islands, QC, Canada"
+checked = false
+
+[ports.2286]
+name = "Hambantota, Sri Lanka"
+country = "Sri Lanka"
+lat = 6.1249
+lon = 81.1243
+source = "nominatim: Hambantota, Sri Lanka"
+checked = false
+
+[ports.2287]
+name = "Trois-Rivieres, QC, Canada"
+country = "Canada"
+lat = 46.3432
+lon = -72.5428
+source = "nominatim: Trois-Rivieres, QC, Canada"
+checked = false
+
+[ports.2291]
+name = "Souda Bay, Greece"
+country = "Greece"
+lat = 35.4892
+lon = 24.1137
+source = "nominatim: Souda Bay, Greece"
+checked = false
+
+[ports.2298]
+name = "Praia da Vitoria, Azores, Portugal"
+country = "Portugal"
+lat = 38.7392
+lon = -27.1563
+source = "nominatim: Praia da Vitoria, Azores, Portugal"
+checked = false
+
+[ports.2301]
+name = "Robinson Crusoe Island, Chile"
+country = "Chile"
+lat = -33.6445
+lon = -78.8262
+source = "nominatim: Robinson Crusoe Island, Chile"
+checked = false
+
+[ports.2305]
+name = "Rijeka, Croatia"
+country = "Croatia"
+lat = 45.3268
+lon = 14.4422
+source = "nominatim: Rijeka, Croatia"
+checked = false
+
+[ports.2306]
+name = "Coron, Philippines"
+country = "Philippines"
+lat = 11.9986
+lon = 120.2052
+source = "nominatim: Coron, Philippines"
+checked = false
+
+[ports.2309]
+name = "Norfolk Island, Australia"
+country = "Australia"
+lat = -29.0328
+lon = 167.9483
+source = "nominatim: Norfolk Island, Australia"
+checked = false
+
+[ports.2311]
+name = "Tolanaro (Fort Dauphin), Madagascar"
+country = "Madagascar"
+lat = -25.0290
+lon = 46.9967
+source = "nominatim: Fort Dauphin, Madagascar"
+checked = false
+
+[ports.2316]
+name = "Foynes, Ireland"
+country = "Ireland"
+lat = 52.6111
+lon = -9.1110
+source = "nominatim: Foynes, Ireland"
+checked = false
+
+[ports.2318]
+name = "St. Vincent, Cape Verde Islands"
+source = "none"
+checked = false
+
+[ports.2321]
+name = "Marovo Lagoon, Vangunu Islands, Solomon Islands"
+source = "none"
+checked = false
+
+[ports.2323]
+name = "Piran, Slovenia"
+country = "Slovenia"
+lat = 45.5285
+lon = 13.5684
+source = "nominatim: Piran, Slovenia"
+checked = false
+
+[ports.2327]
+name = "Chilean Fjords At Sea"
+source = "none"
+checked = false
+
+[ports.2336]
+name = "Kiriwina, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -9.3589
+lon = 150.2356
+source = "nominatim: Kiriwina, Papua New Guinea"
+checked = false
+
+[ports.2337]
+name = "Syros, Greece"
+country = "Greece"
+lat = 37.4385
+lon = 24.9124
+source = "nominatim: Syros, Greece"
+checked = false
+
+[ports.2339]
+name = "Kiel Canal"
+country = "Germany"
+lat = 54.2081
+lon = 9.5722
+source = "nominatim: Kiel Canal"
+checked = false
+
+[ports.2340]
+name = "Kimberley Coast, Australia (Whirlpool Passage)"
+source = "none"
+checked = false
+
+[ports.2348]
+name = "Willis Island, Australia"
+country = "Australia"
+lat = -16.2872
+lon = 149.9644
+source = "nominatim: Willis Island, Australia"
+checked = false
+
+[ports.2356]
+name = "Hakata, Japan"
+country = "Japan"
+lat = 33.5897
+lon = 130.4185
+source = "nominatim: Hakata, Japan"
+checked = false
+
+[ports.2363]
+name = "Pond Inlet, Nunavut, Canada"
+country = "Canada"
+lat = 72.6977
+lon = -77.9574
+source = "nominatim: Pond Inlet, Nunavut, Canada"
+checked = false
+
+[ports.2375]
+name = "Lamalera Village, Lomblen Island, Indonesia"
+source = "none"
+checked = false
+
+[ports.2381]
+name = "Yakushima, Japan"
+country = "Japan"
+lat = 30.3479
+lon = 130.5245
+source = "nominatim: Yakushima, Japan"
+checked = false
+
+[ports.2383]
+name = "Grimsey Island, Iceland"
+country = "Iceland"
+lat = 65.6881
+lon = -21.4433
+source = "nominatim: Grimsey Island, Iceland"
+checked = false
+
+[ports.2386]
+name = "Kinabatangan River, Malaysia"
+country = "Malaysia"
+lat = 5.6652
+lon = 118.5324
+source = "nominatim: Kinabatangan River, Malaysia"
+checked = false
+
+[ports.2399]
+name = "Inian Islands, AK"
+country = "United States"
+lat = 58.2516
+lon = -136.3240
+source = "nominatim: Inian Islands, AK"
+checked = false
+
+[ports.2402]
+name = "Alert Bay, BC, Canada"
+country = "Canada"
+lat = 50.5839
+lon = -126.9278
+source = "nominatim: Alert Bay, BC, Canada"
+checked = false
+
+[ports.2407]
+name = "Harvest Caye, Belize"
+country = "Belize"
+lat = 16.4824
+lon = -88.3984
+source = "nominatim: Harvest Caye, Belize"
+checked = false
+
+[ports.2414]
+name = "Ullapool, Scotland"
+country = "United Kingdom"
+lat = 57.8958
+lon = -5.1602
+source = "nominatim: Ullapool, Scotland"
+checked = false
+
+[ports.2429]
+name = "Takamatsu, Japan"
+country = "Japan"
+lat = 34.3426
+lon = 134.0465
+source = "nominatim: Takamatsu, Japan"
+checked = false
+
+[ports.2438]
+name = "Isabella Bay, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2445]
+name = "Levuka, Ovalau, Fiji"
+source = "none"
+checked = false
+
+[ports.2446]
+name = "Leleuvia, Fiji"
+country = "Fiji"
+lat = -17.8082
+lon = 178.7217
+source = "nominatim: Leleuvia, Fiji"
+checked = false
+
+[ports.2457]
+name = "Acajutla, El Salvador"
+country = "El Salvador"
+lat = 13.6166
+lon = -89.8289
+source = "nominatim: Acajutla, El Salvador"
+checked = false
+
+[ports.2464]
+name = "Vis, Croatia"
+country = "Croatia"
+lat = 43.0434
+lon = 16.1655
+source = "nominatim: Vis, Croatia"
+checked = false
+
+[ports.2478]
+name = "Mbili Island, Solomon Islands"
+country = "Solomon Islands"
+lat = -8.2809
+lon = 157.4637
+source = "nominatim: Mbili Island, Solomon Islands"
+checked = false
+
+[ports.2481]
+name = "New Plymouth, New Zealand"
+country = "New Zealand"
+lat = -39.0580
+lon = 174.0806
+source = "nominatim: New Plymouth, New Zealand"
+checked = false
+
+[ports.2491]
+name = "Pagan, N. Marianas Islands"
+country = "United States"
+lat = 15.2117
+lon = 145.7540
+source = "nominatim: Pagan, N. Marianas Islands"
+checked = false
+
+[ports.2508]
+name = "Mooloolaba, Queensland, Australia"
+country = "Australia"
+lat = -26.6853
+lon = 153.1132
+source = "nominatim: Mooloolaba, Queensland, Australia"
+checked = false
+
+[ports.2535]
+name = "Vanimo, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -2.6848
+lon = 141.3009
+source = "nominatim: Vanimo, Papua New Guinea"
+checked = false
+
+[ports.2538]
+name = "Celukan Bawang, Indonesia"
+country = "Indonesia"
+lat = -8.1909
+lon = 114.8362
+source = "nominatim: Celukan Bawang, Indonesia"
+checked = false
+
+[ports.2539]
+name = "Probolinggo, Indonesia"
+country = "Indonesia"
+lat = -7.7441
+lon = 113.2158
+source = "nominatim: Probolinggo, Indonesia"
+checked = false
+
+[ports.2544]
+name = "Sabang, Indonesia"
+country = "Indonesia"
+lat = 5.8927
+lon = 95.3226
+source = "nominatim: Sabang, Indonesia"
+checked = false
+
+[ports.2548]
+name = "Kalabahi (Takpala), Indonesia"
+source = "none"
+checked = false
+
+[ports.2557]
+name = "Tulear, Madagascar"
+country = "Madagascar"
+lat = -23.3542
+lon = 43.6697
+source = "nominatim: Tulear, Madagascar"
+checked = false
+
+[ports.2564]
+name = "Kilwa Kisiwani, Tanzania"
+country = "Tanzania"
+lat = -8.9753
+lon = 39.5144
+source = "nominatim: Kilwa Kisiwani, Tanzania"
+checked = false
+
+[ports.2566]
+name = "Kepez (Troy & Gallipoli), Turkey"
+source = "none"
+checked = false
+
+[ports.2573]
+name = "Bozcaada (Tenedos), Turkey"
+country = "Turkey"
+lat = 39.8171
+lon = 26.0395
+source = "nominatim: Tenedos, Turkey"
+checked = false
+
+[ports.2593]
+name = "Alcudia, Majorca, Spain"
+source = "none"
+checked = false
+
+[ports.2600]
+name = "Belitung Island, Indonesia"
+country = "Indonesia"
+lat = -2.8992
+lon = 107.9058
+source = "nominatim: Belitung Island, Indonesia"
+checked = false
+
+[ports.2603]
+name = "Cape Cod Canal"
+country = "United States"
+lat = 41.6881
+lon = -70.6729
+source = "nominatim: Cape Cod Canal"
+checked = false
+
+[ports.2614]
+name = "Garibaldi Fjord, Chile"
+source = "none"
+checked = false
+
+[ports.2621]
+name = "Ocean Cay Marine Reserve, Bahamas"
+source = "none"
+checked = false
+
+[ports.2623]
+name = "Edinburgh (Newhaven), Scotland"
+country = "United Kingdom"
+lat = 55.9803
+lon = -3.1948
+source = "nominatim: Newhaven, Scotland"
+checked = false
+
+[ports.2626]
+name = "Yenwaupnor, Gam Island"
+country = "Indonesia"
+lat = -0.4659
+lon = 130.6398
+source = "nominatim: Yenwaupnor, Gam Island"
+checked = false
+
+[ports.2634]
+name = "Krabi, Thailand"
+country = "Thailand"
+lat = 8.1112
+lon = 99.1097
+source = "nominatim: Krabi, Thailand"
+checked = false
+
+[ports.2670]
+name = "Shingu, Japan"
+country = "Japan"
+lat = 33.7140
+lon = 130.4320
+source = "nominatim: Shingu, Japan"
+checked = false
+
+[ports.2672]
+name = "Cambridge Bay, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2700]
+name = "Cap-aux-Meules, Iles de la Madeleine"
+country = "Canada"
+lat = 47.3748
+lon = -61.8698
+source = "nominatim: Cap-aux-Meules, Iles de la Madeleine"
+checked = false
+
+[ports.2711]
+name = "Froya, Norway"
+country = "Norway"
+lat = 64.0705
+lon = 8.8895
+source = "nominatim: Froya, Norway"
+checked = false
+
+[ports.2713]
+name = "Hvalsey, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2715]
+name = "Ittoqqortoormiit (Scoresbysund), Greenland"
+country = "Greenland"
+lat = 70.4856
+lon = -21.9617
+source = "nominatim: Scoresbysund, Greenland"
+checked = false
+
+[ports.2716]
+name = "Northeast Greenland National Park, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2717]
+name = "Trollfjord, Norway"
+country = "Norway"
+lat = 68.3627
+lon = 14.9308
+source = "nominatim: Trollfjord, Norway"
+checked = false
+
+[ports.2718]
+name = "Ivittuut, Greenland"
+country = "Greenland"
+lat = 61.2072
+lon = -48.1693
+source = "nominatim: Ivittuut, Greenland"
+checked = false
+
+[ports.2719]
+name = "Jan Mayen, Norway"
+country = "Norway"
+lat = 70.9952
+lon = -8.4657
+source = "nominatim: Jan Mayen, Norway"
+checked = false
+
+[ports.2720]
+name = "Bocas Del Toro, Panama"
+country = "Panama"
+lat = 9.2675
+lon = -81.9575
+source = "nominatim: Bocas Del Toro, Panama"
+checked = false
+
+[ports.2721]
+name = "Busselton, Australia"
+country = "Australia"
+lat = -33.6445
+lon = 115.3489
+source = "nominatim: Busselton, Australia"
+checked = false
+
+[ports.2732]
+name = "Evighedsfjord, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2736]
+name = "Scoresbysund Fjord System (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2742]
+name = "Qassiarsuk, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2746]
+name = "Langebaan, South Africa"
+country = "South Africa"
+lat = -33.0907
+lon = 18.0349
+source = "nominatim: Langebaan, South Africa"
+checked = false
+
+[ports.2753]
+name = "Yeosu, South Korea"
+country = "South Korea"
+lat = 34.7546
+lon = 127.6599
+source = "nominatim: Yeosu, South Korea"
+checked = false
+
+[ports.2760]
+name = "Lady Franklin Island, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2763]
+name = "Lower Savage Islands, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2766]
+name = "Uummannaq, Greenland"
+country = "Greenland"
+lat = 70.6746
+lon = -52.1268
+source = "nominatim: Uummannaq, Greenland"
+checked = false
+
+[ports.2774]
+name = "Garove Island, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -4.6778
+lon = 149.5290
+source = "nominatim: Garove Island, Papua New Guinea"
+checked = false
+
+[ports.2786]
+name = "Isle of Eigg, Scotland"
+country = "United Kingdom"
+lat = 56.8821
+lon = -6.1335
+source = "nominatim: Isle of Eigg, Scotland"
+checked = false
+
+[ports.2788]
+name = "Monopoli, Italy"
+country = "Italy"
+lat = 40.9522
+lon = 17.2999
+source = "nominatim: Monopoli, Italy"
+checked = false
+
+[ports.2796]
+name = "Moreton Island, Queensland, Australia"
+country = "Australia"
+lat = -27.1926
+lon = 153.3943
+source = "nominatim: Moreton Island, Queensland, Australia"
+checked = false
+
+[ports.2801]
+name = "Monumental Island, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2803]
+name = "El Nido, Palawan, Philippines"
+country = "Philippines"
+lat = 11.1800
+lon = 119.3905
+source = "nominatim: El Nido, Palawan, Philippines"
+checked = false
+
+[ports.2806]
+name = "Nightingale Island, St. Helena, UK Territory"
+source = "none"
+checked = false
+
+[ports.2810]
+name = "Torngat Mountains National Park, NL, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2820]
+name = "Pulau Ai, Indonesia"
+country = "Indonesia"
+lat = -4.5272
+lon = 129.7751
+source = "nominatim: Pulau Ai, Indonesia"
+checked = false
+
+[ports.2832]
+name = "Noss, Shetland Islands, Scotland"
+country = "United Kingdom"
+lat = 60.1432
+lon = -1.0189
+source = "nominatim: Noss, Shetland Islands, Scotland"
+checked = false
+
+[ports.2838]
+name = "Siglufjordur, Iceland"
+country = "Iceland"
+lat = 66.1505
+lon = -18.9096
+source = "nominatim: Siglufjordur, Iceland"
+checked = false
+
+[ports.2841]
+name = "Resolution Island, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2844]
+name = "Gros Morne National Park, NL, Canada"
+country = "Canada"
+lat = 49.6359
+lon = -57.6535
+source = "nominatim: Gros Morne National Park, NL, Canada"
+checked = false
+
+[ports.2846]
+name = "Skjoldungen, Greenland"
+country = "Greenland"
+lat = 63.3430
+lon = -41.5722
+source = "nominatim: Skjoldungen, Greenland"
+checked = false
+
+[ports.2847]
+name = "St. Kilda, Scotland"
+country = "United Kingdom"
+lat = 57.8135
+lon = -8.5801
+source = "nominatim: St. Kilda, Scotland"
+checked = false
+
+[ports.2851]
+name = "Husavik, Iceland"
+country = "Iceland"
+lat = 66.0433
+lon = -17.3410
+source = "nominatim: Husavik, Iceland"
+checked = false
+
+[ports.2855]
+name = "Disko Bay, Ilulissat, Greenland"
+source = "none"
+checked = false
+
+[ports.2856]
+name = "Reykjafjordur, Iceland"
+country = "Iceland"
+lat = 65.8920
+lon = -22.4392
+source = "nominatim: Reykjafjordur, Iceland"
+checked = false
+
+[ports.2864]
+name = "San Sebastian, Spain"
+country = "Spain"
+lat = 43.3224
+lon = -1.9839
+source = "nominatim: San Sebastian, Spain"
+checked = false
+
+[ports.2865]
+name = "Baffin Island, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2875]
+name = "Taichung, Taiwan"
+country = "Taiwan"
+lat = 24.1632
+lon = 120.6478
+source = "nominatim: Taichung, Taiwan"
+checked = false
+
+[ports.2885]
+name = "Fréjus, France"
+country = "France"
+lat = 43.4330
+lon = 6.7360
+source = "nominatim: Fréjus, France"
+checked = false
+
+[ports.2889]
+name = "Saglek Fjord, NL, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2893]
+name = "San Sebastian De La Gomera, Canary Islands, Spain"
+country = "Spain"
+lat = 28.0910
+lon = -17.1110
+source = "nominatim: San Sebastian De La Gomera, Canary Islands, Spain"
+checked = false
+
+[ports.2896]
+name = "Hanavave, French Polynesia"
+country = "France"
+lat = -10.4638
+lon = -138.6631
+source = "nominatim: Hanavave, French Polynesia"
+checked = false
+
+[ports.2901]
+name = "Isle of Wight, United Kingdom"
+country = "United Kingdom"
+lat = 50.6710
+lon = -1.3327
+source = "nominatim: Isle of Wight, United Kingdom"
+checked = false
+
+[ports.2906]
+name = "Castellon, Spain"
+country = "Spain"
+lat = 40.2519
+lon = -0.0615
+source = "nominatim: Castellon, Spain"
+checked = false
+
+[ports.2909]
+name = "Nachvak Fjord, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2910]
+name = "Tristan da Cunha, St. Helena, UK Territory"
+source = "none"
+checked = false
+
+[ports.2911]
+name = "Swift Bay, Australia"
+country = "Australia"
+lat = -14.4944
+lon = 125.5997
+source = "nominatim: Swift Bay, Australia"
+checked = false
+
+[ports.2917]
+name = "Tortel, Chile"
+country = "Chile"
+lat = -47.9765
+lon = -74.3110
+source = "nominatim: Tortel, Chile"
+checked = false
+
+[ports.2921]
+name = "Woody Point, NL, Canada"
+country = "Canada"
+lat = 49.4959
+lon = -57.9206
+source = "nominatim: Woody Point, NL, Canada"
+checked = false
+
+[ports.2922]
+name = "Turku, Finland"
+country = "Finland"
+lat = 60.4516
+lon = 22.2670
+source = "nominatim: Turku, Finland"
+checked = false
+
+[ports.2924]
+name = "Tokushima, Japan"
+country = "Japan"
+lat = 33.9196
+lon = 134.2510
+source = "nominatim: Tokushima, Japan"
+checked = false
+
+[ports.2926]
+name = "Toyama, Japan"
+country = "Japan"
+lat = 36.6468
+lon = 137.2184
+source = "nominatim: Toyama, Japan"
+checked = false
+
+[ports.2930]
+name = "Hososhima (Miyazaki), Japan"
+country = "Japan"
+lat = 32.0977
+lon = 131.2945
+source = "nominatim: Miyazaki, Japan"
+checked = false
+
+[ports.2931]
+name = "Tsuruga, Japan"
+country = "Japan"
+lat = 35.6445
+lon = 136.0735
+source = "nominatim: Tsuruga, Japan"
+checked = false
+
+[ports.2934]
+name = "Umea, Sweden"
+country = "Sweden"
+lat = 63.8257
+lon = 20.2631
+source = "nominatim: Umea, Sweden"
+checked = false
+
+[ports.2935]
+name = "Pasajes, Spain"
+country = "Spain"
+lat = 43.3240
+lon = -1.9201
+source = "nominatim: Pasajes, Spain"
+checked = false
+
+[ports.2941]
+name = "Pangnirtung, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2947]
+name = "Eastern Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.2973]
+name = "Ittoqqortoormiit (Constable Point), Greenland"
+source = "none"
+checked = false
+
+[ports.2985]
+name = "Porto Santo Stefano, Italy"
+country = "Italy"
+lat = 42.4338
+lon = 11.1237
+source = "nominatim: Porto Santo Stefano, Italy"
+checked = false
+
+[ports.2987]
+name = "Portland, Australia"
+country = "Australia"
+lat = -38.3456
+lon = 141.6042
+source = "nominatim: Portland, Australia"
+checked = false
+
+[ports.3004]
+name = "Akita, Japan"
+country = "Japan"
+lat = 39.6899
+lon = 140.3426
+source = "nominatim: Akita, Japan"
+checked = false
+
+[ports.3010]
+name = "Dili, Timor-Leste"
+country = "East Timor"
+lat = -8.5537
+lon = 125.5784
+source = "nominatim: Dili, Timor-Leste"
+checked = false
+
+[ports.3011]
+name = "El Hierro, Canary Islands"
+country = "Spain"
+lat = 27.7435
+lon = -18.0382
+source = "nominatim: El Hierro, Canary Islands"
+checked = false
+
+[ports.3022]
+name = "Amami Oshima, Japan"
+country = "Japan"
+lat = 28.3199
+lon = 129.3968
+source = "nominatim: Amami Oshima, Japan"
+checked = false
+
+[ports.3037]
+name = "Bohol, Philippines"
+country = "Philippines"
+lat = 9.8333
+lon = 124.1616
+source = "nominatim: Bohol, Philippines"
+checked = false
+
+[ports.3040]
+name = "Vanikoro, Solomon Islands"
+country = "Solomon Islands"
+lat = -11.6556
+lon = 166.8688
+source = "nominatim: Vanikoro, Solomon Islands"
+checked = false
+
+[ports.3044]
+name = "Bornholm, Denmark"
+country = "Denmark"
+lat = 55.1431
+lon = 14.9226
+source = "nominatim: Bornholm, Denmark"
+checked = false
+
+[ports.3056]
+name = "Îles du Salut, French Guiana"
+country = "France"
+lat = 5.2870
+lon = -52.5896
+source = "nominatim: Îles du Salut, French Guiana"
+checked = false
+
+[ports.3057]
+name = "Isla Parida, Panama"
+country = "Panama"
+lat = 8.1150
+lon = -82.3432
+source = "nominatim: Isla Parida, Panama"
+checked = false
+
+[ports.3063]
+name = "Kemi, Finland"
+country = "Finland"
+lat = 65.7333
+lon = 24.5666
+source = "nominatim: Kemi, Finland"
+checked = false
+
+[ports.3065]
+name = "Kotka, Finland"
+country = "Finland"
+lat = 60.4673
+lon = 26.9459
+source = "nominatim: Kotka, Finland"
+checked = false
+
+[ports.3067]
+name = "St. Anthony, NL, Canada"
+country = "Canada"
+lat = 51.3654
+lon = -55.5919
+source = "nominatim: St. Anthony, NL, Canada"
+checked = false
+
+[ports.3072]
+name = "Pauillac, France"
+country = "France"
+lat = 45.1996
+lon = -0.7485
+source = "nominatim: Pauillac, France"
+checked = false
+
+[ports.3074]
+name = "Port Denarau, Fiji"
+country = "Fiji"
+lat = -17.7733
+lon = 177.3787
+source = "nominatim: Port Denarau, Fiji"
+checked = false
+
+[ports.3083]
+name = "Muroran, Japan"
+country = "Japan"
+lat = 42.3152
+lon = 140.9741
+source = "nominatim: Muroran, Japan"
+checked = false
+
+[ports.3088]
+name = "Little Bay, Montserrat"
+country = "Montserrat"
+lat = 16.7982
+lon = -62.2044
+source = "nominatim: Little Bay, Montserrat"
+checked = false
+
+[ports.3132]
+name = "Alexander Selkirk Island, Chile"
+country = "Chile"
+lat = -33.7692
+lon = -80.7908
+source = "nominatim: Alexander Selkirk Island, Chile"
+checked = false
+
+[ports.3149]
+name = "Skomer Island, United Kingdom (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3152]
+name = "Kilronan, Aaron Islands, Ireland"
+source = "none"
+checked = false
+
+[ports.3167]
+name = "Ellesmere Island, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3169]
+name = "Cape Dorset, Canada"
+country = "Canada"
+lat = 64.2323
+lon = -76.5432
+source = "nominatim: Cape Dorset, Canada"
+checked = false
+
+[ports.3177]
+name = "Lulea, Sweden"
+country = "Sweden"
+lat = 65.5831
+lon = 22.1460
+source = "nominatim: Lulea, Sweden"
+checked = false
+
+[ports.3178]
+name = "Sundsvall, Sweden"
+country = "Sweden"
+lat = 62.3908
+lon = 17.3071
+source = "nominatim: Sundsvall, Sweden"
+checked = false
+
+[ports.3179]
+name = "Vigan (Salomague), Philippines"
+country = "Philippines"
+lat = 15.6652
+lon = 120.5663
+source = "nominatim: Salomague, Philippines"
+checked = false
+
+[ports.3185]
+name = "Apo Reef, Philippines"
+country = "Philippines"
+lat = 12.6804
+lon = 120.4740
+source = "nominatim: Apo Reef, Philippines"
+checked = false
+
+[ports.3186]
+name = "San Fernando, Sibuyan, Philippines"
+country = "Philippines"
+lat = 12.3055
+lon = 122.5989
+source = "nominatim: San Fernando, Sibuyan, Philippines"
+checked = false
+
+[ports.3187]
+name = "Donsol, Philippines"
+country = "Philippines"
+lat = 12.9077
+lon = 123.5986
+source = "nominatim: Donsol, Philippines"
+checked = false
+
+[ports.3191]
+name = "San Luis, Capul Island, Philippines"
+source = "none"
+checked = false
+
+[ports.3200]
+name = "Morondava, Madagascar"
+country = "Madagascar"
+lat = -20.2951
+lon = 44.2786
+source = "nominatim: Morondava, Madagascar"
+checked = false
+
+[ports.3237]
+name = "Prince Christian Sound, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3268]
+name = "Biarritz, France"
+country = "France"
+lat = 43.4833
+lon = -1.5593
+source = "nominatim: Biarritz, France"
+checked = false
+
+[ports.3273]
+name = "Oarai, Japan"
+country = "Japan"
+lat = 36.3133
+lon = 140.5747
+source = "nominatim: Oarai, Japan"
+checked = false
+
+[ports.3277]
+name = "Kitakyushu, Japan"
+country = "Japan"
+lat = 33.8830
+lon = 130.8749
+source = "nominatim: Kitakyushu, Japan"
+checked = false
+
+[ports.3278]
+name = "Miyazaki (Aburatsu), Japan"
+country = "Japan"
+lat = 31.5868
+lon = 131.3963
+source = "nominatim: Aburatsu, Japan"
+checked = false
+
+[ports.3343]
+name = "Rigolet, NL, Canada"
+country = "Canada"
+lat = 54.1779
+lon = -58.4312
+source = "nominatim: Rigolet, NL, Canada"
+checked = false
+
+[ports.3349]
+name = "Dynjandi, Iceland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3385]
+name = "Poole, England"
+country = "United Kingdom"
+lat = 50.7402
+lon = -1.9537
+source = "nominatim: Poole, England"
+checked = false
+
+[ports.3388]
+name = "Sakata, Japan"
+country = "Japan"
+lat = 38.9147
+lon = 139.8364
+source = "nominatim: Sakata, Japan"
+checked = false
+
+[ports.3395]
+name = "Sasebo, Japan"
+country = "Japan"
+lat = 33.1800
+lon = 129.7153
+source = "nominatim: Sasebo, Japan"
+checked = false
+
+[ports.3397]
+name = "Bar, Montenegro"
+country = "Montenegro"
+lat = 42.0980
+lon = 19.0955
+source = "nominatim: Bar, Montenegro"
+checked = false
+
+[ports.3410]
+name = "Toba, Japan"
+country = "Japan"
+lat = 34.4813
+lon = 136.8435
+source = "nominatim: Toba, Japan"
+checked = false
+
+[ports.3411]
+name = "Ishinomaki, Japan"
+country = "Japan"
+lat = 38.4341
+lon = 141.3028
+source = "nominatim: Ishinomaki, Japan"
+checked = false
+
+[ports.3412]
+name = "Matsuyama, Japan"
+country = "Japan"
+lat = 33.8395
+lon = 132.7654
+source = "nominatim: Matsuyama, Japan"
+checked = false
+
+[ports.3414]
+name = "Wakayama (Shimotsu), Japan"
+country = "Japan"
+lat = 34.1087
+lon = 135.1452
+source = "nominatim: Shimotsu, Japan"
+checked = false
+
+[ports.3419]
+name = "Rauma, Finland"
+country = "Finland"
+lat = 61.1289
+lon = 21.5039
+source = "nominatim: Rauma, Finland"
+checked = false
+
+[ports.3430]
+name = "Melilla, Spanish Territory"
+source = "none"
+checked = false
+
+[ports.3431]
+name = "Liepaja, Latvia"
+country = "Latvia"
+lat = 56.5048
+lon = 21.0071
+source = "nominatim: Liepaja, Latvia"
+checked = false
+
+[ports.3438]
+name = "Karatsu, Japan"
+country = "Japan"
+lat = 33.4503
+lon = 129.9679
+source = "nominatim: Karatsu, Japan"
+checked = false
+
+[ports.3439]
+name = "Miyako-jima, Japan"
+country = "Japan"
+lat = 24.8140
+lon = 125.3056
+source = "nominatim: Miyako-jima, Japan"
+checked = false
+
+[ports.3453]
+name = "Kapisillit, Greenland"
+country = "Greenland"
+lat = 64.4348
+lon = -50.2717
+source = "nominatim: Kapisillit, Greenland"
+checked = false
+
+[ports.3461]
+name = "Copinsay Island, Scotland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3462]
+name = "Montpellier (Sete), France"
+country = "France"
+lat = 43.4014
+lon = 3.6960
+source = "nominatim: Sete, France"
+checked = false
+
+[ports.3465]
+name = "Hitachinaka, Japan"
+country = "Japan"
+lat = 36.3961
+lon = 140.5353
+source = "nominatim: Hitachinaka, Japan"
+checked = false
+
+[ports.3466]
+name = "Conflict Islands, Papua New Guinea"
+country = "Papua New Guinea"
+lat = -10.7425
+lon = 151.7242
+source = "nominatim: Conflict Islands, Papua New Guinea"
+checked = false
+
+[ports.3494]
+name = "Soufriere, St. Lucia"
+country = "Saint Lucia"
+lat = 13.8522
+lon = -61.0238
+source = "nominatim: Soufriere, St. Lucia"
+checked = false
+
+[ports.3515]
+name = "Kerama-Shoto Islands, Japan"
+source = "none"
+checked = false
+
+[ports.3524]
+name = "Calayan Island, Philippines"
+country = "Philippines"
+lat = 19.3185
+lon = 121.4568
+source = "nominatim: Calayan Island, Philippines"
+checked = false
+
+[ports.3527]
+name = "Corregidor, Philippines"
+country = "Philippines"
+lat = 9.6928
+lon = 126.0774
+source = "nominatim: Corregidor, Philippines"
+checked = false
+
+[ports.3528]
+name = "Derawan Islands, Borneo, Indonesia"
+country = "Indonesia"
+lat = 2.2843
+lon = 118.2436
+source = "nominatim: Derawan Islands, Borneo, Indonesia"
+checked = false
+
+[ports.3533]
+name = "Motobu, Japan"
+country = "Japan"
+lat = 26.6579
+lon = 127.8980
+source = "nominatim: Motobu, Japan"
+checked = false
+
+[ports.3545]
+name = "Greencastle, Ireland"
+country = "Ireland"
+lat = 55.2054
+lon = -6.9750
+source = "nominatim: Greencastle, Ireland"
+checked = false
+
+[ports.3561]
+name = "Nordfjordeid, Norway"
+country = "Norway"
+lat = 61.9077
+lon = 5.9891
+source = "nominatim: Nordfjordeid, Norway"
+checked = false
+
+[ports.3572]
+name = "Patreksfjordur, Iceland"
+country = "Iceland"
+lat = 65.5973
+lon = -24.0009
+source = "nominatim: Patreksfjordur, Iceland"
+checked = false
+
+[ports.3593]
+name = "Whangarei, New Zealand"
+country = "New Zealand"
+lat = -35.7275
+lon = 174.3194
+source = "nominatim: Whangarei, New Zealand"
+checked = false
+
+[ports.3601]
+name = "Wallaroo, Australia"
+country = "Australia"
+lat = -33.9308
+lon = 137.6273
+source = "nominatim: Wallaroo, Australia"
+checked = false
+
+[ports.3603]
+name = "Farsund, Norway"
+country = "Norway"
+lat = 58.0387
+lon = 6.5848
+source = "nominatim: Farsund, Norway"
+checked = false
+
+[ports.3634]
+name = "Niagara Falls, ON, Canada"
+country = "Canada"
+lat = 43.1066
+lon = -79.0639
+source = "nominatim: Niagara Falls, ON, Canada"
+checked = false
+
+[ports.3641]
+name = "Sokcho-si, South Korea"
+country = "South Korea"
+lat = 38.2070
+lon = 128.5913
+source = "nominatim: Sokcho-si, South Korea"
+checked = false
+
+[ports.3645]
+name = "Menton, France"
+country = "France"
+lat = 43.7753
+lon = 7.5029
+source = "nominatim: Menton, France"
+checked = false
+
+[ports.3653]
+name = "Fury and Hecla Strait (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3660]
+name = "Warrenpoint, Northern Ireland"
+country = "United Kingdom"
+lat = 54.1000
+lon = -6.2513
+source = "nominatim: Warrenpoint, Northern Ireland"
+checked = false
+
+[ports.3668]
+name = "Quepos, Costa Rica"
+country = "Costa Rica"
+lat = 9.4128
+lon = -84.0649
+source = "nominatim: Quepos, Costa Rica"
+checked = false
+
+[ports.3675]
+name = "Canada High Arctic (Northwest Passage) (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3676]
+name = "Southern Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3678]
+name = "Salomague, Philippines"
+country = "Philippines"
+lat = 15.6652
+lon = 120.5663
+source = "nominatim: Salomague, Philippines"
+checked = false
+
+[ports.3679]
+name = "Tomonoura, Japan"
+country = "Japan"
+lat = 34.3809
+lon = 133.3803
+source = "nominatim: Tomonoura, Japan"
+checked = false
+
+[ports.3683]
+name = "Rathlin Island, Northern Ireland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3709]
+name = "Celebration Key, Bahamas"
+country = "Bahamas"
+lat = 26.5740
+lon = -78.4919
+source = "nominatim: Celebration Key, Bahamas"
+checked = false
+
+[ports.3720]
+name = "Point Pelee, ON, Canada"
+country = "Canada"
+lat = 41.9089
+lon = -82.5094
+source = "nominatim: Point Pelee, ON, Canada"
+checked = false
+
+[ports.3721]
+name = "Alpena, MI"
+country = "United States"
+lat = 45.0176
+lon = -83.6670
+source = "nominatim: Alpena, MI"
+checked = false
+
+[ports.3730]
+name = "Klawock, AK"
+country = "United States"
+lat = 55.5524
+lon = -133.0971
+source = "nominatim: Klawock, AK"
+checked = false
+
+[ports.3744]
+name = "Motu Mahaea, Taha'a, Society Islands"
+source = "none"
+checked = false
+
+[ports.3745]
+name = "Cam Ranh, Vietnam"
+country = "Vietnam"
+lat = 11.9152
+lon = 109.0885
+source = "nominatim: Cam Ranh, Vietnam"
+checked = false
+
+[ports.3751]
+name = "Falkland Islands (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3752]
+name = "Ashmore Reef, Australia"
+country = "Australia"
+lat = -12.2364
+lon = 122.9594
+source = "nominatim: Ashmore Reef, Australia"
+checked = false
+
+[ports.3753]
+name = "Juan Fernandez, Chile (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3760]
+name = "Lagos, Nigeria"
+country = "Nigeria"
+lat = 6.4551
+lon = 3.3942
+source = "nominatim: Lagos, Nigeria"
+checked = false
+
+[ports.3762]
+name = "Freshwater Cove, Australia"
+country = "Australia"
+lat = -15.8143
+lon = 124.4078
+source = "nominatim: Freshwater Cove, Australia"
+checked = false
+
+[ports.3763]
+name = "Faroe Islands, Denmark (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3766]
+name = "Anaa, Tuamotu Islands, French Polynesia"
+source = "none"
+checked = false
+
+[ports.3773]
+name = "Nain, NL, Canada"
+country = "Canada"
+lat = 56.5415
+lon = -61.6966
+source = "nominatim: Nain, NL, Canada"
+checked = false
+
+[ports.3774]
+name = "Runavik, Faroe Islands, Denmark"
+source = "none"
+checked = false
+
+[ports.3775]
+name = "Kekerton Island, Nunavut, Canada"
+source = "none"
+checked = false
+
+[ports.3778]
+name = "Tahuata, Marquesas Islands, French Polynesia"
+country = "France"
+lat = -9.9575
+lon = -139.0997
+source = "nominatim: Tahuata, Marquesas Islands, French Polynesia"
+checked = false
+
+[ports.3779]
+name = "Mandal, Norway"
+country = "Norway"
+lat = 58.0268
+lon = 7.4535
+source = "nominatim: Mandal, Norway"
+checked = false
+
+[ports.3783]
+name = "Ko Yao Noi, Thailand"
+country = "Thailand"
+lat = 8.1339
+lon = 98.6099
+source = "nominatim: Ko Yao Noi, Thailand"
+checked = false
+
+[ports.3787]
+name = "Kokas, West Papua Province, Indonesia"
+source = "none"
+checked = false
+
+[ports.3788]
+name = "Agropoli, Italy"
+country = "Italy"
+lat = 40.3469
+lon = 14.9966
+source = "nominatim: Agropoli, Italy"
+checked = false
+
+[ports.3789]
+name = "Mansuar Island, Indonesia"
+country = "Indonesia"
+lat = -0.5902
+lon = 130.5964
+source = "nominatim: Mansuar Island, Indonesia"
+checked = false
+
+[ports.3790]
+name = "Manokwari, West Papua Province, Indonesia"
+source = "none"
+checked = false
+
+[ports.3794]
+name = "Northwest Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3796]
+name = "Shetland Islands, Scotland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3802]
+name = "Cenderawasih Bay, Indonesia (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3803]
+name = "Man of War Bay (Great Inagua), Bahamas"
+country = "Bahamas"
+lat = 21.1264
+lon = -73.3142
+source = "nominatim: Great Inagua, Bahamas"
+checked = false
+
+[ports.3807]
+name = "Indian Harbour, NL, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3809]
+name = "Labrador Coast, Canada"
+country = "Canada"
+lat = 54.2950
+lon = -130.2614
+source = "nominatim: Labrador Coast, Canada"
+checked = false
+
+[ports.3813]
+name = "Umiivik Bay, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3814]
+name = "Tahanea, French Polynesia"
+country = "France"
+lat = -16.8837
+lon = -144.7499
+source = "nominatim: Tahanea, French Polynesia"
+checked = false
+
+[ports.3817]
+name = "Kangikitsok, Greenland (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3823]
+name = "Koh Naka Noi, Thailand"
+source = "none"
+checked = false
+
+[ports.3826]
+name = "Erik Harbour, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3827]
+name = "Diana Island, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3829]
+name = "Kuri Bay, Australia"
+country = "Australia"
+lat = -15.4823
+lon = 124.5233
+source = "nominatim: Kuri Bay, Australia"
+checked = false
+
+[ports.3831]
+name = "Misool, Indonesia"
+country = "Indonesia"
+lat = -1.8671
+lon = 130.0705
+source = "nominatim: Misool, Indonesia"
+checked = false
+
+[ports.3832]
+name = "Dymond Islands, Nunavut, Canada (Expedition Cruising)"
+source = "none"
+checked = false
+
+[ports.3833]
+name = "Isle Royale, French Guiana"
+source = "none"
+checked = false
+
+[ports.3841]
+name = "Punta Leona, Costa Rica"
+country = "Costa Rica"
+lat = 9.7080
+lon = -84.6687
+source = "nominatim: Punta Leona, Costa Rica"
+checked = false
+
+[ports.3852]
+name = "Tasermiut Fjord, Greenland"
+country = "Greenland"
+lat = 60.3238
+lon = -44.7403
+source = "nominatim: Tasermiut Fjord, Greenland"
+checked = false
+
+[ports.3868]
+name = "Calf of Man, Isle of Man"
+country = "Isle of Man"
+lat = 54.0528
+lon = -4.8166
+source = "nominatim: Calf of Man, Isle of Man"
+checked = false
+
+[ports.3879]
+name = "Digges Island, Nunavut, Canada"
+country = "Canada"
+lat = 62.5666
+lon = -77.9597
+source = "nominatim: Digges Island, Nunavut, Canada"
+checked = false
+
+[ports.3880]
+name = "Cap Wolstenholme, Nunavut, Canada"
+source = "none"
+checked = false
+
+[ports.3903]
+name = "Kalundborg, Denmark"
+country = "Denmark"
+lat = 55.6834
+lon = 11.0994
+source = "nominatim: Kalundborg, Denmark"
+checked = false
+
+[ports.3909]
+name = "Reine, Lofoten Islands, Norway"
+source = "none"
+checked = false
+
+[ports.3910]
+name = "Tainan, Taiwan"
+country = "Taiwan"
+lat = 22.9912
+lon = 120.1850
+source = "nominatim: Tainan, Taiwan"
+checked = false
+
+[ports.3911]
+name = "Schull, Ireland"
+country = "Ireland"
+lat = 51.5271
+lon = -9.5469
+source = "nominatim: Schull, Ireland"
+checked = false
