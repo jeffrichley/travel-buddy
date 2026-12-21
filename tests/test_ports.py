@@ -186,9 +186,40 @@ def test_a_country_found_earlier_in_the_run_counts_as_known(tmp_path):
 
 def test_the_geocoders_country_wins_over_the_name(tmp_path):
     path, ports = _ports(tmp_path)
-    geo = FakeGeocoder({"Hilo, Hawaii": Place(19.7, -155.1, "Hilo", "United States")})
-    added = add_new_ports(path, ports, {8: "Hilo, Hawaii"}, geo)
-    assert added[0].country == "United States"
+    geo = FakeGeocoder({"Lima, Peru": Place(-12.0, -77.0, "Lima", "Chile")})
+    added = add_new_ports(path, ports, {8: "Lima, Peru"}, geo)
+    assert added[0].country == "Chile"
+
+
+def test_a_port_in_a_territory_stores_the_territory_the_geocoder_names(tmp_path):
+    path, ports = _ports(tmp_path)
+    geo = FakeGeocoder(
+        {
+            "Fort-de-France": Place(
+                14.6, -61.1, "Fort-de-France", "France", "Martinique"
+            ),
+            "Lahaina": Place(20.9, -156.7, "Lahaina", "United States", "Hawaii"),
+            "Nice": Place(43.7, 7.3, "Nice", "France", "Provence-Alpes-Cote d'Azur"),
+        }
+    )
+    added = add_new_ports(
+        path, ports, {8: "Fort-de-France", 9: "Lahaina", 10: "Nice"}, geo
+    )
+    assert [p.country for p in added] == ["Martinique", "Hawaii", "France"]
+    assert [p.country for p in load_ports(path).all() if p.id >= 8] == [
+        "Martinique",
+        "Hawaii",
+        "France",
+    ]
+
+
+def test_a_port_in_a_territory_stores_the_territory_its_name_gives(tmp_path):
+    path, ports = _ports(tmp_path)
+    geo = FakeGeocoder(
+        {"Hilo, Hawaii, HI": Place(19.7, -155.1, "Hilo", "United States")}
+    )
+    added = add_new_ports(path, ports, {8: "Hilo, Hawaii, HI"}, geo)
+    assert added[0].country == "Hawaii"
 
 
 def test_a_country_comes_from_the_name_even_when_the_geocoder_finds_nothing(tmp_path):

@@ -8,10 +8,14 @@ country. `ports.toml` stores a territory that is its own destination as its own 
 """
 
 import re
+import unicodedata
 from collections.abc import Iterable
 
 # A name part (lowercase, brackets and compass words already dropped) to its country.
 ALIASES = {
+    "hi": "Hawaii",
+    "pitcairn island": "Pitcairn Islands",
+    "st. helier": "Jersey",
     "society islands": "French Polynesia",
     "tuamotu islands": "French Polynesia",
     "marquesas": "French Polynesia",
@@ -43,10 +47,70 @@ ALIASES = {
     "canada high arctic": "Canada",
 }
 
-# Countries that a name may also give as the sovereign of a territory: the territory wins.
-PARENTS = frozenset(
-    {"Denmark", "United Kingdom", "New Zealand", "United States", "France", "Spain"}
-)
+# Each sovereign to the territories `ports.toml` stores as their own country: the place
+# people name, never the ruler (`country:France` leaves out Martinique). Integral regions
+# stay with their sovereign: Corsica, the Canaries, the Azores, Madeira, Svalbard.
+TERRITORIES = {
+    "United States": (
+        "Hawaii",
+        "Puerto Rico",
+        "Guam",
+        "US Virgin Islands",
+        "American Samoa",
+        "Northern Mariana Islands",
+    ),
+    "France": (
+        "French Polynesia",
+        "New Caledonia",
+        "Martinique",
+        "Guadeloupe",
+        "French Guiana",
+        "Reunion",
+        "Mayotte",
+        "Saint Barthelemy",
+        "Saint Martin",
+        "Saint Pierre and Miquelon",
+        "Wallis and Futuna",
+    ),
+    "United Kingdom": (
+        "Bermuda",
+        "Gibraltar",
+        "Cayman Islands",
+        "Falkland Islands",
+        "Saint Helena",
+        "Pitcairn Islands",
+        "Jersey",
+        "Guernsey",
+        "Isle of Man",
+        "Anguilla",
+        "Montserrat",
+        "British Virgin Islands",
+        "Turks and Caicos Islands",
+    ),
+    "Denmark": ("Greenland", "Faroe Islands"),
+    "Netherlands": ("Aruba", "Curacao", "Sint Maarten", "Bonaire"),
+    "Australia": ("Norfolk Island",),
+    "New Zealand": ("Cook Islands", "Niue"),
+}
+
+# The sovereigns a name may also give: the territory wins over them.
+PARENTS = frozenset(TERRITORIES) | {"Spain"}
+_SOVEREIGN_OF = {t: s for s, ts in TERRITORIES.items() for t in ts}
+
+# Other spellings a geocoder uses for those territories (accents already dropped).
+_SPELLINGS = {
+    "la reunion": "Reunion",
+    "guyane": "French Guiana",
+    "polynesie francaise": "French Polynesia",
+    "nouvelle-caledonie": "New Caledonia",
+    "saint-barthelemy": "Saint Barthelemy",
+    "saint-martin": "Saint Martin",
+    "saint-pierre-et-miquelon": "Saint Pierre and Miquelon",
+    "wallis-et-futuna": "Wallis and Futuna",
+    "united states virgin islands": "US Virgin Islands",
+    "u.s. virgin islands": "US Virgin Islands",
+    "bermuda islands": "Bermuda",
+}
 
 _BRACKETS = re.compile(r"\([^)]*\)")
 _COMPASS = re.compile(
@@ -78,3 +142,45 @@ def country_from_name(name: str, known: Iterable[str]) -> str | None:
         if country not in PARENTS:
             return country
     return found[0] if found else None
+
+
+def _plain(text: str) -> str:
+    """`text` lowercase, accents dropped, spaces single."""
+    bare = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return " ".join(bare.split()).casefold()
+
+
+def place_country(
+    country: str | None, region: str | None, name: str, known: Iterable[str]
+) -> str | None:
+    """The country to store: the territory, not its sovereign, when the port is in one.
+
+    The geocoder's own state or region field names a territory first (Nominatim answers
+    country "France", state "Martinique"); failing that the port's name may.
+
+    Args:
+        country: What the geocoder gave as the country, if anything.
+        region: The geocoder's state or region for the place, if any.
+        name: The site's port name.
+        known: The country names in use (those already in `ports.toml`).
+
+    Returns:
+        The territory when `country` is a sovereign holding one the place is in; else
+        `country`, or the name's country when the geocoder gave none.
+    """
+    if not country:
+        return country_from_name(name, known)
+    if country not in TERRITORIES:
+        return country
+    owned = {_plain(t): t for t in TERRITORIES[country]}
+    if region:
+        key = _plain(region)
+        territory = owned.get(key)
+        if territory is None and key in _SPELLINGS:
+            territory = owned.get(_plain(_SPELLINGS[key]))
+        if territory:
+            return territory
+    named = country_from_name(name, known)
+    if named is not None and _SOVEREIGN_OF.get(named) == country:
+        return named
+    return country

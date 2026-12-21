@@ -4,8 +4,12 @@
 # source = "hand" marks a coordinate corrected by hand because Nominatim picked the wrong place.
 # country = the full English country name, seeded from the end of each name (US states -> "United States",
 # Canadian provinces -> "Canada", England/Scotland/Northern Ireland -> "United Kingdom", Canary Islands -> "Spain").
-# A territory that is its own destination is its own country: Puerto Rico, US Virgin Islands, Guam, Hawaii,
-# Greenland, Saint Pierre and Miquelon, French Polynesia, Guadeloupe, Martinique, Hong Kong, Aruba, Sint Maarten.
+# One rule: the country is the place people name, never the ruling country. A territory (or Hawaii) is its own
+# country: Hawaii, Puerto Rico, US Virgin Islands, Guam, American Samoa, Greenland, Faroe Islands, French Polynesia,
+# New Caledonia, Martinique, Guadeloupe, French Guiana, Reunion, Gibraltar, Bermuda, Jersey, Aruba, Bonaire,
+# Sint Maarten, Norfolk Island... so `country:France` leaves out the overseas places; list both when you want both.
+# Integral regions stay with their sovereign: Corsica, Canary Islands, Azores, Madeira, Svalbard, Alaska, Easter Island.
+# The list is in src/cruise/port_country.py (TERRITORIES); a test keeps this file to it.
 # An alias has no country: it takes its dock id's. Edit freely; `country:NAME` ends match it case-insensitively.
 # checked = false everywhere: nobody has reviewed these yet. alias_of merges a Port Alias into its dock id.
 
@@ -2323,7 +2327,7 @@ checked = false
 
 [ports.32]
 name = "Bonaire"
-country = "Netherlands"
+country = "Bonaire"
 lat = 12.1670
 lon = -68.2876
 source = "nominatim: Bonaire"
@@ -2531,7 +2535,7 @@ checked = false
 
 [ports.139]
 name = "Martinique"
-country = "France"
+country = "Martinique"
 lat = 14.6368
 lon = -61.0158
 source = "nominatim: Martinique"
@@ -2743,7 +2747,7 @@ checked = false
 
 [ports.222]
 name = "St. Barts"
-country = "France"
+country = "Saint Barthelemy"
 lat = 17.8968
 lon = -62.8256
 source = "nominatim: St. Barts"
@@ -2759,10 +2763,10 @@ checked = false
 
 [ports.235]
 name = "St. Vincent"
-country = "France"
-lat = 43.1614
-lon = -0.1493
-source = "nominatim: St. Vincent"
+country = "Saint Vincent and the Grenadines"
+lat = 13.1587
+lon = -61.2248
+source = "hand"
 checked = false
 
 [ports.240]
@@ -2919,7 +2923,7 @@ checked = false
 
 [ports.291]
 name = "Nawiliwili, Kauai, HI"
-country = "United States"
+country = "Hawaii"
 lat = 21.9620
 lon = -159.3530
 source = "nominatim: Nawiliwili, Kauai, HI"
@@ -2935,7 +2939,7 @@ checked = false
 
 [ports.295]
 name = "Kahului, Maui, HI"
-country = "United States"
+country = "Hawaii"
 lat = 20.8894
 lon = -156.4727
 source = "nominatim: Kahului, Maui, HI"
@@ -2943,10 +2947,10 @@ checked = false
 
 [ports.302]
 name = "Panama Canal (Full Transit)"
-country = "Chile"
-lat = -33.4596
-lon = -70.7007
-source = "nominatim: Full Transit"
+country = "Panama"
+lat = 8.95
+lon = -79.57
+source = "hand"
 checked = false
 
 [ports.308]
@@ -2999,7 +3003,7 @@ checked = false
 
 [ports.336]
 name = "Hilo, Hawaii, HI"
-country = "United States"
+country = "Hawaii"
 lat = 19.7074
 lon = -155.0816
 source = "nominatim: Hilo, Hawaii, HI"
@@ -3007,7 +3011,7 @@ checked = false
 
 [ports.337]
 name = "Kona, Hawaii, HI"
-country = "United States"
+country = "Hawaii"
 lat = 19.6472
 lon = -155.9966
 source = "nominatim: Kona, Hawaii, HI"
@@ -3015,7 +3019,7 @@ checked = false
 
 [ports.339]
 name = "Devil's Island, French Guiana"
-country = "France"
+country = "French Guiana"
 lat = 5.2938
 lon = -52.5830
 source = "nominatim: Devil's Island, French Guiana"
@@ -3337,7 +3341,7 @@ checked = false
 
 [ports.460]
 name = "Nuku Hiva, Marquesas Islands"
-country = "France"
+country = "French Polynesia"
 lat = -8.8733
 lon = -140.1246
 source = "nominatim: Nuku Hiva, Marquesas Islands"
@@ -3367,7 +3371,7 @@ checked = false
 
 [ports.467]
 name = "Hatiheu, Marquesas Islands, French Polynesia"
-country = "France"
+country = "French Polynesia"
 lat = -8.8293
 lon = -140.0840
 source = "nominatim: Hatiheu, Marquesas Islands, French Polynesia"
@@ -3375,7 +3379,7 @@ checked = false
 
 [ports.468]
 name = "Taiohae, Marquesas Islands"
-country = "France"
+country = "French Polynesia"
 lat = -8.8991
 lon = -140.1559
 source = "nominatim: Taiohae, Marquesas Islands"
@@ -3383,7 +3387,7 @@ checked = false
 
 [ports.470]
 name = "Atuona, Marquesas Islands"
-country = "France"
+country = "French Polynesia"
 lat = -9.7793
 lon = -139.0619
 source = "nominatim: Atuona, Marquesas Islands"
@@ -3391,7 +3395,7 @@ checked = false
 
 [ports.471]
 name = "Omoa, Marquesas Islands, French Polynesia"
-country = "France"
+country = "French Polynesia"
 lat = -10.5124
 lon = -138.6832
 source = "nominatim: Omoa, Marquesas Islands, French Polynesia"
@@ -3715,7 +3719,7 @@ checked = false
 
 [ports.541]
 name = "Noumea, New Caledonia"
-country = "France"
+country = "New Caledonia"
 lat = -22.2745
 lon = 166.4424
 source = "nominatim: Noumea, New Caledonia"
@@ -4031,7 +4035,7 @@ checked = false
 
 [ports.637]
 name = "Pago Pago, American Samoa"
-country = "United States"
+country = "American Samoa"
 lat = -14.2755
 lon = -170.7048
 source = "nominatim: Pago Pago, American Samoa"
@@ -4227,7 +4231,7 @@ checked = false
 
 [ports.702]
 name = "Ile des Pins, New Caledonia"
-country = "France"
+country = "New Caledonia"
 lat = -22.6051
 lon = 167.4686
 source = "nominatim: Ile des Pins, New Caledonia"
@@ -4657,10 +4661,10 @@ checked = false
 
 [ports.921]
 name = "Pitcairn Island, UK Territory (Technical Stop)"
-country = "Bangladesh"
-lat = 23.7815
-lon = 90.3522
-source = "nominatim: Technical Stop"
+country = "Pitcairn Islands"
+lat = -25.066
+lon = -130.1015
+source = "hand"
 checked = false
 
 [ports.922]
@@ -4981,7 +4985,7 @@ checked = false
 
 [ports.1187]
 name = "La Possession, Reunion Island"
-country = "France"
+country = "Reunion"
 lat = -20.9647
 lon = 55.3322
 source = "nominatim: La Possession, Reunion Island"
@@ -4989,7 +4993,7 @@ checked = false
 
 [ports.1188]
 name = "Lifou, New Caledonia"
-country = "France"
+country = "New Caledonia"
 lat = -20.9329
 lon = 167.1658
 source = "nominatim: Lifou, New Caledonia"
@@ -5173,7 +5177,7 @@ checked = false
 
 [ports.1265]
 name = "Mangareva, Gambier Islands"
-country = "France"
+country = "French Polynesia"
 lat = -23.1045
 lon = -134.9696
 source = "nominatim: Mangareva, Gambier Islands"
@@ -6421,10 +6425,10 @@ checked = false
 
 [ports.2252]
 name = "St. Helier, United Kingdom"
-country = "United Kingdom"
-lat = 51.3867
-lon = -0.1801
-source = "nominatim: St. Helier, United Kingdom"
+country = "Jersey"
+lat = 49.187
+lon = -2.107
+source = "hand"
 checked = false
 
 [ports.2256]
@@ -6609,7 +6613,7 @@ checked = false
 
 [ports.2309]
 name = "Norfolk Island, Australia"
-country = "Australia"
+country = "Norfolk Island"
 lat = -29.0328
 lon = 167.9483
 source = "nominatim: Norfolk Island, Australia"
@@ -6835,7 +6839,7 @@ checked = false
 
 [ports.2491]
 name = "Pagan, N. Marianas Islands"
-country = "United States"
+country = "Northern Mariana Islands"
 lat = 15.2117
 lon = 145.7540
 source = "nominatim: Pagan, N. Marianas Islands"
@@ -7299,7 +7303,7 @@ checked = false
 
 [ports.2896]
 name = "Hanavave, French Polynesia"
-country = "France"
+country = "French Polynesia"
 lat = -10.4638
 lon = -138.6631
 source = "nominatim: Hanavave, French Polynesia"
@@ -7505,7 +7509,7 @@ checked = false
 
 [ports.3056]
 name = "Îles du Salut, French Guiana"
-country = "France"
+country = "French Guiana"
 lat = 5.2870
 lon = -52.5896
 source = "nominatim: Îles du Salut, French Guiana"
@@ -8153,7 +8157,7 @@ checked = false
 
 [ports.3778]
 name = "Tahuata, Marquesas Islands, French Polynesia"
-country = "France"
+country = "French Polynesia"
 lat = -9.9575
 lon = -139.0997
 source = "nominatim: Tahuata, Marquesas Islands, French Polynesia"
@@ -8251,7 +8255,7 @@ checked = false
 
 [ports.3814]
 name = "Tahanea, French Polynesia"
-country = "France"
+country = "French Polynesia"
 lat = -16.8837
 lon = -144.7499
 source = "nominatim: Tahanea, French Polynesia"

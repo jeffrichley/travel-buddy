@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
 
-from cruise.port_country import country_from_name
+from cruise.port_country import place_country
 from cruise.tomlvals import is_int, is_number, quote
 
 
@@ -33,12 +33,14 @@ class Place:
         lon: Longitude.
         label: What the geocoder called the place.
         country: The country's English name, when the geocoder gave one.
+        region: The state or region it gave (Hawaii, Martinique), when it did.
     """
 
     lat: float
     lon: float
     label: str
     country: str | None = None
+    region: str | None = None
 
 
 class Geocoder(Protocol):
@@ -301,8 +303,9 @@ def add_new_ports(
     """Geocode port ids the file does not list and append them, unchecked.
 
     A failed geocode still writes the entry, without coordinates, so it shows up for
-    review instead of being retried every run. A place the geocoder gave no country
-    takes the one its name states, if it does (`country_from_name`).
+    review instead of being retried every run. A place in a territory stores the
+    territory, not its sovereign, and one the geocoder gave no country takes the one its
+    name states (`place_country`).
 
     Args:
         path: The `ports.toml` to append to.
@@ -324,9 +327,12 @@ def add_new_ports(
             if place is not None:
                 used = f"nominatim: {query}"
                 break
-        country = None if place is None else place.country
-        if not country:  # the geocoder found none: the name may say
-            country = country_from_name(name, known)
+        country = place_country(
+            None if place is None else place.country,
+            None if place is None else place.region,
+            name,
+            known,
+        )
         if country:
             known.add(country)
         blocks.append(_block(port_id, name, place, country, used))
