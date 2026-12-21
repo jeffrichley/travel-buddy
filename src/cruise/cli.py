@@ -20,6 +20,7 @@ from cruise.browser import HeadlessBrowser, PlaywrightBrowser
 from cruise.catalog import run_catalog
 from cruise.config import member_email, politeness, politeness_problems
 from cruise.http import Fetcher, HttpxFetcher
+from cruise.itineraries import DEFAULT_MIN_NIGHTS, run_itineraries
 from cruise.journey import Journey, JourneySpec
 from cruise.journey_cli import journey_app
 from cruise.journey_find import catalog_notice
@@ -608,3 +609,42 @@ def catalog_refresh(  # noqa: PLR0913, PLR0917  (one option per input)
             cabin=cabin or SEARCH_CABIN,
         )
     console.print(f"Recorded {seen} Sailings.", markup=False)
+
+
+@catalog_app.command("itineraries")
+def catalog_itineraries(
+    ctx: typer.Context,
+    min_nights: Annotated[
+        int,
+        typer.Option(min=1, help="Only Sailings of at least this many nights."),
+    ] = DEFAULT_MIN_NIGHTS,
+    max_pages: Annotated[
+        int | None,
+        typer.Option(min=1, help="Stop after this many fetches (default: config)."),
+    ] = None,
+) -> None:
+    """Fetch and keep the itinerary of each upcoming long Sailing that has none.
+
+    Journeys then count a port of call for `--visit`. Run it again to carry on after a
+    stop.
+    """
+    deps: Deps = ctx.obj
+    console = Console()
+    cap = (
+        politeness(config_path(deps.store)).max_pages
+        if max_pages is None
+        else max_pages
+    )
+    with open_session(deps, console, max_pages=cap) as session:
+        try:
+            stored = run_itineraries(
+                session.repo,
+                session.fetcher,
+                now=deps.clock(),
+                min_nights=min_nights,
+                max_pages=cap,
+                say=session.say,
+            )
+        finally:  # new ports of call are listed in `ports.toml` even after a stop
+            _geocode_new_ports(deps, console, _ports(deps, console))
+    console.print(f"Stored {stored} itineraries.", markup=False)
