@@ -157,6 +157,40 @@ def test_number_one_is_exact_for_every_objective(seed, rank):
     assert dp_best(s, source, None, rank, 1) == best(everything, rank)
 
 
+@pytest.mark.parametrize("seed", range(80))
+@pytest.mark.parametrize("rank", RANKS)
+def test_number_one_is_exact_when_several_must_visits_prune_by_need(seed, rank):
+    """Visit-heavy searches, where a start day pools and a visit set may dominate."""
+    rng = random.Random(5000 + seed)
+    deps = world(rng) + world(rng)
+    s = replace(
+        random_spec(rng),
+        min_days=0,
+        visit=tuple(
+            frozenset(rng.sample([1, 2, 3], rng.randint(1, 2)))
+            for _ in range(rng.randint(2, 4))
+        ),
+    )
+    source = FakeSource(deps)
+    everything = walk(s, source)
+    for top in TOPS:
+        found = find_journeys(s, source, objective=objective_named(rank), top=top)
+        check_found(found, everything, rank, top)
+
+
+def test_a_later_start_with_the_same_totals_beats_an_earlier_one_for_fastest():
+    """Two starts reach one node at the same price; the later start is the shorter trip."""
+    deps = [
+        dep(1, 2, 0, 3, 500),
+        dep(1, 2, 2, 3, 500),
+        dep(2, 3, 6, 2, 300),
+    ]
+    s = spec(window_to=D0 + timedelta(days=3), max_days=12, max_ashore=5, end_port=3)
+    found = find_journeys(s, FakeSource(deps), objective=objective_named("fastest"))
+    assert found[0].legs[0].depart == D0 + timedelta(days=2)
+    assert found[0].total_days == 6
+
+
 def start_near(port: int) -> list[tuple[int, float]]:
     """A start reach unlike the mid-Journey one: other Ports, other distances."""
     far = {1: 4, 2: 5, 4: 1, 5: 2}
