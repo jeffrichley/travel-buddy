@@ -35,6 +35,40 @@ class LoginBrowser(Protocol):
         ...
 
 
+class LoginError(Exception):
+    """A login without a window did not finish; the message says why."""
+
+
+class HeadlessThenWindow:
+    """Logs in without a window, and opens one only if that fails."""
+
+    def __init__(
+        self, quiet: LoginBrowser, shown: LoginBrowser, say: Callable[[str], None]
+    ) -> None:
+        """Build it.
+
+        Args:
+            quiet: Logs in with no window; raises `LoginError` when it can't.
+            shown: Logs in in a visible window.
+            say: Prints a line to the user.
+        """
+        self._quiet = quiet
+        self._shown = shown
+        self._say = say
+
+    def login(self) -> dict[str, str]:
+        """Log in quietly, or in a window if that fails.
+
+        Returns:
+            Cookie name to value.
+        """
+        try:
+            return self._quiet.login()
+        except LoginError as error:
+            self._say(f"Can't log in without a window ({error}); opening one.")
+            return self._shown.login()
+
+
 def is_logged_in(page: Page) -> bool:
     """Whether a ticker fetch returned a real site page, not the login page or challenge.
 
@@ -58,10 +92,16 @@ def run_login(
         say: Prints a line to the user.
 
     Returns:
-        True when the saved cookies fetch a logged-in ticker page.
+        True when the saved cookies fetch a logged-in ticker page; False, saving
+        nothing, when the login itself failed.
     """
     path = cookies_path(store)
-    save_cookies(path, browser.login())
+    try:
+        jar = browser.login()
+    except LoginError as error:
+        say(f"Login failed: {error}")
+        return False
+    save_cookies(path, jar)
     saved = load_cookies(path) or {}
     proved = is_logged_in(make_fetcher(saved).fetch(TICKER_URL))
     if proved:
