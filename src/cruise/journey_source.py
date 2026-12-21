@@ -8,8 +8,8 @@ Journeys never fetch the ticker. `catalog refresh` stores every row the site lis
 from collections.abc import Callable
 from datetime import date, datetime, timedelta
 
-from cruise.detail import Package
-from cruise.journey import Departure
+from cruise.detail import Package, Stop
+from cruise.journey import Call, Departure
 from cruise.repository import CHEAPEST, CLASS_CABINS, Repository, StoredRow
 from cruise.ticker import is_resident, is_sold_out
 
@@ -62,13 +62,23 @@ class StoreSource:
             self._repo.rows_between(self._since, lo, hi, self._cabin)
         )
 
+    def _calls(self, stops: list[Stop]) -> tuple[Call, ...]:
+        """The ports of call of an itinerary, each as its Port (aliases merged) and name."""
+        return tuple(
+            Call(self._resolve(stop.port_id), stop.port)
+            for stop in stops
+            if stop.is_call and stop.port_id is not None
+        )
+
     def _departures(self, rows: list[StoredRow]) -> list[Departure]:
         packages: dict[int, Package] = {}
+        itineraries: dict[int, list[Stop]] = {}
         for at in range(
             0, len(rows), PACKAGE_CHUNK
         ):  # stay under SQLite's variable cap
-            chunk = rows[at : at + PACKAGE_CHUNK]
-            packages.update(self._repo.packages([row.sailing_id for row in chunk]))
+            ids = [row.sailing_id for row in rows[at : at + PACKAGE_CHUNK]]
+            packages.update(self._repo.packages(ids))
+            itineraries.update(self._repo.itineraries(ids))
         return [
             Departure(
                 sailing_id=row.sailing_id,
@@ -84,6 +94,7 @@ class StoreSource:
                 resident=is_resident(row.status_tags),
                 package=packages.get(row.sailing_id),
                 cabin=row.cabin,
+                calls=self._calls(itineraries.get(row.sailing_id, [])),
             )
             for row in _cheapest_per_route(rows)
         ]

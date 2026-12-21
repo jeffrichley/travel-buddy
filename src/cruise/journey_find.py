@@ -135,6 +135,7 @@ def run_journey_find(  # noqa: PLR0913  (each argument is a seam faked in tests)
             objective=rank,
             top=top,
         ):
+            journey = spec.name_calls(journey)  # noqa: PLW2901
             # Two start Ports in reach of each other may find the same Journey.
             same = tuple(leg.sailing_id for leg in journey.legs)
             old = found.get(same)

@@ -449,6 +449,17 @@ _MIGRATIONS = [
     ALTER TABLE sailing_details_new RENAME TO sailing_details;
     PRAGMA foreign_keys = ON;
     """,
+    # 12: a Sailing's itinerary on its own, so one can be kept without a land/sea split
+    # (`catalog itineraries` fetches them for long Sailings; verify's carry over).
+    """
+    CREATE TABLE itineraries (
+        fastdeal INTEGER NOT NULL PRIMARY KEY,
+        stops TEXT NOT NULL
+    );
+    INSERT INTO itineraries SELECT fastdeal, itinerary FROM sailing_details
+        WHERE itinerary IS NOT NULL;
+    ALTER TABLE sailing_details DROP COLUMN itinerary;
+    """,
 ]
 
 # Every table that keys rows by a saved query's name, and the column: `rename_query`
@@ -463,6 +474,25 @@ _NAMED = (
     ("journey_runs", "name"),
     ("journey_results", "name"),
 )
+
+
+class Missing(NamedTuple):
+    """A Sailing that needs its itinerary fetched."""
+
+    sailing_id: int
+    fastdeal: int
+
+
+# Two Sailings are the same route when they only differ in FastDeal # (package, price):
+# Journeys keep one of them (`journey_source._cheapest_per_route`), so one itinerary
+# serves them all.
+_SAME_ROUTE = """t.line = s.line AND t.ship_name = s.ship_name
+    AND t.start_date = s.start_date AND t.start_port_id = s.start_port_id
+    AND t.end_port_id = s.end_port_id AND t.nights = s.nights"""
+
+
+def _stops(text: str) -> list[Stop]:
+    return [Stop(*item) for item in json.loads(text)]
 
 
 _CHUNK = 400  # ids per query, under SQLite's variable cap
@@ -984,12 +1014,17 @@ class Repository:
             self._db.execute("PRAGMA foreign_keys = ON")
 
     def ports_seen(self) -> dict[int, str]:
-        """Every port id any Sailing starts or ends at, to the site's name for it."""
+        """Every port id any Sailing starts, ends or calls at, to the site's name for it."""
         rows = self._db.execute(
             "SELECT start_port_id, start_port_name FROM sailings"
             " UNION SELECT end_port_id, end_port_name FROM sailings"
         ).fetchall()
-        return dict(rows)
+        seen = dict(rows)
+        for (text,) in self._db.execute("SELECT stops FROM itineraries"):
+            for stop in _stops(text):
+                if stop.is_call and stop.port_id is not None:
+                    seen.setdefault(stop.port_id, stop.port)
+        return seen
 
     def close(self) -> None:
         """Commit and close."""
@@ -1528,6 +1563,7 @@ class Repository:
                 "watch_baseline",
                 "firings",
                 "sailing_details",
+                "itineraries",
             ):
                 self._db.execute(
                     f"UPDATE OR IGNORE {table} SET fastdeal = ? WHERE fastdeal = ?",
@@ -1558,25 +1594,74 @@ class Repository:
         self._db.commit()
 
     def save_itinerary(self, sailing_id: int, stops: list[Stop]) -> None:
-        """Store the itinerary of a Sailing whose package was saved."""
+        """Store the itinerary of a Sailing; a later one replaces it."""
         text = json.dumps(
             [[s.day, s.port, s.port_id, s.arrive, s.depart] for s in stops]
         )
         self._db.execute(
-            "UPDATE sailing_details SET itinerary = ? WHERE fastdeal = ?",
-            (text, self._deal(sailing_id)),
+            "INSERT OR REPLACE INTO itineraries (fastdeal, stops) VALUES (?, ?)",
+            (self._deal(sailing_id), text),
         )
         self._db.commit()
 
     def itinerary(self, sailing_id: int) -> list[Stop] | None:
-        """The stored itinerary, or None when never fetched."""
+        """The itinerary stored for this very Sailing, or None when never fetched."""
         row = self._db.execute(
-            "SELECT itinerary FROM sailing_details WHERE fastdeal = ?",
+            "SELECT stops FROM itineraries WHERE fastdeal = ?",
             (self._deal(sailing_id),),
         ).fetchone()
-        if row is None or row[0] is None:
-            return None
-        return [Stop(*item) for item in json.loads(row[0])]
+        return None if row is None else _stops(row[0])
+
+    def itineraries(self, sailing_ids: list[int]) -> dict[int, list[Stop]]:
+        """The itinerary of each of these Sailings: its own, else a same-route sibling's."""
+        if not sailing_ids:
+            return {}
+        marks = ",".join("?" * len(sailing_ids))
+        rows = self._db.execute(
+            f"""
+            SELECT s.id, i.stops
+            FROM sailings s JOIN sailings t ON {_SAME_ROUTE}
+                JOIN itineraries i ON i.fastdeal = t.fastdeal
+            WHERE s.id IN ({marks})
+            ORDER BY s.id, t.id = s.id
+            """,  # a Sailing's own row comes last, so it wins
+            sailing_ids,
+        )
+        return {sid: _stops(text) for sid, text in rows}
+
+    def sailings_lacking_itinerary(
+        self, *, min_nights: int, today: date, fresh_days: int = MARKET_FRESH_DAYS
+    ) -> list[Missing]:
+        """One Sailing per route that is long, upcoming, seen lately and has no itinerary.
+
+        Only Sailings of at least `min_nights` that depart on or after `today` and were
+        last seen within `fresh_days` of the newest run (the others are gone from the
+        site) count, soonest first. A route where any FastDeal # has an itinerary is
+        done; otherwise its oldest stored Sailing stands for it.
+        """
+        rows = self._db.execute(
+            f"""
+            SELECT s.id, s.fastdeal, s.line, s.ship_name, s.start_date,
+                s.start_port_id, s.end_port_id, s.nights, EXISTS (
+                SELECT 1 FROM sailings t JOIN itineraries i ON i.fastdeal = t.fastdeal
+                WHERE {_SAME_ROUTE}) AS done
+            FROM sailings s JOIN runs r ON r.id = s.last_run
+            WHERE s.nights >= ? AND s.start_date >= ? AND s.fastdeal > 0
+              AND datetime(r.started_at) >=
+                  datetime((SELECT MAX(started_at) FROM runs), ?)
+            ORDER BY s.start_date, s.id
+            """,
+            (min_nights, today.isoformat(), f"-{fresh_days} days"),
+        ).fetchall()
+        # Every FastDeal # of one route is in the rows; the first of each stands for it.
+        routes: dict[tuple[object, ...], Missing | None] = {}
+        for sailing_id, deal, *key_parts, done in rows:
+            key = tuple(key_parts)
+            if done:
+                routes[key] = None
+            elif key not in routes:
+                routes[key] = Missing(sailing_id, deal)
+        return [m for m in routes.values() if m is not None]
 
     def packages(self, sailing_ids: list[int]) -> dict[int, Package]:
         """The land/sea split of each Sailing whose detail page was read."""

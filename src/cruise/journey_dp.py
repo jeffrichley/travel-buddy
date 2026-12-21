@@ -148,8 +148,7 @@ def _extend(label: _Label, d: Departure, spec: JourneySpec) -> _Label | None:
     cost = _cost_after(label, d, spec)
     hit = label.hit
     if spec.visit:
-        bits = spec.visit_bits()
-        hit |= bits.get(d.start_port, 0) | bits.get(d.end_port, 0)
+        hit |= spec.touched(d)
     return _Label((*label.legs, d), cost, label.nights + d.nights, first, visited, hit)
 
 

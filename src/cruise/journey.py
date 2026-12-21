@@ -20,6 +20,13 @@ from typing import NamedTuple, Protocol
 from cruise.detail import Package
 
 
+class Call(NamedTuple):
+    """A port of call: the Port (aliases merged) and the itinerary's name for it."""
+
+    port: int
+    name: str
+
+
 @dataclass(frozen=True)
 class Departure:
     """One priced, available Sailing, ready to chain.
@@ -41,6 +48,9 @@ class Departure:
         transfer_km: Km of the Transfer taken just before this Sailing (0 = none).
         transfer_from: Name of the Port that Transfer left, when there was one.
         cabin: The cabin class the price is for ("" when a saved snapshot predates it).
+        calls: The ports of call of a stored itinerary; empty when none is stored.
+        met: Ports of call that were a Journey's first contact with a must-visit entry
+            (names; set on the Journeys found, not on Sailings).
     """
 
     sailing_id: int
@@ -59,6 +69,8 @@ class Departure:
     transfer_km: float = 0.0
     transfer_from: str = ""
     cabin: str = ""
+    calls: tuple[Call, ...] = ()
+    met: tuple[str, ...] = ()
 
     @property
     def arrive(self) -> date:
@@ -209,7 +221,8 @@ class JourneySpec:
             only one.
         visit: Must-visit entries; each is the set of Ports (aliases merged) of which a
             Journey must touch any one. A Port is touched when a Sailing starts or ends
-            there (ports of call do not count). At most `MAX_VISIT` entries.
+            there, or calls there (when its itinerary is stored). At most `MAX_VISIT`
+            entries.
     """
 
     start_port: int
@@ -254,6 +267,54 @@ class JourneySpec:
             for port in ports:
                 bits[port] = bits.get(port, 0) | (1 << index)
         return bits
+
+    def touched(self, dep: Departure, bits: dict[int, int] | None = None) -> int:
+        """The must-visit entries a Sailing touches: its two Ports and its ports of call.
+
+        Args:
+            dep: The Sailing.
+            bits: `visit_bits()` when the caller already has it.
+        """
+        found = self.visit_bits() if bits is None else bits
+        touched = found.get(dep.start_port, 0) | found.get(dep.end_port, 0)
+        for call in dep.calls:
+            touched |= found.get(call.port, 0)
+        return touched
+
+    def name_calls(self, journey: "Journey") -> "Journey":
+        """`journey` with each must-visit entry's port of call named, where one met it.
+
+        An entry is met at the first Sailing, in order, that starts there, calls there
+        or ends there. When that is a call, the stop's name goes on the Sailing's `met`.
+        A call at the Sailing's own start or end Port is that Port, not a call.
+        """
+        met: dict[int, list[str]] = {}
+        for entry in self.visit:
+            for index, leg in enumerate(journey.legs):
+                if leg.start_port in entry:
+                    break
+                call = next(
+                    (
+                        name
+                        for port, name in leg.calls
+                        if port in entry and port not in (leg.start_port, leg.end_port)
+                    ),
+                    None,
+                )
+                if call is not None:
+                    named = met.setdefault(index, [])
+                    if call not in named:  # one stop may meet several entries
+                        named.append(call)
+                    break
+                if leg.end_port in entry:
+                    break
+        if not met:
+            return journey
+        legs = tuple(
+            replace(leg, met=tuple(met[i])) if i in met else leg
+            for i, leg in enumerate(journey.legs)
+        )
+        return replace(journey, legs=legs)
 
     @property
     def visit_full(self) -> int:
