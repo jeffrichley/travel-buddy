@@ -168,7 +168,7 @@ def find(  # noqa: PLR0913, PLR0917  (one option per input and filter)
             "--visit",
             help="A Port to touch (repeatable, at most 8): an id or name, a comma "
             "list meaning any one of them, or country:NAME. A Port counts when a "
-            "Sailing starts or ends there; ports of call do not count.",
+            "Sailing starts or ends there, or calls there on the way.",
         ),
     ] = None,
     rank: Annotated[
