@@ -120,6 +120,11 @@ class Stop:
     arrive: str
     depart: str
 
+    @property
+    def is_call(self) -> bool:
+        """Whether the ship docks here: a linked port, and not just scenic cruising."""
+        return self.port_id is not None and "(cruising)" not in self.port.lower()
+
 
 @dataclass
 class _Cell:

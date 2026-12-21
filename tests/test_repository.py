@@ -433,7 +433,7 @@ def _store_at_version_10(path: Path):
     )
     old.execute(
         "INSERT INTO sailing_details VALUES (932, '2027-06-02', 8, 7, 2, 5, 'cruisetour',"
-        " NULL, 2)"
+        ' \'[["Mon, Jun 7", "Mumbai, India", 500, "8:00am", "6:00pm"]]\', 2)'
     )
     old.commit()
     old.close()
@@ -465,6 +465,11 @@ def test_an_upgraded_store_keeps_runs_state_and_firings_and_asks_for_a_reparse(
         [firing] = repo.firings()
         assert (firing.fastdeal, firing.price) == (600, 450)
         assert repo.packages([1]) == {1: Package(2, 5, "cruisetour")}
+        # The itinerary verify kept moved to its own table, still under the Sailing.
+        assert repo.itinerary(1) == [
+            Stop("Mon, Jun 7", "Mumbai, India", 500, "8:00am", "6:00pm")
+        ]
+        assert repo.ports_seen()[500] == "Mumbai, India"
         repo.reparsed()
         assert not repo.needs_reparse()
     finally:
