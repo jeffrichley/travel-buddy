@@ -6,6 +6,7 @@ from datetime import timedelta
 from cruise.cli import app
 from cruise.http import Page
 from cruise.journey_verify import itinerary_url
+from cruise.ports import Place
 from cruise.repository import Repository
 from helpers import (
     JUN,
@@ -117,3 +118,19 @@ def test_new_ports_of_call_are_added_to_ports_toml_even_when_stopped(cli, tmp_pa
     text = (tmp_path / "ports.toml").read_text()
     assert "[ports.500]" in text
     assert 'country = "India"' in text
+
+
+class NoCountryGeocoder:
+    """Finds every name, but never says which country."""
+
+    def geocode(self, query: str) -> Place:
+        return Place(1.0, 2.0, query)
+
+
+def test_new_ports_left_with_no_country_are_listed_at_the_end(cli, tmp_path):
+    deps, _ = itinerary_world(tmp_path)
+    deps = replace(deps, geocoder=NoCountryGeocoder())
+    result = cli.invoke(app, ITINERARIES, obj=deps)
+    line = next(x for x in result.output.splitlines() if "no country:" in x)
+    assert "500 Mumbai, India" in line
+    assert result.output.rstrip().endswith(line)  # the last thing said
