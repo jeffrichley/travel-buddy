@@ -5,7 +5,7 @@ from pathlib import Path
 
 from cruise.cookies import load_cookies, save_cookies
 from cruise.http import Fetcher, Page
-from cruise.login import LoginBrowser, is_challenge
+from cruise.login import LoginBrowser, LoginError, is_challenge
 from cruise.look import LoggedOutError
 from cruise.pacing import Meter
 from cruise.store import cookies_path
@@ -60,14 +60,19 @@ class ReloginFetcher:
             The page, from the new session if a login was needed.
 
         Raises:
-            LoggedOutError: The page is still a login or challenge page after logging in.
+            LoggedOutError: The login failed, or the page is still a login or challenge
+                page after logging in.
         """
         page = self._inner.fetch(url)
         if not needs_login(page):
             return page
         self._say("Session expired: logging in again ...")
         path = cookies_path(self._store)
-        save_cookies(path, self._browser.login())
+        try:
+            jar = self._browser.login()
+        except LoginError as error:
+            raise LoggedOutError(f"Could not log in again: {error}") from error
+        save_cookies(path, jar)
         self._inner = self._make_fetcher(load_cookies(path) or {})
         self._meter.extra += 1
         page = self._inner.fetch(url)

@@ -48,14 +48,17 @@ class NoTickerFetcher(FakeFetcher):
 
 
 class FakeBrowser:
-    """A `LoginBrowser` that hands back fixed cookies without opening anything."""
+    """A `LoginBrowser` that hands back fixed cookies, or fails, without opening anything."""
 
-    def __init__(self, cookies: dict[str, str]) -> None:
+    def __init__(self, cookies: dict[str, str], error: Exception | None = None) -> None:
         self.cookies = cookies
+        self.error = error
         self.opened = 0
 
     def login(self) -> dict[str, str]:
         self.opened += 1
+        if self.error is not None:
+            raise self.error
         return self.cookies
 
 

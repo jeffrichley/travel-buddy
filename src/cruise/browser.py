@@ -6,14 +6,16 @@ the `LoginBrowser` protocol.
 
 from collections.abc import Callable
 
-from playwright.sync_api import Browser, Error, Playwright, sync_playwright
+from playwright.sync_api import BrowserContext, Error, Page, sync_playwright
 
 from cruise.http import CHROME_UA, SITE
 from cruise.login import LoginError
 
 LOGIN_URL = f"{SITE}/login.cfm"
+_FORM_TIMEOUT_MS = 15_000
 _SIGNED_IN_TIMEOUT_MS = 30_000
 _EMAIL_FIELD = 'input[name="LogEmail"]'
+_REJECTED_TITLE = "Request Rejected"  # the bot check's refusal page
 
 
 class PlaywrightBrowser:  # pragma: no cover - needs a display and a browser
@@ -36,18 +38,27 @@ class PlaywrightBrowser:  # pragma: no cover - needs a display and a browser
 
         Returns:
             Cookie name to value, every cookie the browser holds; the saver keeps the six.
+
+        Raises:
+            LoginError: The browser could not start, or the login did not finish.
         """
-        with sync_playwright() as playwright:
-            browser = playwright.chromium.launch(headless=False)
-            email = self._email()
-            if email:
-                return _sign_in(browser, email)
-            page = browser.new_context().new_page()
-            page.goto(LOGIN_URL)
-            input("Log in in the browser window, then press Enter here... ")
-            jar = {c["name"]: c["value"] for c in page.context.cookies()}
-            browser.close()
-        return jar
+        email = self._email()
+        try:
+            with sync_playwright() as playwright:
+                browser = playwright.chromium.launch(headless=False)
+                try:
+                    context = browser.new_context()
+                    page = context.new_page()
+                    if email:
+                        _sign_in(page, email)
+                    else:
+                        page.goto(LOGIN_URL)
+                        input("Log in in the browser window, then press Enter here... ")
+                    return _jar(context)
+                finally:
+                    browser.close()
+        except Error as error:
+            raise LoginError(_reason(error)) from error
 
 
 class HeadlessBrowser:  # pragma: no cover - needs a browser and the live site
@@ -72,43 +83,57 @@ class HeadlessBrowser:  # pragma: no cover - needs a browser and the live site
             Cookie name to value, every cookie the browser holds.
 
         Raises:
-            LoginError: No member email is set, or the login did not finish.
+            LoginError: No member email is set, or anything stopped the login; the
+                caller falls back to a window, so no failure may escape as another type.
         """
         email = self._email()
         if not email:
             raise LoginError("no member_email in config.toml")
-        with sync_playwright() as playwright:
-            return _sign_in(_headless(playwright), email, user_agent=CHROME_UA)
+        try:
+            with sync_playwright() as playwright:
+                browser = playwright.chromium.launch(channel="chromium", headless=True)
+                try:
+                    context = browser.new_context(user_agent=CHROME_UA)
+                    _sign_in(context.new_page(), email)
+                    return _jar(context)
+                finally:
+                    browser.close()
+        except LoginError:
+            raise
+        except Exception as error:
+            message = _reason(error) if isinstance(error, Error) else repr(error)
+            raise LoginError(message) from error
 
 
-def _headless(playwright: Playwright) -> Browser:  # pragma: no cover
+def _sign_in(page: Page, email: str) -> None:  # pragma: no cover - live site
+    """Submit the email on the login page and wait until the site moves past it.
+
+    `run_login` and the re-login then prove the cookies with a plain fetch.
+
+    Raises:
+        LoginError: The site sent no login form, or no site page after submitting.
+    """
+    page.goto(LOGIN_URL)
     try:
-        return playwright.chromium.launch(channel="chromium", headless=True)
+        page.wait_for_selector(_EMAIL_FIELD, timeout=_FORM_TIMEOUT_MS)
     except Error as error:
-        raise LoginError(
-            f"no headless browser: {error.message.splitlines()[0]}"
-        ) from error
-
-
-def _sign_in(  # pragma: no cover - needs a browser and the live site
-    browser: Browser, email: str, user_agent: str | None = None
-) -> dict[str, str]:
-    """Submit the email on the login page and return the cookies once signed in."""
-    context = browser.new_context(user_agent=user_agent)
-    page = context.new_page()
+        raise LoginError("the site refused the browser (no login form)") from error
+    page.fill(_EMAIL_FIELD, email)
+    page.locator(_EMAIL_FIELD).press("Enter")
     try:
-        page.goto(LOGIN_URL)
-        if page.locator(_EMAIL_FIELD).count() == 0:
-            raise LoginError("the site refused the browser")
-        page.fill(_EMAIL_FIELD, email)
-        page.locator(_EMAIL_FIELD).press("Enter")
         page.wait_for_url(
             lambda url: "login.cfm" not in url, timeout=_SIGNED_IN_TIMEOUT_MS
         )
         page.wait_for_load_state("networkidle")
     except Error as error:
-        raise LoginError(error.message.splitlines()[0]) from error
-    finally:
-        jar = {c["name"]: c["value"] for c in context.cookies()}
-        browser.close()
-    return jar
+        raise LoginError("the login did not finish within 30 s") from error
+    if page.title() == _REJECTED_TITLE:
+        raise LoginError("the site refused the login")
+
+
+def _jar(context: BrowserContext) -> dict[str, str]:  # pragma: no cover
+    return {c["name"]: c["value"] for c in context.cookies()}
+
+
+def _reason(error: Error) -> str:  # pragma: no cover
+    return error.message.splitlines()[0]

@@ -24,7 +24,7 @@ from cruise.journey import Journey, JourneySpec
 from cruise.journey_cli import journey_app
 from cruise.journey_find import catalog_notice
 from cruise.journey_look import run_saved_journeys
-from cruise.login import LoginBrowser, QuietFirst, run_login
+from cruise.login import HeadlessThenWindow, LoginBrowser, run_login
 from cruise.look import run_look
 from cruise.nominatim import NominatimGeocoder
 from cruise.notify import NotifyError, notify
@@ -160,12 +160,15 @@ def _paced_httpx(
 def _default_deps() -> Deps:
     store = store_dir(os.environ)
     meter = Meter()
-    email = lambda: member_email(config_path(store))  # noqa: E731
+
+    def email() -> str | None:
+        return member_email(config_path(store))
+
     shown = PlaywrightBrowser(email)
     stderr = Console(stderr=True)
     return Deps(
         store,
-        QuietFirst(
+        HeadlessThenWindow(
             HeadlessBrowser(email), shown, lambda s: stderr.print(s, markup=False)
         ),
         _paced_httpx(store, meter),

@@ -4,6 +4,7 @@ import pytest
 
 from cruise.cookies import COOKIE_NAMES, load_cookies
 from cruise.http import SITE, Fetcher, Page
+from cruise.login import LoginError
 from cruise.look import LoggedOutError
 from cruise.pacing import Meter
 from cruise.relogin import ReloginFetcher, needs_login
@@ -102,3 +103,13 @@ def test_the_retry_after_a_login_is_reported_to_the_meter(tmp_path):
     )
     fetcher.fetch(URL)
     assert meter.extra == 1
+
+
+def test_a_failed_login_mid_run_ends_the_run_as_logged_out(tmp_path):
+    browser = FakeBrowser({}, LoginError("the site refused the browser"))
+    fetcher = ReloginFetcher(
+        Scripted(LOGIN), tmp_path, browser, lambda _c: Scripted(), lambda _s: None
+    )
+    with pytest.raises(LoggedOutError, match="the site refused the browser"):
+        fetcher.fetch(URL)
+    assert not (tmp_path / "cookies.json").exists()
