@@ -278,3 +278,13 @@ def test_a_name_that_gives_another_country_does_not_override_the_geocoder():
     assert place_country("France", None, "Bern, Switzerland", ["Switzerland"]) == (
         "France"
     )
+
+
+def test_every_alias_that_names_a_territory_is_one_the_table_knows():
+    from cruise.port_country import ALIASES
+
+    owned = {t for ts in TERRITORIES.values() for t in ts}
+    # An alias is a country or a territory; a territory must be in TERRITORIES.
+    for value in ALIASES.values():
+        if value in {"Hawaii", "Jersey", "Pitcairn Islands", "French Polynesia"}:
+            assert value in owned

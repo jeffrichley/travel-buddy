@@ -4662,9 +4662,9 @@ checked = false
 [ports.921]
 name = "Pitcairn Island, UK Territory (Technical Stop)"
 country = "Pitcairn Islands"
-lat = 23.7815
-lon = 90.3522
-source = "nominatim: Technical Stop"
+lat = -25.066
+lon = -130.1015
+source = "hand"
 checked = false
 
 [ports.922]
@@ -6426,9 +6426,9 @@ checked = false
 [ports.2252]
 name = "St. Helier, United Kingdom"
 country = "Jersey"
-lat = 51.3867
-lon = -0.1801
-source = "nominatim: St. Helier, United Kingdom"
+lat = 49.187
+lon = -2.107
+source = "hand"
 checked = false
 
 [ports.2256]

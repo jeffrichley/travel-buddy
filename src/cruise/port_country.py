@@ -175,7 +175,9 @@ def place_country(
     owned = {_plain(t): t for t in TERRITORIES[country]}
     if region:
         key = _plain(region)
-        territory = owned.get(key) or owned.get(_plain(_SPELLINGS.get(key, "")))
+        territory = owned.get(key)
+        if territory is None and key in _SPELLINGS:
+            territory = owned.get(_plain(_SPELLINGS[key]))
         if territory:
             return territory
     named = country_from_name(name, known)
