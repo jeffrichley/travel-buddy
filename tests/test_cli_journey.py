@@ -437,9 +437,11 @@ def test_visit_allows_eight_entries_and_refuses_nine(cli, tmp_path):
     assert "at most 8" in result.output
 
 
-def test_visit_help_says_ports_of_call_do_not_count(cli):
+def test_visit_help_says_ports_of_call_count(cli):
     result = cli.invoke(app, ["journey", "find", "--help"])
-    assert "ports of call" in " ".join(result.output.split())
+    words = " ".join(result.output.replace("│", " ").split())
+    assert "or calls there on the way" in words
+    assert "ports of call do not count" not in words
 
 
 def _same_day_world(home: Path) -> Deps:
