@@ -7,8 +7,11 @@ from pathlib import Path
 
 from cruise.cli import Deps
 from cruise.cookies import COOKIE_NAMES
+from cruise.detail import Stop
 from cruise.filters import rate_type
 from cruise.http import SITE, Fetcher, Page
+from cruise.journey_verify import itinerary_url
+from cruise.ports import Place
 from cruise.repository import Repository
 from cruise.ticker import TickerRow, parse_ticker
 
@@ -305,3 +308,76 @@ JOURNEY_ARGS = [
     "--to",
     "2027-06-10",
 ]
+
+
+def itinerary_tab(*stops: Stop) -> str:
+    """An itinerary tab (`fastdeal_tab.cfm`) listing `stops`, as the site writes it."""
+    body = ""
+    for stop in stops:
+        link = (
+            f'<a href="/cruiseports/viewport.cfm?port={stop.port_id}">{stop.port}</a>'
+            if stop.port_id
+            else stop.port
+        )
+        body += (
+            f'<tr class="tr_content"><td nowrap>{stop.day}</td><td>{link}</td>'
+            f"<td>{stop.arrive}</td><td>{stop.depart}</td></tr>"
+        )
+    return (
+        "<table><thead><tr><td>Date</td><td>Port</td><td>Arrive</td><td>Depart</td>"
+        f"</tr></thead><tbody>{body}</tbody></table>"
+    )
+
+
+def call(port_id: int, name: str) -> Stop:
+    """A stop where the ship docks."""
+    return Stop("Mon, Jun 7", name, port_id, "8:00am", "6:00pm")
+
+
+class IndiaGeocoder:
+    """A geocoder that puts every name in India."""
+
+    def geocode(self, query: str) -> Place:
+        return Place(19.0, 72.8, query, "India")
+
+
+def itinerary_world(home: Path) -> tuple[Deps, NoTickerFetcher]:
+    """`journey_world` plus long Sailings: 10 (40 nights) and 13 (31) lack an itinerary,
+    12 (35) has one, 11 (7 nights) is too short. Tabs for 10 and 13 call at Port 500.
+    """
+    deps, fetcher = journey_world(home)
+    seed_catalog(
+        home,
+        row_html(10, JUN, 40, 1, 3, 4000),
+        row_html(11, JUN, 7, 1, 3, 700),
+        row_html(12, JUN, 35, 1, 3, 3500),
+        row_html(13, JUN + timedelta(days=1), 31, 1, 3, 3100),
+    )
+    repo = Repository(home / "cruise.db")
+    sailing = repo.sailing_for_fastdeal(12)
+    assert sailing is not None
+    repo.save_itinerary(sailing, [call(0, "At Sea")])
+    repo.close()
+    tab = itinerary_tab(
+        call(1, "Seattle, WA"), call(500, "Mumbai, India"), call(3, "Vancouver, BC")
+    )
+    for deal in (10, 13):
+        url = itinerary_url(deal)
+        fetcher.pages[url] = Page(url, 200, tab)
+    return replace(
+        deps, ports_path=home / "ports.toml", geocoder=IndiaGeocoder()
+    ), fetcher
+
+
+def stored_itineraries(home: Path, *deals: int) -> dict[int, bool]:
+    """Per FastDeal #, whether its Sailing has a stored itinerary."""
+    repo = Repository(home / "cruise.db")
+    try:
+        found = {}
+        for deal in deals:
+            sailing = repo.sailing_for_fastdeal(deal)
+            assert sailing is not None
+            found[deal] = repo.itinerary(sailing) is not None
+        return found
+    finally:
+        repo.close()

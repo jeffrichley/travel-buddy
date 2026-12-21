@@ -9,7 +9,7 @@ from collections.abc import Callable
 from datetime import date, datetime, timedelta
 
 from cruise.detail import Package, Stop
-from cruise.journey import Departure
+from cruise.journey import Call, Departure
 from cruise.repository import CHEAPEST, CLASS_CABINS, Repository, StoredRow
 from cruise.ticker import is_resident, is_sold_out
 
@@ -62,10 +62,10 @@ class StoreSource:
             self._repo.rows_between(self._since, lo, hi, self._cabin)
         )
 
-    def _calls(self, stops: list[Stop]) -> tuple[tuple[int, str], ...]:
+    def _calls(self, stops: list[Stop]) -> tuple[Call, ...]:
         """The ports of call of an itinerary, each as its Port (aliases merged) and name."""
         return tuple(
-            (self._resolve(stop.port_id), stop.port)
+            Call(self._resolve(stop.port_id), stop.port)
             for stop in stops
             if stop.is_call and stop.port_id is not None
         )

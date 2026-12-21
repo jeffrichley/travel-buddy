@@ -20,6 +20,13 @@ from typing import NamedTuple, Protocol
 from cruise.detail import Package
 
 
+class Call(NamedTuple):
+    """A port of call: the Port (aliases merged) and the itinerary's name for it."""
+
+    port: int
+    name: str
+
+
 @dataclass(frozen=True)
 class Departure:
     """One priced, available Sailing, ready to chain.
@@ -41,8 +48,7 @@ class Departure:
         transfer_km: Km of the Transfer taken just before this Sailing (0 = none).
         transfer_from: Name of the Port that Transfer left, when there was one.
         cabin: The cabin class the price is for ("" when a saved snapshot predates it).
-        calls: The ports of call of a stored itinerary, as (Port id with aliases
-            merged, the itinerary's name for it); empty when none is stored.
+        calls: The ports of call of a stored itinerary; empty when none is stored.
         met: Ports of call that were a Journey's first contact with a must-visit entry
             (names; set on the Journeys found, not on Sailings).
     """
@@ -63,7 +69,7 @@ class Departure:
     transfer_km: float = 0.0
     transfer_from: str = ""
     cabin: str = ""
-    calls: tuple[tuple[int, str], ...] = ()
+    calls: tuple[Call, ...] = ()
     met: tuple[str, ...] = ()
 
     @property
@@ -271,8 +277,8 @@ class JourneySpec:
         """
         found = self.visit_bits() if bits is None else bits
         touched = found.get(dep.start_port, 0) | found.get(dep.end_port, 0)
-        for port, _ in dep.calls:
-            touched |= found.get(port, 0)
+        for call in dep.calls:
+            touched |= found.get(call.port, 0)
         return touched
 
     def name_calls(self, journey: "Journey") -> "Journey":
@@ -296,7 +302,9 @@ class JourneySpec:
                     None,
                 )
                 if call is not None:
-                    met.setdefault(index, []).append(call)
+                    named = met.setdefault(index, [])
+                    if call not in named:  # one stop may meet several entries
+                        named.append(call)
                     break
                 if leg.end_port in entry:
                     break

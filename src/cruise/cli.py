@@ -637,7 +637,7 @@ def catalog_itineraries(
     )
     with open_session(deps, console, max_pages=cap) as session:
         try:
-            stored = run_itineraries(
+            run_itineraries(
                 session.repo,
                 session.fetcher,
                 now=deps.clock(),
@@ -647,4 +647,3 @@ def catalog_itineraries(
             )
         finally:  # new ports of call are listed in `ports.toml` even after a stop
             _geocode_new_ports(deps, console, _ports(deps, console))
-    console.print(f"Stored {stored} itineraries.", markup=False)

@@ -102,6 +102,9 @@ class Detail:
     rate_links: list[str]
 
 
+SCENIC_MARK = "(cruising)"  # in an itinerary line the ship only passes, never docks
+
+
 @dataclass(frozen=True)
 class Stop:
     """One itinerary line.
@@ -123,7 +126,7 @@ class Stop:
     @property
     def is_call(self) -> bool:
         """Whether the ship docks here: a linked port, and not just scenic cruising."""
-        return self.port_id is not None and "(cruising)" not in self.port.lower()
+        return self.port_id is not None and SCENIC_MARK not in self.port.lower()
 
 
 @dataclass
