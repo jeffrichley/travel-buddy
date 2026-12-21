@@ -491,10 +491,10 @@ _SAME_ROUTE = """t.line = s.line AND t.ship_name = s.ship_name
     AND t.end_port_id = s.end_port_id AND t.nights = s.nights"""
 
 
-# What `_SAME_ROUTE` compares, in one tuple per Sailing.
-_ROUTE_COLUMNS = (
-    "s.line, s.ship_name, s.start_date, s.start_port_id, s.end_port_id, s.nights"
-)
+def _route_columns(alias: str) -> str:
+    """What `_SAME_ROUTE` compares, as the columns of one tuple per Sailing."""
+    cols = ("line", "ship_name", "start_date", "start_port_id", "end_port_id", "nights")
+    return ", ".join(f"{alias}.{col}" for col in cols)
 
 
 def _stops(text: str) -> list[Stop]:
@@ -1630,7 +1630,7 @@ class Repository:
         own: dict[int, list[Stop]] = {}
         for sid, *route, text in self._db.execute(
             f"""
-            SELECT t.id, {_ROUTE_COLUMNS.replace("s.", "t.")}, i.stops
+            SELECT t.id, {_route_columns("t")}, i.stops
             FROM itineraries i JOIN sailings t ON t.fastdeal = i.fastdeal
             ORDER BY t.id
             """
@@ -1643,7 +1643,7 @@ class Repository:
             ids = sailing_ids[at : at + _CHUNK]
             marks = ",".join("?" * len(ids))
             for sid, *route in self._db.execute(
-                f"SELECT s.id, {_ROUTE_COLUMNS} FROM sailings s WHERE s.id IN ({marks})",
+                f"SELECT s.id, {_route_columns('s')} FROM sailings s WHERE s.id IN ({marks})",
                 ids,
             ):
                 served = own[sid] if sid in own else by_route.get(tuple(route))

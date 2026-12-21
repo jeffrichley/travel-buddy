@@ -297,10 +297,10 @@ class _Search:
                 for need, tail in enumerate(got):
                     if tail is None:
                         continue
-                    if wait:  # the wait before the Sailing is part of the completion
-                        tail = tail._replace(cost=tail.cost + wait)  # noqa: PLW2901
+                    # the wait before the Sailing is part of the completion
+                    waited = tail._replace(cost=tail.cost + wait) if wait else tail
                     old = best[need]
-                    best[need] = tail if old is None else _best_of(old, tail)
+                    best[need] = waited if old is None else _best_of(old, waited)
         return best if best[0] is not None else None
 
     def sweep_back(self) -> list[int]:
