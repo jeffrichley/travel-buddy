@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "cruise@skill-library": true,
+    "plugin-dev@claude-plugins-official": true
+  }
+}
